@@ -1,4 +1,4 @@
-import { beginBoard, boardChoices, boardOutcome, boardTurn, finishBoard, roles, rounds, settings } from './board.js?v=0.4.0';
+import { beginBoard, boardChoices, boardOutcome, boardTurn, finishBoard, roles, rounds, settings } from './board.js?v=0.4.1';
 
 const byId = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
@@ -29,17 +29,25 @@ function advance(move = null, focus = false) {
   render(focus);
 }
 
+function budgetText(points) {
+  return points === 1 ? '1 Budgetpunkt' : points + ' Budgetpunkte';
+}
+
+function evidenceStatus(state, outcome) {
+  return outcome.evidence + (state.accepted ? ' · offiziell korrigiert' : '');
+}
+
 function axisData(state) {
   const outcome = boardOutcome(state);
   const mostFunds = Math.max(...Object.values(state.actors).map(actor => actor.funds));
   const funded = Object.entries(state.actors).filter(([, actor]) => actor.funds === mostFunds);
   return [
-    ['Deutung', outcome.attention],
-    ['Prüfung', outcome.evidence],
-    ['Mandat', outcome.mandate],
-    ['Infrastruktur', outcome.infrastructure + ' · ' + state.queue + ' Hinweise offen'],
-    ['Bündnisse', outcome.alliance],
-    ['Budget', funded.map(([id]) => name(id)).join(' und ') + ' · ' + mostFunds + ' Mittel']
+    ['Wer bekommt Gehör?', outcome.attention],
+    ['Was ist geprüft?', evidenceStatus(state, outcome)],
+    ['Wer darf an die Daten?', outcome.mandate],
+    ['Wer arbeitet die Fälle ab?', outcome.infrastructure + ' · ' + state.queue + ' offen'],
+    ['Wer hält zusammen?', outcome.alliance],
+    ['Wer hat das meiste Geld?', funded.map(([id]) => name(id)).join(' und ') + ' · ' + budgetText(mostFunds)]
   ];
 }
 
@@ -54,18 +62,18 @@ function optionButton(move) {
   button.type = 'button';
   button.className = 'action';
   button.append(item('b', move.label), item('span', move.detail));
-  if (move.cost) button.append(item('em', move.cost + ' Mittel'));
+  if (move.cost) button.append(item('em', budgetText(move.cost)));
   button.onclick = () => advance(move.id, true);
   return button;
 }
 
 const phaseInfo = [
-  'Du kannst sofort Öffentlichkeit herstellen oder erst die Prüfung absichern.',
-  'Jede Prüfung kostet ein Mittel. Ein Befund kann bestätigt oder entkräftet werden.',
-  'Die Förderreserve folgt einem bestehenden Bündnis. Wer Infrastruktur finanziert, beeinflusst die nächsten Prüfaufträge.',
-  'Jetzt fällt die Entscheidung über unabhängigen Zugang oder Freigabevorbehalt.',
+  'Veröffentliche den Verdacht oder sichere zuerst die Originaldaten.',
+  'Eine Nachprüfung kostet einen Budgetpunkt.',
+  'Mit einem Bündnis kannst du die Prüfung gemeinsam bezahlen. Eine Firma arbeitet mehr Aufträge ab und kostet weniger.',
+  'Jetzt wird entschieden, wer beim nächsten Verdacht an die Daten kommt.',
   '',
-  'Der zweite Hinweis ist derselbe in allen Verläufen. Wer ihn prüfen kann, hängt von den eingeräumten Rechten ab.'
+  'Jetzt zeigt sich, wer den neuen Hinweis prüfen kann.'
 ];
 
 function render(focus = false) {
@@ -81,9 +89,9 @@ function render(focus = false) {
   byId('aim').textContent = roles[state.player].aim;
   byId('round-count').textContent = finished ? '6 von 6 Zügen' : 'Zug ' + (state.turn + 1) + ' von 6';
   byId('subject').textContent = waiting ? scenario.subject : 'Ein neuer Hinweis';
-  byId('case-label').textContent = waiting ? 'Strittiger Befund' : 'Gegenprobe';
+  byId('case-label').textContent = waiting ? 'Die erste Akte' : 'Gegenprobe';
   byId('file-status').textContent = waiting
-    ? relay.evidence + (state.accepted ? ' · offiziell korrigiert' : '')
+    ? evidenceStatus(state, relay)
     : relay.second;
   const oldValues = past ? axisData(past) : [];
   byId('axes').replaceChildren(...axisData(state).map(([label, value], index) => {
@@ -96,7 +104,7 @@ function render(focus = false) {
     const cell = document.createElement('div');
     cell.className = 'faction';
     cell.style.setProperty('--faction', role.color);
-    cell.append(item('b', role.label + (id === state.player ? ' · du' : '')), item('span', state.actors[id].funds + ' Mittel · ' + state.actors[id].reach + ' Reichweite'));
+    cell.append(item('b', role.label + (id === state.player ? ' · du' : '')), item('span', budgetText(state.actors[id].funds) + ' · Gehör ' + state.actors[id].reach));
     return cell;
   }));
   byId('rounds').replaceChildren(...rounds.map((title, index) => {
@@ -104,7 +112,7 @@ function render(focus = false) {
     if (index === state.turn) li.setAttribute('aria-current', 'step');
     return li;
   }));
-  byId('phase').textContent = finished ? 'Wer den nächsten Hinweis prüfen konnte' : rounds[state.turn];
+  byId('phase').textContent = finished ? 'Wer konnte nachprüfen?' : rounds[state.turn];
   byId('round-context').textContent = finished ? relay.second : state.turn === 4 ? scenario.second : phaseInfo[state.turn];
   const ranked = [...choices].sort((a, b) => moveRank(state, a.id) - moveRank(state, b.id));
   const mainActions = ranked.slice(0, 3);
@@ -116,9 +124,7 @@ function render(focus = false) {
   byId('more-actions').replaceChildren(...secondary.map(optionButton));
   byId('outcome').hidden = !finished;
   byId('outcome').replaceChildren(
-    item('p', 'Öffentliche Deutung: ' + relay.attention),
-    item('p', 'Künftiges Zugangsrecht: ' + relay.mandate),
-    item('p', 'Prüfinfrastruktur: ' + relay.infrastructure)
+    item('p', relay.mandate)
   );
   byId('watch').hidden = finished || timer !== null;
   byId('pause').hidden = timer === null;
@@ -129,7 +135,7 @@ function render(focus = false) {
   const latest = state.log.filter(line => line.turn === state.turn - 1);
   byId('reaction').hidden = !latest.length;
   byId('latest').replaceChildren(...latest.map(consequence));
-  const latestDecision = latest.find(line => line.actor === state.player && line.verb !== 'Förderrunde' && line.verb !== 'Zweiter Hinweis');
+  const latestDecision = latest.find(line => line.actor === state.player && line.verb !== 'Geld für die Prüfung' && line.verb !== 'Zweiter Hinweis');
   byId('last-move').textContent = latestDecision ? latestDecision.consequence : '';
   byId('last-move').hidden = !latestDecision || finished;
   byId('history').replaceChildren(...state.log.map(consequence));
@@ -200,7 +206,7 @@ byId('evaluate').onclick = () => {
     const end = boardOutcome(finishBoard(state, move.id));
     const card = document.createElement('article');
     card.className = 'variant';
-    card.append(item('h3', move.label), item('p', end.mandate), item('p', end.second), item('p', 'Reichweite: ' + end.attention));
+    card.append(item('h3', move.label), item('p', end.mandate), item('p', end.second), item('p', 'Meistes Gehör: ' + end.attention));
     return card;
   }));
 };

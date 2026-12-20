@@ -1,14 +1,14 @@
 export const roles = {
-  dissent: { label: 'Entzauberte', aim: 'Bring den Befund in die Öffentlichkeit und halte die Geschichte auch nach einer Korrektur im Gespräch.', color: '#f3aa7a', funds: 2 },
-  reform: { label: 'Reformer', aim: 'Sichere eine unabhängige Prüfung und erstreite dasselbe Recht für das nächste Team.', color: '#a9cab5', funds: 3 },
-  order: { label: 'Institutionelle', aim: 'Bring den Befund ins offizielle Verfahren und behalte die Zuständigkeit für den nächsten Fall.', color: '#d8bcf2', funds: 4 },
-  scale: { label: 'Disruptoren', aim: 'Räume die Warteschlange ab und mach deinen Prüfdienst zur Anlaufstelle für den nächsten Fall.', color: '#b2c9ec', funds: 5 }
+  dissent: { label: 'Magazin', aim: 'Mach den Verdacht öffentlich. Bleib auch mit der Korrektur im Gespräch.', color: '#f3aa7a', funds: 2 },
+  reform: { label: 'Prüfkollektiv', aim: 'Prüfe die Daten. Sorge dafür, dass auch das nächste Team Zugang bekommt.', color: '#a9cab5', funds: 3 },
+  order: { label: 'Hausleitung', aim: 'Mach die Korrektur offiziell. Entscheide weiter darüber, wer die Daten sehen darf.', color: '#d8bcf2', funds: 4 },
+  scale: { label: 'Prüffirma', aim: 'Arbeite offene Fälle ab. Hol den nächsten Prüfauftrag zu deiner Firma.', color: '#b2c9ec', funds: 5 }
 };
 
 const keys = Object.keys(roles);
 export const rounds = [
-  'Erste Meldung', 'Prüfauftrag', 'Förderrunde',
-  'Neue Regel', 'Zweiter Fall', 'Gegenprobe'
+  'Erste Meldung', 'Nachprüfung', 'Geld für die Prüfung',
+  'Wer entscheidet?', 'Neue Akte', 'Gegenprobe'
 ];
 
 export const settings = {
@@ -17,10 +17,10 @@ export const settings = {
     subject: 'Zwei auffällige Messreihen',
     premise: 'Eine Studie gerät wegen zweier auffälliger Messreihen unter Verdacht. Die Originaldaten sind zugänglich. Ein Magazin will noch heute berichten, die Redaktion verlangt eine Prüfung.',
     evidence: ['Eine Messreihe wurde fehlerhaft ausgewertet.', 'Die zweite Auffälligkeit beruht auf einer irreführenden Zuordnung.'],
-    second: 'Eine Nachwuchsgruppe verlangt die Originaldaten eines Prüfsiegels. Es stammt ausgerechnet von dem Netzwerk, das den ersten Fehler aufgedeckt hat.',
+    second: 'Eine Nachwuchsgruppe verlangt die Originaldaten eines Prüfsiegels. Es stammt ausgerechnet vom Prüfkollektiv, das im ersten Fall offene Daten gefordert hat.',
     settlement: 'Die Redaktion hinterlegt die Korrektur am Artikel.',
     authority: 'Redaktion',
-    gate: 'Freigabe durch die Redaktion',
+    gate: 'Die Redaktion gibt den Zugang frei',
     sources: [
       ['Blacklight: Untersuchung publizierter Daten', 'https://blacklight.science/posts/papers-report-rng-data/'],
       ['Institute for Protein Design: Stellungnahme und Nachmessungen', 'https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/']
@@ -31,10 +31,10 @@ export const settings = {
     subject: 'Zwei grüne Fortschrittsmeldungen',
     premise: 'Ein seit Jahren miteinander verbundener Führungskreis erklärt zwei Digitalprojekte zum Erfolg. Ein Netzwerk aus Fachleuten und Beschäftigtenvertretung legt eine andere Messung vor. Die entscheidenden Budgets bleiben im alten Kreis.',
     evidence: ['Ein Ablauf wartet tatsächlich länger auf eine Freigabe.', 'Im zweiten Bereich ist die Verzögerung durch einen einmaligen Umzug erklärbar.'],
-    second: 'Ein Standort meldet unbearbeitete Anträge. In der neuen Fortschrittsampel des Reformnetzwerks haben alle den Status „erledigt“.',
+    second: 'Ein Standort meldet unbearbeitete Anträge. In der neuen Fortschrittsampel des Prüfkollektivs haben alle den Status „erledigt“.',
     settlement: 'Der Lenkungskreis berichtigt den offiziellen Statusbericht.',
     authority: 'Lenkungskreis',
-    gate: 'Freigabe durch den Lenkungskreis',
+    gate: 'Der Lenkungskreis gibt den Zugang frei',
     sources: [
       ['Robert Burgelman: Strategiebildung und interne Initiativen', 'https://www.gsb.stanford.edu/faculty-research/working-papers/intraorganizational-ecology-strategy-making-organizational']
     ]
@@ -75,19 +75,19 @@ function allowedAccess(state, actor) {
 
 const actions = {
   secure: {
-    label: 'Originale und Herkunft sichern',
+    label: 'Originaldaten sichern',
     cost: 1,
-    detail: () => 'Die unabhängige Prüfung kann sofort anfangen. Die Meldung bleibt zunächst beim Prüfteam.',
+    detail: () => 'Hält die Dateien für eine Nachprüfung fest. Die Meldung bleibt beim Prüfteam.',
     allow: s => s.turn === 0 && !s.copies,
     run(s) {
       s.copies = true;
-      return 'Das Team dokumentiert Herkunft und Version des Datensatzes. Die Prüfer können sich auf dieselben Originale beziehen.';
+      return 'Die Prüfteams können jetzt dieselben Dateien verwenden.';
     }
   },
   spread: {
-    label: 'Befund verbreiten',
+    label: 'Meldung veröffentlichen',
     cost: 0,
-    detail: s => s.checks.length ? 'Reichweite für das, was geprüft wurde. Die Korrektur erreicht einen Teil des Publikums.' : 'Schneller öffentlicher Druck. Die Vermutung kann sich vor der Prüfung verselbständigen.',
+    detail: s => s.checks.length ? 'Veröffentlicht, was bisher geprüft wurde.' : 'Macht den Verdacht bekannt, bevor er geprüft ist.',
     allow: () => true,
     run(s, a) {
       s.actors[a].reach += s.checks.length ? 1 : 2;
@@ -96,9 +96,9 @@ const actions = {
     }
   },
   review: {
-    label: 'Originale prüfen',
+    label: 'Daten nachprüfen',
     cost: 1,
-    detail: s => s.turn >= 4 ? 'Prüft den zweiten Hinweis, wenn dein Team laut Beschluss Zugang hat.' : 'Prüft eine konkrete Behauptung anhand der Originale.',
+    detail: s => s.turn >= 4 ? 'Prüft den zweiten Hinweis, wenn dein Team laut Beschluss Zugang hat.' : 'Geht einem Verdacht in den Originaldaten nach.',
     allow: (s, a) => s.turn < 4 ? (s.turn > 0 || s.copies) && s.checkTurn !== s.turn && s.checks.length < 2 && !s.reviewedBy.includes(a) : s.second === 'pending' && allowedAccess(s, a),
     run(s, a) {
       if (s.turn >= 4) {
@@ -114,9 +114,9 @@ const actions = {
     }
   },
   shared: {
-    label: 'Gemeinsame Prüfkapazität finanzieren',
+    label: 'Gemeinsame Prüfung bezahlen',
     cost: 2,
-    detail: () => 'Zwei Hinweise wandern aus der Warteschlange. Die Methode bleibt für weitere Prüfteams zugänglich.',
+    detail: () => 'Erledigt zwei Prüfaufträge. Weitere Teams können die Methode verwenden.',
     allow: (s, a) => s.turn >= 2 && s.infrastructure === 'baseline' && hasPartner(s, a) && (s.turn < 4 || s.right === 'open'),
     run(s) {
       s.infrastructure = 'shared';
@@ -127,7 +127,7 @@ const actions = {
   license: {
     label: 'Prüfdienst beauftragen',
     cost: 1,
-    detail: () => 'Bearbeitet drei Hinweise. Der Dienst kontrolliert die Schnittstelle, bis ein anderes Recht beschlossen wird.',
+    detail: () => 'Erledigt drei Prüfaufträge. Der Zugang läuft über die Firma, bis ihr eine neue Regel beschließt.',
     allow: s => s.turn >= 2 && s.infrastructure === 'baseline' && (s.turn < 4 || s.right !== 'open'),
     run(s) {
       s.infrastructure = 'licensed';
@@ -138,7 +138,7 @@ const actions = {
   publish: {
     label: 'Korrektur beantragen',
     cost: 1,
-    detail: () => 'Legt die geprüften Ergebnisse ins offizielle Verfahren. Die Korrektur wird offiziell festgehalten.',
+    detail: () => 'Hält die geprüften Ergebnisse offiziell fest.',
     allow: s => s.turn >= 2 && s.checks.length === 2 && !s.accepted,
     run(s) {
       s.accepted = true;
@@ -146,9 +146,9 @@ const actions = {
     }
   },
   charter: {
-    label: 'Unabhängiges Prüfungsrecht festschreiben',
+    label: 'Datenzugang für alle Teams beschließen',
     cost: 1,
-    detail: () => 'Ein Bündnis und eine bestätigte Korrektur tragen den Antrag. Das nächste Team kann ohne Freigabe prüfen.',
+    detail: () => 'Mit Bündnis und offizieller Korrektur kannst du auch anderen Teams direkten Zugang geben.',
     allow: (s, a) => s.turn === 3 && !s.signed && s.accepted && s.checks.length === 2 && hasPartner(s, a) && s.infrastructure !== 'baseline',
     run(s) {
       s.right = 'open';
@@ -157,20 +157,20 @@ const actions = {
     }
   },
   gate: {
-    label: 'Prüfweg unter Aufsicht festlegen',
+    label: 'Freigabe für neue Prüfungen verlangen',
     cost: 0,
-    detail: () => 'Die zuständige Stelle erhält einen festen Auftrag und entscheidet, welche Folgeprüfungen sie zulässt.',
+    detail: () => 'Die zuständige Stelle entscheidet, wer im nächsten Fall an die Daten kommt.',
     allow: (s, a) => s.turn >= 3 && s.turn < 4 && !s.signed && s.accepted && (a === 'order' || a === 'scale'),
     run(s) {
       s.right = s.infrastructure === 'licensed' ? 'licensed' : 'editor';
       s.signed = true;
-      return 'Der Prüfträger behält beim nächsten Antrag die Freigabe. Unterstützung für eine Korrektur wurde zur Regel über künftigen Widerspruch.';
+      return 'Wer im nächsten Fall prüfen will, muss die zuständige Stelle fragen.';
     }
   },
   appeal: {
     label: 'Sonderprüfung bezahlen',
     cost: 2,
-    detail: () => 'Umgeht den Freigabevorbehalt für diesen Fall. Der Beschluss bleibt für andere Anträge bestehen.',
+    detail: () => 'Ermöglicht eine Prüfung in diesem Fall. Für die nächste Akte gilt wieder die bisherige Regel.',
     allow: (s, a) => s.turn >= 4 && s.second === 'pending' && !allowedAccess(s, a),
     run(s, a) {
       s.second = 'exception';
@@ -179,13 +179,13 @@ const actions = {
     }
   },
   wait: {
-    label: 'Mittel sammeln',
+    label: 'Geld zurücklegen',
     cost: 0,
-    detail: () => 'Legt ein Mittel für einen späteren Zug zurück.',
+    detail: () => 'Bringt einen Budgetpunkt für einen späteren Zug.',
     allow: () => true,
     run(s, a) {
       s.actors[a].funds = Math.min(7, s.actors[a].funds + 1);
-      return 'Die Fraktion hält sich zurück und bekommt Handlungsspielraum für später.';
+      return 'Ein Budgetpunkt kommt dazu, bis das Konto voll ist.';
     }
   }
 };
@@ -206,8 +206,8 @@ export function boardChoices(state, actor = state.player) {
   for (const peer of keys) {
     if (eligiblePact(state, actor, peer)) moves.push({
       id: 'offer:' + peer,
-      label: 'Bündnis mit ' + title(peer) + ' anbieten',
-      detail: 'Ein Mittel wird angeboten. Die Gegenseite entscheidet nach Mandat, Belegen und Reichweite.',
+      label: title(peer) + ' um ein Bündnis bitten',
+      detail: 'Bietet einen Budgetpunkt an. Die andere Seite entscheidet nach ihren Interessen.',
       cost: 1
     });
   }
@@ -219,7 +219,7 @@ function apply(state, actor, id) {
     const peer = id.slice(6);
     spend(state, actor, 1);
     state.requests.push({ actor, peer });
-    add(state, actor, 'Bündnis angeboten', 'Ein Mittel für eine Zusammenarbeit mit ' + title(peer) + ' ist reserviert.');
+    add(state, actor, 'Bündnis angeboten', 'Ein Budgetpunkt für die Zusammenarbeit mit ' + title(peer) + ' ist reserviert.');
     return;
   }
   const action = actions[id];
@@ -238,12 +238,12 @@ function resolveRequests(state) {
     }[peer];
     if (alreadyAgreed || !jointInterest) {
       state.actors[actor].funds = Math.min(7, state.actors[actor].funds + 1);
-      add(state, peer, 'Bündnis abgelehnt', alreadyAgreed ? 'Die Zusammenarbeit ist bereits vereinbart.' : 'Die Bedingungen passen noch nicht zu den Interessen der Gegenseite. Das reservierte Mittel geht zurück.');
+      add(state, peer, 'Bündnis abgelehnt', alreadyAgreed ? 'Die Zusammenarbeit ist bereits vereinbart.' : 'Die Bedingungen passen noch nicht zu den Interessen der Gegenseite. Der Budgetpunkt geht zurück.');
       continue;
     }
     state.actors[peer].funds = Math.min(7, state.actors[peer].funds + 1);
     state.pacts.push([actor, peer]);
-    add(state, peer, 'Bündnis angenommen', title(actor) + ' und ' + title(peer) + ' bündeln Mittel. Ein gemeinsamer Prüfauftrag kann jetzt beantragt werden.');
+    add(state, peer, 'Bündnis angenommen', title(actor) + ' und ' + title(peer) + ' legen zusammen. Sie können eine gemeinsame Prüfung bezahlen.');
   }
   state.requests = [];
 }
@@ -270,7 +270,7 @@ function cue(state) {
   if (state.turn === 2) {
     const receiver = state.pacts.length ? state.pacts[0][0] : 'order';
     state.actors[receiver].funds = Math.min(7, state.actors[receiver].funds + 2);
-    add(state, receiver, 'Förderrunde', 'Zwei Mittel gehen an das erste vereinbarte Bündnis. Ohne Bündnis behält die zuständige Stelle die Reserve.');
+    add(state, receiver, 'Geld für die Prüfung', 'Zwei Budgetpunkte gehen ans erste Bündnis. Gibt es keins, erhält die Hausleitung das Geld.');
   }
   if (state.turn === 4) {
     add(state, 'reform', 'Zweiter Hinweis', settings[state.setting].second);
@@ -289,7 +289,7 @@ export function boardTurn(state, moveId = null) {
   resolveRequests(next);
   if (next.turn === 3 && !next.signed) {
     next.right = next.infrastructure === 'licensed' ? 'licensed' : 'editor';
-    add(next, 'order', 'Vorläufige Regel wird Standard', 'Ohne gemeinsamen Beschluss entscheidet der bisherige Träger über die nächste Prüfung.');
+    add(next, 'order', 'Die bisherige Regel bleibt', 'Die bisher zuständige Stelle vergibt weiter den Zugang zu den Daten.');
   }
   next.turn += 1;
   return next;
@@ -308,13 +308,13 @@ export function boardOutcome(state) {
   const leaders = reach === 0 ? [] : ordered.filter(id => state.actors[id].reach === reach);
   const second = {
     pending: 'Der zweite Hinweis bleibt offen.',
-    reviewed: 'Der zweite Hinweis wurde geprüft. Prüfstelle: ' + title(state.secondChannel) + '.',
+    reviewed: 'Den neuen Hinweis geprüft hat ' + title(state.secondChannel) + '.',
     exception: 'Der zweite Hinweis wurde per Sonderprüfung geklärt. Das Zugangsrecht blieb bestehen.'
   }[state.second];
   return {
-    attention: leaders.length ? leaders.map(title).join(' und ') : 'Keine öffentliche Deutung',
-    evidence: state.checks.length === 2 ? 'Ein Befund bestätigt, einer entkräftet' : state.checks.length ? 'Ein Befund bestätigt' : 'Ungeprüft',
-    mandate: state.right === 'open' ? 'Direkte unabhängige Prüfung' : state.right === 'licensed' ? 'Freigabe durch den Prüfdienst' : settings[state.setting].gate,
+    attention: leaders.length ? leaders.map(title).join(' und ') : 'Die Meldung ist noch intern',
+    evidence: state.checks.length === 2 ? 'Ein Fehler bestätigt, ein Verdacht entkräftet' : state.checks.length ? 'Ein Fehler bestätigt' : 'Ungeprüft',
+    mandate: state.right === 'open' ? 'Alle Prüfteams bekommen Zugang' : state.right === 'licensed' ? 'Die Prüffirma gibt den Zugang frei' : settings[state.setting].gate,
     infrastructure: state.infrastructure === 'shared' ? 'Gemeinsame Methode' : state.infrastructure === 'licensed' ? 'Prüfdienst' : settings[state.setting].authority,
     alliance: state.pacts.length ? state.pacts.map(pair => pair.map(title).join(' und ')).join(' · ') : 'Keine Zusage',
     second

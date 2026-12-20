@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#141713">
   <meta name="description" content="Epistemic Wars. Eine Strategiesimulation über Prüfung, Deutung und Macht.">
   <title>Epistemic Wars</title>
-  <link rel="stylesheet" href="./src/board.css?v=0.4.0">
+  <link rel="stylesheet" href="./src/board.css?v=0.4.1">
 </head>
 <body>
 <a class="skip" href="#decision">Zum Zug</a>
@@ -34,18 +34,18 @@
   <div class="table-layout">
     <section class="field" aria-labelledby="field-title">
       <div class="field-header">
-        <h2 id="field-title">Das Machtbrett</h2>
+        <h2 id="field-title">Spielbrett</h2>
         <span id="round-count"></span>
       </div>
       <div class="case-file">
         <div>
-          <div class="field-label" id="case-label">Strittiger Befund</div>
+          <div class="field-label" id="case-label">Die erste Akte</div>
           <h3 id="subject"></h3>
         </div>
         <p id="file-status"></p>
       </div>
       <dl class="axes" id="axes"></dl>
-      <div class="factions" id="factions" aria-label="Fraktionen und Mittel"></div>
+      <div class="factions" id="factions" aria-label="Gruppen und Budgetpunkte"></div>
     </section>
 
     <section class="moves" id="decision" aria-labelledby="phase" tabindex="-1">
@@ -69,26 +69,26 @@
   </div>
 
   <section class="reaction" aria-labelledby="reaction-title" id="reaction" hidden>
-    <h2 id="reaction-title">Was sich verschoben hat</h2>
+    <h2 id="reaction-title">Was ist passiert?</h2>
     <ol id="latest" aria-live="polite"></ol>
   </section>
   <details class="sidecar" id="compare">
-    <summary>Spielvarianten vergleichen</summary>
-    <p>Jeder mögliche nächste Zug wird einmal ausgeführt. Danach spielen dieselben Fraktionen nach ihren Regeln weiter.</p>
-    <button type="button" id="evaluate" class="button">Varianten berechnen</button>
+    <summary>Folgen vergleichen</summary>
+    <p>Schau, wie die Partie nach jedem deiner möglichen Züge enden würde.</p>
+    <button type="button" id="evaluate" class="button">Mögliche Enden zeigen</button>
     <div id="variants"></div>
   </details>
   <details class="sidecar">
-    <summary>Partieprotokoll und Quellen</summary>
+    <summary>Alle Züge und Quellen</summary>
     <ol id="history"></ol>
-    <p>Fiktive Szenarien und Modellwerte. Die Quellen geben Anstöße zum Fall und bestimmen keine Echtheits- oder Machtwerte.</p>
+    <p>Die Quellen lieferten den Anstoß. Fälle und Spielwerte sind erfunden.</p>
     <ul id="sources"></ul>
   </details>
   <footer>
-    <span>Epistemic Wars 0.4</span>
-    <a href="https://github.com/jdistlr/epistemic-wars">Repository und Regeln</a>
+    <span>Epistemic Wars 0.4.1</span>
+    <a href="https://github.com/jdistlr/epistemic-wars">Spielregeln und Code</a>
   </footer>
 </main>
-<script type="module" src="./src/board-ui.js?v=0.4.0"></script>
+<script type="module" src="./src/board-ui.js?v=0.4.1"></script>
 </body>
 </html>

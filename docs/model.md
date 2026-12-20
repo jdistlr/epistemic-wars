@@ -1,22 +1,22 @@
-# Modell
+# Die Regeln hinter dem Brett
 
-## Was die Simulation trennt
+Du kannst die Schlagzeile haben, während eine andere Seite das Geld und eine dritte den Datenzugang kontrolliert. Schau am Ende auf alle sechs Felder.
 
-| Machtzentrum | Was sich messen lässt |
+| Auf dem Brett | Was das Spiel zeigt |
 | --- | --- |
-| Deutung | Reichweite der Fraktionen. Eine frühe Meldung erhöht zusätzlich den öffentlichen Druck. |
-| Prüfung | Zwei getrennte Urteile, Prüfende und die offizielle Korrektur. |
-| Mandat | Wer Zugang für einen Folgefall geben oder selbst prüfen darf. |
-| Infrastruktur | Zuständiger Betrieb und offene Prüfaufträge. Die gemeinsame Methode und der Dienst senken den Rückstand unterschiedlich. |
-| Bündnisse | Angebote, Annahmen und Zugriff auf die erste Förderreserve. |
-| Budget | Mittel pro Fraktion. Reguläre Prüfungen, Sonderprüfungen und gemeinsame Infrastruktur konkurrieren um dasselbe Geld. |
+| **Wer bekommt Gehör?** | Wer die größte Reichweite hat. Eine Meldung vor der Prüfung erhöht auch den Druck auf die Hausleitung. |
+| **Was ist geprüft?** | Welche Verdachtsmomente bestätigt oder entkräftet sind und ob die Korrektur offiziell festgehalten wurde. |
+| **Wer darf an die Daten?** | Ob jedes Team prüfen kann oder eine Stelle den Zugang freigibt. |
+| **Wer arbeitet die Fälle ab?** | Wer die Prüfung betreibt und wie viele Aufträge noch offen sind. |
+| **Wer hält zusammen?** | Welche Seiten sich verbündet haben. In Zug drei gehen bis zu zwei Budgetpunkte an die Seite, die das erste Bündnis geschlossen hat. |
+| **Wer hat das meiste Geld?** | Wer gerade die meisten Budgetpunkte hat. Die Leiste unter dem Brett zeigt das Geld jeder Seite. |
 
-Die Szenarien teilen dieselben Regeln. Im Archiv steht die Redaktion für den etablierten Prüfträger, im Konzern der Lenkungskreis. Ein Führungszirkel erhält Macht durch Zuständigkeiten und früh verfügbare Mittel. Das interne Netzwerk kann Belege und Koalitionen gewinnen, braucht für Dauerwirkung aber ein Mandat. Die Simulation modelliert diese Mechanismen über Startpositionen und Verfahren. Historische und demografische Muster bleiben Fragen für die Fallrecherche.
+## Zum Ausprobieren
 
-## Indiz, Lesart, Regel
+Finanziere im dritten Zug die gemeinsame Prüfung oder beauftrage die Prüffirma. Die gemeinsame Prüfung kostet zwei Budgetpunkte und erledigt zwei Aufträge. Die Firma kostet einen Punkt, erledigt drei Aufträge und betreibt den Zugang zum Dienst. Im nächsten Zug kannst du bei beiden Lösungen freien Datenzugang festschreiben, wenn du ein Bündnis und eine offizielle Korrektur hast. Bleibt die Freigabe bei einer Stelle, kann eine andere Seite später Geld für eine Sonderprüfung ausgeben. Das gilt dann für diesen einen Fall.
 
-Ein Wissenschaftsaudit kann auf reale Abweichungen hinweisen. Wer für ein Audit Daten publiziert, wird zugleich leichter untersucht. Das Institut kann einen Teilbefund bestätigen und einen anderen durch Nachmessung relativieren. Die einzelnen Schritte bleiben in der [Indiziensammlung](../signale.html) unterscheidbar. Sie liefern Recherchefragen und Entwürfe für Regeln.
+## Was aus der Welt stammt
 
-In der Partie sind die zwei Teilbefunde festgelegt. Die Züge verändern, ob und von wem sie erhoben werden, wie viel Aufmerksamkeit sie bekommen und welche Rechte daraus entstehen. Die Anfangsmittel, die Prüfraten und die Reaktionen der Fraktionen sind gesetzte Modellannahmen.
+Ein im Spiel festgelegter Messfehler lässt sich früher oder später entdecken. Wer ihn entdeckt, was die Öffentlichkeit davon erfährt und wer anschließend Zugang bekommt, hängt von den Zügen ab. Budgets und Reaktionen sind Spielannahmen. **Folgen vergleichen** ändert deinen nächsten Zug und lässt danach dieselben Regeln weiterlaufen.
 
-Der Vergleich isoliert die Wahl genau eines Zugs. Jede Variante lässt danach dieselben Reaktionsregeln laufen. Die Ergebnisse sind Szenariovarianten. Häufigkeiten, Wahrscheinlichkeiten und weltweite Prognosen lassen sich daraus nicht ableiten.
+Der Startfall geht auf die Debatte um ein Wissenschaftsaudit zurück. Die Indiziensammlung hält pro Beobachtung fest, welche Frage offen ist und welche Spielregel daraus entstanden ist. [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)

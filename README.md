@@ -1,24 +1,20 @@
 # Epistemic Wars
 
-*Wer prüft die Prüfer?*
-
-Zwei Messreihen fallen auf. Die Nachprüfung bestätigt einen Fehler und entkräftet den zweiten Verdacht. Während die Redaktion am Korrekturtext feilt, handeln vier Fraktionen aus, wer bei der nächsten Meldung überhaupt in die Originale schauen darf.
+Die Redaktion hat Platz für eine Korrektur. Um den Schlüssel zum Archiv wird noch verhandelt.
 
 **[Das offene Archiv spielen](https://jdistlr.github.io/epistemic-wars/)**
 
-Du hast sechs Züge. Sichere Daten, verbünde dich oder finanziere eine Prüfung. Dann trifft der nächste Verdacht das Prüfnetzwerk selbst. Das Ende zeigt, wessen Version zirkuliert, was geprüft wurde und wer beim nächsten Mal Zugang hat.
+Zwei Messreihen einer Studie sehen verdächtig aus. Das **Magazin** will heute berichten. Das **Prüfkollektiv** will die Rohdaten. Die **Hausleitung** entscheidet über die Freigabe. Die **Prüffirma** verspricht, den Rückstand abzubauen.
 
-## Zwei Spielwelten, ein Brett
+Du spielst eine dieser vier Seiten. Nach sechs Zügen siehst du, wer Gehör gefunden hat, was geprüft wurde und wer beim nächsten Verdacht an die Daten darf.
 
-| Spielwelt | Der Streit |
-| --- | --- |
-| **Das offene Archiv** | Eine wissenschaftliche Korrektur bedroht das Ansehen der Redaktion und das Monopol auf den Prüfweg. |
-| **Transformation im Konzern** | Ein internes Netzwerk bringt die Fortschrittsberichte eines alten Führungskreises ins Wanken. Budget, Mandat und Verfahren werden neu verhandelt. |
+Im zweiten Fall geht es um die Zukunft eines Konzerns. Ein internes Netzwerk bringt die grünen Fortschrittsberichte der Führung ins Wanken. Beim nächsten Bericht zeigt sich, wer den neuen Zahlen widersprechen darf.
 
-Spiele eine Fraktion, schau der Partie zu oder vergleiche die Folgen möglicher Züge. Der zweite Hinweis bleibt derselbe.
+[Die ersten zwei Züge](docs/gameplay.md) · [Die Regeln hinter dem Brett](docs/model.md) · [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
 
-## Woher die Fälle kommen
+<details>
+<summary>Entwicklung</summary>
 
-Danischs [Kommentar zum Wissenschaftsaudit](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) war der Anstoß. Recherche und Gegenprüfung stehen getrennt in der [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html). Sie wächst mit weiteren Fällen. Die Zahlen auf dem Brett sind Spielwerte.
+[Code und Tests](docs/engineering.md) · [Oberfläche](docs/design.md) · [Änderungen](docs/audit.md)
 
-[Spielregeln](docs/gameplay.md) · [Modell](docs/model.md) · [Design](docs/design.md) · [Engineering](docs/engineering.md) · [Audit](docs/audit.md)
+</details>

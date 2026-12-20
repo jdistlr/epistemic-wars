@@ -1,9 +1,7 @@
 # Repository guidance
 
-- Keep `epistemic-wars` lowercase in repository paths only. Use `Epistemic Wars` as the product name in visible UI, documentation and headings.
-- The engine must remain platform-neutral, deterministic and runnable in Node. Run `npm test` for every change. Keep UI updates independent of simulation rules.
-- Preserve source provenance and make speculative assumptions explicit. Never label imported signals or model outputs as verified real-world measurements.
-- Use the existing visual tokens and layout contracts in `docs/design.md`. Avoid decorative metrics, duplicated copy, unnecessary dependencies and inert interactions. Test touch, keyboard and desktop layouts.
-- Keep README direct and GitHub-native. Detailed model explanations belong in `docs/model.md`; rules and controls in `docs/gameplay.md`.
-
-- User-facing exploratory documentation and UI copy are German. Keep implementation identifiers, schema and internal engineering documentation in English. Separate accessible gameplay from future Full Advanced Mode.
+- Use `epistemic-wars` for repository paths and **Epistemic Wars** as the visible name.
+- Keep the engine deterministic and runnable in Node. Keep rule changes separate from UI changes and run `npm test` before publishing.
+- Write the UI and player guides in plain German. Use English for implementation identifiers and engineering docs. Keep future expert controls out of the first-time path.
+- Keep sources, observations and game assumptions distinct. Label simulated values as such.
+- Follow the layout in [Oberfläche](docs/design.md). Check touch, keyboard and desktop behavior. Give each control a real action.

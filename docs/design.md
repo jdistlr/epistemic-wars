@@ -1,15 +1,10 @@
-# Design
+# Oberfläche
 
-Die Oberfläche ist ein Spieltisch. Auf großen Bildschirmen stehen Lage und Zugwahl nebeneinander. Mobil rücken die Entscheidungen direkt unter die Fallbeschreibung. Zwei Spalten zeigen die sechs Machtzentren. Das Protokoll und der Variantenvergleich öffnen sich bei Bedarf.
+Die erste Ansicht beantwortet drei Fragen. Was ist vorgefallen? Wen spiele ich? Was kann ich jetzt tun?
 
-| Element | Aufgabe |
-| --- | --- |
-| Falldatei | Strittiger Befund und Status der Prüfung. |
-| Fraktionen | Gleichbleibende Farben, Klarname, Mittel und Reichweite. |
-| Züge | Kurze Verben, unmittelbare Konsequenz und Kosten vor der Wahl. |
-| Machtbrett | Jede veränderte Zelle bleibt bis zum nächsten Zug markiert. |
-| Auswertung | Künftiges Zugangsrecht, geprüfter Befund und Reichweite. |
+- Auf dem Handy kommt die Zugwahl direkt nach der Fallbeschreibung. Auf breiten Bildschirmen steht das Brett daneben.
+- Die Züge nennen Folgen und Kosten vor dem Klick. Die sechs Fragen auf dem Brett zeigen, wo sich nach dem Zug etwas geändert hat.
+- Das Protokoll und der Vergleich lassen sich bei Bedarf aufklappen. Die aktuelle Runde und der Fokus sind auch ohne Farberkennung sichtbar.
+- Die Oberfläche verwendet Systemschriften, native Steuerelemente und mindestens 44 Pixel hohe Zugknöpfe. Wer weniger Bewegung eingestellt hat, sieht die geänderten Felder ohne Animation.
 
-Systemschrift und Georgia funktionieren ohne Schriftabruf. Native Auswahlen, Aufklappbereiche und mindestens 44 Pixel hohe interaktive Flächen tragen die Bedienung. Fokusmarkierungen und Zustandswörter machen die Oberfläche unabhängig von Farbe. Die kurze Hervorhebung geänderter Felder folgt der Systemeinstellung für reduzierte Bewegung.
-
-Die [GitHub Primer Foundation](https://primer.style/foundations/) ist eine Referenz für responsive Flächen und klare Zustände. Die [Diátaxis-Dokumentationsstruktur](https://diataxis.fr/) inspiriert die Trennung von Spielregeln, Modell und Engineering.
+[Code und Tests](engineering.md)
