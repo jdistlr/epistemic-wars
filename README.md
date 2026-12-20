@@ -1,20 +1,41 @@
 # Epistemic Wars
 
-*Vier Tribes, sechs Machtzentren und eine Welt, die ihre Regeln mitten in der Partie ändert.*
+*Der Kampf um die Deutungshoheit.*
 
 Die Bewegung gewinnt die Debatte. Der Konzern bewilligt Personal. Die Verwaltung übernimmt den Prüfstandard. Im nächsten Zug beantragt die Bewegung Zugang zu einem Verfahren, das sie selbst auf den Weg gebracht hat.
 
 **[Die Welt spielen](https://jdistlr.github.io/epistemic-wars/)**
 
-Wissenschaft, Plattformen, Konzern und Verwaltung teilen sich ein Brett. Ein Zug kann am eigenen Ort Gehör verschaffen und andernorts einen Auftrag, eine neue Vorschrift oder einen Zugangsvorbehalt auslösen.
+## Vier Tribes
 
-| Tribe | Was er gut einsetzen kann |
-| --- | --- |
-| **Entzauberte** | Gehör und öffentlichen Druck auf geschlossene Zugänge. |
-| **Reformer** | Prüfberichte, mit denen sie ein Mandat einfordern können. |
-| **Institutionelle** | Budget, formale Zuständigkeit und Regelsetzung. |
-| **Disruptoren** | Betriebe und Technik, die andere Seiten brauchen. |
+### Die Entzauberten
 
-Wähle einen Tribe, steuere alle vier oder lass die Welt laufen und greif später ein. Die Partie bleibt dieselbe. Am Ende kannst du Einflussfelder, erlassene Regeln und gestartete Betriebe nebeneinander lesen.
+*Die Autorität der Anklage.*
+
+Sie öffnen Archive, holen interne Widersprüche auf die Bühne und machen es teuer, weiter zu schweigen. Im Spiel kann ihr Gegenruf auch der angegriffenen Geschichte neues Publikum verschaffen. Die Widerlegung ist draußen. Der Gegner dankt für die Reichweite.
+
+### Die Reformer
+
+*Die unbequeme Kunst des Belegens.*
+
+Sie prüfen auch die Behauptungen ihrer eigenen Komplizen. Ein Prüfbericht kann ihnen helfen, ein Mandat zu gewinnen und anderen die Akten zu öffnen. Bis dahin brauchen sie Zeit, Originale und Geld. Wer ihnen ein Bündnis anbietet, kann ihnen die Prüfung ermöglichen und bei der nächsten Entscheidung selbst mit am Tisch sitzen.
+
+### Die Institutionellen
+
+*Die Macht der Unterschrift.*
+
+Sie halten Personal, Budgets und Zuständigkeiten zusammen. Ihr Verfahren kann einen voreiligen Pranger aufhalten. Mit derselben Unterschrift können sie den neuen Prüfdienst zur einzigen zugelassenen Anlaufstelle machen. Die Ausnahme hat dann Aussichten auf eine Zweigstelle.
+
+### Die Disruptoren
+
+*Das Recht auf Skalierung.*
+
+Sie bringen in Betrieb, worüber alle anderen noch reden. Ihr Auftrag kann an einem Ort finanziert und am nächsten zur Voraussetzung für weitere Arbeit werden. Wer die alte Freigabestelle loswerden wollte, liest jetzt die Bedingungen des Betreibers.
+
+## Eine Welt, drei Spielweisen
+
+Wissenschaft, Plattformen, Konzern und Verwaltung teilen sich ein Brett. Gehör, Geld, Datenzugang, Prüfung, Mandate und Infrastruktur können bei verschiedenen Seiten liegen. Ein hier finanzierter Betrieb kann andernorts an einer Lizenz scheitern.
+
+Führe einen Tribe, plane die Züge aller vier oder schau zu und übernimm dieselbe Partie, wenn etwas kippt. Die Fälle aus der [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html) liefern dafür möglichen Zündstoff.
 
 [Erste Partie](docs/gameplay.md) · [Spielwelt](docs/spielwelt.md) · [Modell und Grenzen](docs/model.md) · [Quellen](docs/audit.md) · [Technik](docs/engineering.md)
