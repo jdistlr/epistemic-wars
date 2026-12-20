@@ -1,39 +1,31 @@
 # Spielwelt
 
-## Der Bruch
+## Das offene Archiv
 
-Dezember 2026. Überprüfen wird plötzlich skalierbar. Ein akademischer Titel, eine publizierte Behauptung und ein genehmigtes Forschungsprogramm besitzen nicht mehr dieselbe Überzeugungskraft wie zuvor. Zugleich entsteht eine neue Abhängigkeit von Technologie, Datenzugang und öffentlicher Aufmerksamkeit.
+An einer publizierten Studie tauchen zwei auffällige Messreihen auf. Ein anderes Journal hat seine Originale geschlossen. Seine Akte enthält keine vergleichbare Meldung. Du entscheidest, wie der Fund zur Prüfung kommt.
 
-Vier Tribes mobilisieren ihre jeweiligen Möglichkeiten. Die Entzauberten öffnen Archive, die Reformer bestehen auf belastbarer Prüfung, die Institutionellen verteidigen Verfahren und die Disruptoren industrialisieren den Prüfvorgang. Keine dieser Perspektiven ist automatisch richtig oder falsch.
+1. **Fund.** Hole die Öffentlichkeit, das Prüfkollektiv oder die Redaktion ins Verfahren.
+2. **Prüfung.** Wähle zwischen unabhängigen Teams, der Redaktion und einem schnellen Prüfdienst. Die Prüfung bestätigt einen Fehler und entkräftet eine zweite Auffälligkeit.
+3. **Infrastruktur.** Finanziere einen Prüfverbund, buche Rechenkapazität im Paket oder belasse die Arbeit beim Journal. Mittel, Bearbeitungszeit und die Warteschlange ändern sich.
+4. **Abkommen.** Sichere externen Zugang, überlasse die Freigabe dem Prüfträger oder veröffentliche einen Vorbehalt.
+5. **Gegenprobe.** Eine Nachwuchsgruppe meldet einen Fehlerhinweis gegen das Prüfnetzwerk selbst. Du kannst den normalen Prüfweg nutzen, eine Sonderprüfung bezahlen oder den Zugangskonflikt öffentlich machen.
 
-Die Spielwelt fragt, wie Autorität verschoben wird: Kann ein öffentlicher Verdacht institutionelle Entscheidungen erzwingen? Kann ein Unternehmen ohne kulturelle Legitimität das Wissen einer Gesellschaft prägen? Wann lässt sich Aufmerksamkeit in tatsächliche Arbeit übersetzen, und wann bleibt sie bloßer Status?
+Nichts an der zweiten Meldung ändert sich zwischen den Verläufen. Ihre Behandlung folgt aus den zuvor eingeräumten Rechten. Wer den außergewöhnlichen Zugang einmal bezahlen kann, hat damit noch kein allgemeines Recht geschaffen.
 
-## Einsteigen
+Im Zuschauermodus hält der Beispiellauf vor der Gegenprobe an. Einzelne Züge lassen sich zurücknehmen. Ein gemerkter Verlauf bleibt beim Neustart im selben Tab als Vergleich sichtbar.
 
-Die Startseite führt zuerst zu drei Fällen. Im Konzern geht es um ein Transformationsmandat, im Audit um die Berichtigung und in der Vertragsrunde um den Preis eingesparter Arbeit. Der Zuschauermodus hält am Beschluss an. Anschließend lässt sich entscheiden, ob die umstrittene Klausel gilt, geändert wird oder der Befund ohne Beschluss veröffentlicht wird.
+## Falllabor und Realitätscheck
 
-Im [Realitätscheck](../welt.html) wechseln drei fiktive Erklärungen für dieselbe Umsatzentwicklung. Welche Erklärung für Accenture zutrifft, ist aus der Konzernprognose allein nicht ableitbar.
+[Kurze Fallpartien](../prototypes/falllabor.html) variieren dieselbe Organisationsfrage über Konzerntransformation, wissenschaftliche Korrektur und Vertragsrunde. Im [Realitätscheck](../welt.html) führen drei konstruierte Erklärungen zur selben Umsatzentwicklung. Welche Erklärung für Accenture zutrifft, ist aus der Konzernprognose allein nicht ableitbar.
 
-## Campaign
+## Weltkarte
 
-1. Wähle einen Tribe. Seine Stärken und besondere Aktion unterscheiden sich von denen der anderen.
-2. Wähle eine Region und eines der sechs Machtzentren. Die farbigen Anteile zeigen dir, wer dort gerade Einfluss besitzt.
-3. Entscheide, was du tun möchtest: eine Behauptung prüfen, öffentlich Stellung beziehen, eine Kooperationsgeste machen, die Fähigkeit deines Tribes nutzen oder Mittel für später sammeln.
-4. Die drei Rivalen ziehen autonom. Neue Ereignisse verändern die Lage. Achte auch auf Vertrauen, Beleglage und Spannung.
-5. Nach zehn Runden gewinnt, wer seit Spielbeginn am meisten Macht hinzugewonnen hat. Fällt das gemeinsame Vertrauen zu weit, verlieren alle.
+Vier Tribes konkurrieren über sieben hypothetische Großregionen und sechs Arenen. Wähle Ziel und Aktion. Die drei Rivalen ziehen danach autonom. Die Punktwertung kombiniert Zuwachs an Einfluss, Fraktionsschwerpunkte, Glaubwürdigkeit und Handlungskapazität. Am Ende zeigt die Weltkarte zusätzlich absolute Einflussposition und Handlungskapazität. Unter der Vertrauensschwelle endet der Lauf als gemeinsamer Verlust.
 
-Es gibt keine moralisch richtige Standardstrategie. Du kannst öffentlich lauter werden und dabei Glaubwürdigkeit verlieren; du kannst Vertrauen erhalten und dennoch Einfluss an andere abgeben.
+Die Weltkarte ist ein getrenntes Zahlenmodell. Ihre Regionalgewichte entsprechen keiner Erhebung realer Staaten. Die Hauptpartie schreibt keine Werte in die Weltkarte.
 
 ## Mastermind
 
-Hier spielst du nicht mehr gegen die Rivalen. Du beobachtest sie. Wähle eine Spielwelt: schleichender Wandel, offene Wissenschaft, ein KI-Schub, eine Vertrauenskrise oder knappe Mittel. Starte den Versuch, um viele alternative Verläufe unter denselben Ausgangsannahmen zu berechnen.
+Mastermind wiederholt autonome Weltläufe. Innerhalb eines Vergleichs liegen Ort, Typ und Stärke äußerer Ereignisse fest. Datenzugang und institutionelle Hürden werden jeweils einzeln geändert. Der Startwert macht die Experimente reproduzierbar.
 
-Du erfährst, wer in der Modellwelt häufiger gewinnt, wie stabil das Vertrauen bleibt, wie sich die Regionen unterscheiden und wo Reichweite und tatsächliche Handlungsmacht auseinanderklaffen.
-
-Die optionalen Einstellungen erlauben bereits Änderungen an Datenzugang, KI-Kapazität, institutionellen Hürden und Schockintensität. Die Ergebnisse sind keine Prognosen über reale Staaten oder Menschen.
-
-## Ausblick: Full Advanced Mode
-
-Eine separate Expertensicht wird die Stellschrauben der Engine systematisch exponieren: regionale Startprofile, Netzwerkstruktur, individuelle Agentenstrategien, Verteilungen der Parameter, Rückkopplungen, alternative Kausalmodelle und Sensitivitätsanalyse. In dieser Sicht ist präzise Fachterminologie ausdrücklich erwünscht. Der normale Spieleinstieg bleibt übersichtlich.
-
-Echte empirische Kalibrierung und kontinuierlich eingelesene Weltimpulse sind separate Erweiterungen. Das Spiel darf keine fiktiven Werte als Messungen ausgeben.
+Bei einem frühen Abbruch hält die mittlere Verlaufslinie den letzten Zustand der betreffenden Simulation fest. Sieganteile gelten für die gewählten Strategien, Zeiträume und Koeffizienten.

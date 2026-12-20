@@ -6,7 +6,13 @@ Epistemic Wars ist ein exploratives agentenbasiertes Modell. Es macht konkurrier
 
 Die Dokumentation orientiert sich am [ODD-Protokoll](https://www.usgs.gov/publications/odd-protocol-describing-agent-based-and-other-simulation-models-a-second-update), das Zweck, Modellbestandteile, Ablauf und Rückkopplungen voneinander trennt.
 
-## Was wird simuliert?
+## Die Hauptpartie
+
+Das offene Archiv ist eine deterministische Folge von fünf Entscheidungen. Die Befundlage wird pro Fall gehalten. Ein Fehler wird bestätigt und eine andere Auffälligkeit entkräftet. Bearbeitungsdauer, Mittel, Zugangsrechte, ausstehende Hinweise und die Verantwortlichkeit des Prüfträgers ändern sich durch die Züge. Die zweite Meldung ist unabhängig vom ersten Verlauf konstant. Wer sie bearbeiten darf, folgt aus der Entscheidung über das Prüfverfahren.
+
+Ein Verfahren mit direktem Einsichtsrecht öffnet den Datensatz für qualifizierte Teams. Eine bezahlte Sonderprüfung klärt einen Einzelfall und belässt das allgemeine Recht unverändert. Die Zahlen gehören zur fiktiven Episode. Der langfristige Makroeffekt bleibt Gegenstand der getrennten Weltkarte.
+
+## Was simuliert die Weltkarte?
 
 - Vier Fraktionen mit eigener Orientierung, priorisierten Machtzentren, Glaubwürdigkeit, Mitteln und regionaler Handlungskapazität.
 - Sieben fiktive Großregionen mit jeweils sechs Arenen. Die vier Einflussanteile pro Arena ergeben stets 100 Prozent. Die Verbindungen zwischen Regionen sind Modellannahmen.
@@ -15,7 +21,7 @@ Die Dokumentation orientiert sich am [ODD-Protokoll](https://www.usgs.gov/public
 
 ## Wie die Welt sich verändert
 
-Jede Runde umfasst ein Ereignis, die Auswahl einer Region und Arena, die Handlungen der vier Fraktionen, die Ausbreitung von Effekten über Netzwerkverbindungen, Rückkopplungen, den Abbau von Aktivierung, die Regeneration der Mittel und die Speicherung des neuen Zustands.
+Jede Runde umfasst ein Ereignis, die Auswahl einer Region und Arena, die Handlungen der vier Fraktionen, die Ausbreitung von Effekten über Netzwerkverbindungen, Rückkopplungen, den Abbau von Aktivierung, die Regeneration der Mittel und die Speicherung des neuen Zustands. Runde 0 zeigt den Zustand vor dem ersten Ereignis. Ein Rundenwert enthält seit 0.3.0 die Effekte der abgeschlossenen Runde. Der nächste Impuls wird danach angewendet.
 
 In der Campaign zieht der Spieler zuerst; im Mastermind rotiert der erste Akteur. Ein pseudorandomisierter Generator mit festem Seed macht gleiche Versuchskonfigurationen reproduzierbar. Globales Vertrauen unter 15 beendet den Lauf als Kollaps.
 

@@ -17,8 +17,8 @@ Fraktionsfarben bleiben über Auswahl, Balken und Auswertungen hinweg konsistent
 
 ## Mobile zuerst
 
-- Fälle, Campaign, Mastermind und Codex sind mobil über eine untere Navigation erreichbar. Der Einstieg führt direkt zu einer konkreten Entscheidung.
-- Einstieg: kurze Fallbeschreibungen und direkte Links ins Spiel oder zum Realitätscheck. Die Fraktionswahl erfolgt innerhalb der Campaign.
+- Spielen, weitere Fälle, Weltkarte, Mastermind und Codex sind mobil über eine untere Navigation erreichbar. Der Einstieg öffnet den ersten Fund im offenen Archiv.
+- Hauptpartie: Szene und Entscheidungen stehen vor dem Machtbrett. Auf schmalen Displays folgt ein zweispaltiges Brett unter den Entscheidungen. Die Fraktionswahl erfolgt innerhalb der Weltkarte.
 - Campaign: Ereignis, Region, Auswahl der Arena, Zug und Reaktionen stehen im Vordergrund. Ranglisten und vertiefende Kennzahlen folgen erst danach.
 - Regionenauswahl mobil als kompakte Auswahlliste; sechs Arenen auf einem zweispaltigen Raster. Eine direkte Aktion führt in den gewählten Machtbereich.
 - Große Bedientasten, Fokuszustände, klare Auswahl und ungestörte Scrollflächen. Die Desktopansicht nutzt dagegen den Platz für parallele Übersicht.
@@ -41,3 +41,8 @@ Die [Frontend-App-Builder-Skill-Praxis](https://github.com/openai/plugins/blob/m
 In der Fallansicht stehen öffentliche Ansage und tatsächliche Beschlussklausel zusammen. Der Zuschauermodus hält an der Wendung an. Die Einblendung respektiert die Systemeinstellung für reduzierte Bewegung. Statusfelder zeigen die tatsächlich veränderten Rechte.
 
 Der Realitätscheck enthält Quellenwerte mit Zeitbezug und davon getrennte Modellverläufe. Die Varianten zeigen denselben Gesamterlös und unterscheiden Preise, Mengen, Arbeitsstunden und Beiträge aus Zukäufen.
+
+
+## Die visuelle Gegenprobe
+
+Die Zeitleiste zeigt die fünf Stationen des Falls. Eine geänderte Zelle im Machtbrett markiert die Folge des letzten Zuges. Das Entscheidungsprotokoll nennt den Grund. Der Zuschauermodus endet vor der Gegenprobe und überlässt den letzten Eingriff dem Spieler. Der Vergleich zeigt Beschluss, Prüfträger, Zugangsrecht und Folge des nächsten Hinweises nebeneinander.

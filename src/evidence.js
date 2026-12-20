@@ -1,4 +1,4 @@
-import { baseline, evaluate, growth, scenarios } from './economics.js?v=0.2.0';
+import { baseline, evaluate, growth, scenarios } from './economics.js?v=0.3.0';
 
 const labels = {
   established: 'Bestand',

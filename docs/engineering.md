@@ -16,6 +16,7 @@ No dependency installation or bundling is required. GitHub Pages serves the repo
 | --- | --- |
 | `data/world.js` | Scenario, tribe, arena and source definitions |
 | `data/impulses.example.json` | Valid example of a sourced hypothetical impulse |
+| `src/archive.js`, `src/archive-ui.js`, `src/archive.css` | Archive episode rules, accessible presentation, and layout |
 | `src/engine.js` | DOM-independent deterministic transition and aggregation functions |
 | `src/worker.js` | Reproducible simulation scheduler |
 | `prototypes/falllabor.html` | Shared authored case machine and playable scenes |
@@ -23,7 +24,7 @@ No dependency installation or bundling is required. GitHub Pages serves the repo
 | `src/evidence.js` | Rendering and scenario selection for the evidence page |
 | `src/app.js` | Interaction, rendering and local state |
 | `src/style.css` | Visual system and responsive layout |
-| `tests/engine.test.js` | Conservation, determinism, scenario effects and input validation |
+| `tests/` | Archive paths, state and access rules, macro invariants, evidence arithmetic and input validation |
 
 See the [model reference](model.md), [game design](gameplay.md) and [design specification](design.md) for the corresponding contracts. The engine is exploratory rather than empirically calibrated; the impulse interface permits structured external observations, but no live ingestion is currently configured.
 

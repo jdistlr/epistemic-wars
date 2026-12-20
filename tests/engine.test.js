@@ -19,3 +19,23 @@ test('policy, data access, and friction do not change external events', () => {
   assert.deepEqual(eventsFor({ friction: .8 }), baseline);
   assert.deepEqual(eventsFor({}, ['adaptive', 'attack', 'stability', 'scale']), baseline);
 });
+
+test('round zero precedes the first event and recorded turns exclude the next event', () => {
+  const left = createGame({ seed: 42, player: 1 });
+  const right = createGame({ seed: 42, player: 1, impulses: [
+    { round: 2, title: 'Runde zwei', region: 1, arena: 0, source: 'https://example.com', trust: -10 }
+  ] });
+  assert.equal(left.history[0].round, 0);
+  assert.notEqual(left.history[0].trust, aggregate(left).trust);
+  const decision = { region: 1, arena: 0, action: 'audit' };
+  turn(left, decision);
+  turn(right, decision);
+  assert.deepEqual(left.history[1], right.history[1]);
+  assert.notEqual(aggregate(left).trust, aggregate(right).trust);
+});
+
+test('impulse provenance requires an actual HTTP(S) URL', () => {
+  const entry = { title: 'Signal', round: 1, region: 1, arena: 0 };
+  assert.throws(() => validateImpulses([{ ...entry, source: 'https://' }]), /gültige HTTP/);
+  assert.equal(validateImpulses([{ ...entry, source: 'https://example.com' }])[0].source, 'https://example.com/');
+});
