@@ -3,6 +3,7 @@ import { actionTitle, advanceWorld, axes, beginWorld, choicesAt, factionResult, 
 const byId = id => document.getElementById(id);
 const siteName = id => sites[id]?.name ?? 'Die Welt';
 const tribeName = id => tribes[id].name;
+const collective = id => id === 'dissent' || id === 'order' ? tribeName(id) + 'n' : tribeName(id);
 const IDs = Object.keys(tribes);
 const effectPriority = {
   rule: 0, counter: 1, work: 2, alliance: 3, campaign: 4, commission: 5,
@@ -37,7 +38,7 @@ function ruleLabel(rule) {
 }
 
 function titleAndText(line) {
-  const faction = 'Die ' + tribeName(line.actor);
+  const faction = 'Die ' + collective(line.actor);
   const local = siteName(line.site);
   switch (line.type) {
     case 'rule': {
@@ -62,7 +63,7 @@ function titleAndText(line) {
     case 'alliance':
       return [
         line.accepted ? 'Ein Bündnis wird handlungsfähig' : 'Das Bündnis kommt nicht zustande',
-        faction + ' und die ' + tribeName(line.peer) + ' ' + (line.accepted ? 'legen Mittel und Zugriff zusammen.' : 'haben am gewählten Ort noch zu wenig gemeinsam.')
+        faction + ' und die ' + collective(line.peer) + ' ' + (line.accepted ? 'legen Mittel und Zugriff zusammen.' : 'haben am gewählten Ort noch zu wenig gemeinsam.')
       ];
     case 'campaign':
       return [
@@ -79,7 +80,7 @@ function titleAndText(line) {
       return [
         axes[line.axis] + ' · ' + local,
         (line.from.owner !== line.to.owner
-          ? 'Die ' + tribeName(line.to.owner) + ' übernehmen den Zugriff'
+          ? 'Die ' + collective(line.to.owner) + ' übernehmen den Zugriff'
           : faction + ' verschieben den Einfluss von ' + line.from.grip + ' auf ' + line.to.grip) + '.'
       ];
     case 'finding': return ['Ein Prüfbericht liegt vor', faction + ' legen im Bereich ' + local + ' einen eigenen Bericht vor.'];
