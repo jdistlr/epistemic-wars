@@ -4,69 +4,71 @@
 
 Was bleibt von Autorität, wenn Überprüfung billiger wird als Behauptung?
 
-Vier Tribes kämpfen um sechs gesellschaftliche Machtzentren. Jeder beansprucht die Wahrheit für sich – und jeder versteht etwas anderes unter Macht. Eine spielbare Versuchsanordnung für die Wissenskrise unserer Zeit.
+Vier Tribes kämpfen um sechs gesellschaftliche Machtzentren. Jeder beansprucht die Wahrheit für sich und jeder versteht etwas anderes unter Macht.
 
-**[Spiel öffnen](https://jdistlr.github.io/epistemic-wars/)** · [Spielwelt](docs/gameplay.md) · [Simulationsmodell](docs/model.md)
-
----
+**[Spiel öffnen](https://jdistlr.github.io/epistemic-wars/)**
 
 ## Das Spielfeld
 
-Ein Titel war einmal ein Vertrauensvorschuss. Eine Publikation ein Qualitätsversprechen. Eine gut platzierte Empörung ein öffentlicher Ausnahmezustand. Nun konkurrieren diese Währungen mit automatisierten Prüfungen, Plattformreichweite und industrieller Handlungsmacht.
+Ein Titel war einmal Vertrauensvorschuss, eine Publikation Qualitätsversprechen, Empörung ein Ausnahmezustand. Nun konkurrieren diese Währungen mit KI-Prüfungen, Plattformreichweite und industrieller Handlungsmacht.
 
-Das Absurde daran: Eine Institution kann fachlich recht haben und öffentlich verlieren. Ein Aktivist kann eine Debatte gewinnen, ohne eine einzige belastbare Veränderung zu erreichen. Ein Algorithmus kann tausend verdächtige Befunde liefern, ohne einen einzigen geklärt zu haben.
+Das Absurde: Eine Institution kann fachlich recht haben und öffentlich verlieren. Ein Aktivist kann eine Debatte gewinnen, ohne etwas zu verändern. Ein Algorithmus kann tausend verdächtige Befunde liefern, ohne einen einzigen geklärt zu haben.
 
-### Die Entzauberten — Die Autorität der Anklage
+### Die Entzauberten
 
-Sie machen das Unsichtbare sichtbar. Archive öffnen, Widersprüche finden, unantastbare Selbstbilder beschädigen. Ihre Währung ist der öffentliche Kontrollverlust der anderen.
+*Die Autorität der Anklage.*
 
-Doch auch Aufdeckung kann zum Geschäftsmodell werden. Wer vom Skandal lebt, muss irgendwann entscheiden, ob er noch nach Fehlern sucht oder bereits auf Fehler hofft. Im Spiel können die Entzauberten die öffentliche Bühne erobern und trotzdem Vertrauen verbrauchen.
+Archive öffnen, Widersprüche finden, unantastbare Selbstbilder beschädigen. Ihre Währung ist der öffentliche Kontrollverlust der anderen.
 
-### Die Reformer — Die unbequeme Kunst des Belegens
+Doch auch Aufdeckung kann zum Geschäftsmodell werden. Wer vom Skandal lebt, muss irgendwann entscheiden, ob er noch nach Fehlern sucht oder bereits auf Fehler hofft. Sie können die Bühne erobern und dabei Vertrauen vernichten.
 
-Sie wollen wissen, ob etwas stimmt, und nicht bloß, wer es gesagt hat. Eine Behauptung muss nachvollziehbar sein, auch wenn sie von den eigenen Komplizen stammt. Sie investieren in offene Daten, unabhängige Prüfung und Wiederholbarkeit.
+### Die Reformer
 
-Ihr Dilemma ist der Takt der Gegenwart: Ein Verdacht braucht Sekunden, eine Replikation womöglich Monate. Wer sorgfältig arbeitet, verliert unter Umständen das Rennen um die Aufmerksamkeit.
+*Die unbequeme Kunst des Belegens.*
 
-### Die Institutionellen — Die Macht der Unterschrift
+Sie wollen wissen, ob etwas stimmt, auch wenn es die Behauptung der eigenen Komplizen ist. Offene Daten, unabhängige Prüfung und Wiederholbarkeit sind ihre Werkzeuge.
 
-Sie kontrollieren Zugänge, Budgets, Qualifikationen und die Verfahren, ohne die komplexe Organisationen kaum funktionieren. Ihre Legitimität beruht auf Kontinuität, Verantwortlichkeit und belastbaren Regeln.
+Ein Verdacht braucht Sekunden, eine Replikation womöglich Monate. Wer sorgfältig arbeitet, verliert unter Umständen das Rennen um die Aufmerksamkeit.
 
-Die Grenze zwischen Qualitätssicherung und Selbstschutz kann allerdings erstaunlich schmal werden. Das Verfahren, das einen voreiligen Pranger verhindert, kann auch die Aufklärung eines tatsächlichen Fehlers verschleppen. Ein Organigramm ist eben kein Wahrheitsbeweis.
+### Die Institutionellen
 
-### Die Disruptoren — Das Recht auf Skalierung
+*Die Macht der Unterschrift.*
 
-Sie wollen die Kosten des Prüfens radikal senken. Modelle, Agenten und Rechenkapazität verwandeln einen exklusiven Vorgang in industrielle Arbeit. Ihre Energie entsteht aus der Frage, warum man etwas hundertmal von Hand tun sollte, wenn es millionenfach automatisierbar wird.
+Sie kontrollieren Zugänge, Budgets, Qualifikationen und Verfahren. Ohne diese Strukturen wären komplexe Organisationen kaum handlungsfähig. Ihre Währung ist Legitimation durch Kontinuität, Verantwortlichkeit und belastbare Regeln.
 
-Doch eine Fehlannahme skaliert genauso gut wie ein guter Befund. Wer den alten Torwächter entmachtet, kann selbst zum neuen werden.
+Das Verfahren, das einen voreiligen Pranger verhindert, kann auch Aufklärung verschleppen. Qualitätssicherung und Selbstschutz liegen mitunter gefährlich nah beieinander. Ein Organigramm ist kein Wahrheitsbeweis.
 
-## Sechs Orte, an denen Macht greifbar wird
+### Die Disruptoren
 
-| Machtzentrum | Was dort entschieden wird |
+*Das Recht auf Skalierung.*
+
+Modelle, Agenten und Rechenkapazität verwandeln die exklusive Einzelprüfung in industrielle Arbeit. Warum hundertmal von Hand prüfen, wenn es millionenfach automatisierbar wird?
+
+Eine Fehlannahme skaliert genauso gut wie ein guter Befund. Wer den alten Torwächter entmachtet, kann selbst zum neuen werden.
+
+## Sechs Machtzentren
+
+| Arena | Wer entscheidet … |
 | :--- | :--- |
-| Daten & Archive | Wer die Originale sehen und prüfen darf |
-| Peer Review | Was als belastbar gilt |
-| Fördermittel | Welche Arbeit überhaupt stattfinden kann |
-| Öffentliche Bühne | Welche Geschichte in den Köpfen bleibt |
-| Titel & Zertifikate | Wer als legitim gilt und Zugang erhält |
-| KI-Infrastruktur | Wer die nächste Generation der Prüfwerkzeuge kontrolliert |
+| Daten & Archive | wer die Originale prüfen darf |
+| Peer Review | was als belastbar gilt |
+| Fördermittel | welche Arbeit stattfinden kann |
+| Öffentliche Bühne | welche Geschichte in den Köpfen bleibt |
+| Titel & Zertifikate | wer als legitim gilt und Zugang bekommt |
+| KI-Infrastruktur | wer die Prüfwerkzeuge kontrolliert |
 
-Daraus entstehen drei unterschiedliche Machtformen: industrielle Kapazität, bürokratische Entscheidungsmacht und narrative Reichweite. **Aktivistische Energie** ist die Fähigkeit, diese Mittel tatsächlich in Handeln zu übersetzen.
+Industrielle Kapazität, bürokratische Entscheidungsmacht und narrative Reichweite bilden unterschiedliche Machtformen. **Aktivistische Energie** entscheidet, ob daraus tatsächliches Handeln entsteht.
 
-Das ist auch die Ambivalenz zwischen Corporate-LinkedIn und wirklicher Initiative: Sichtbarkeit kann Menschen, Geld und Arbeit mobilisieren. Sie kann sich aber ebenso in einer endlosen Schleife aus Haltung, Applaus und Selbstbeschreibung erschöpfen. Andersherum kann unglamouröse Arbeit erheblichen Einfluss erzeugen, ohne je viral zu werden. Das Spiel trennt beides — unabhängig davon, welcher Tribe die Bühne betritt.
+Die Corporate-LinkedIn-Ambivalenz: Sichtbarkeit kann Menschen, Geld und Arbeit mobilisieren oder in einer Schleife aus Haltung, Applaus und Selbstbeschreibung enden. Unglamouröse Arbeit kann erheblichen Einfluss erzeugen, ohne viral zu werden. Das Spiel trennt Reichweite und Umsetzung bei allen Tribes.
 
 ## Spielen
 
-**Campaign** — Wähle deinen Tribe, entscheide, wo du eingreifst, und beobachte, wie die anderen drei reagieren. Zehn Runden. Ein gemeinsames Vertrauensproblem.
+**Campaign:** Wähle deinen Tribe und deine Eingriffe. Drei autonome Rivalen reagieren über sieben vernetzte Regionen. Zehn Runden, ein gemeinsames Vertrauensproblem.
 
-**Mastermind** — Was passiert, wenn Prüfungen schneller werden, Daten offenliegen oder Institutionen den Zugang erschweren? Lass viele mögliche Verläufe gegeneinander antreten. Es gibt keinen vorherbestimmten Sieger.
+**Mastermind:** Verändere Datenzugang, KI-Kapazität oder institutionelle Hürden. Lass bis zu 1.000 mögliche Verläufe pro Variante gegeneinander antreten und vergleiche Vertrauen, Beleglage und Spannung. Es gibt keinen vorherbestimmten Sieger.
 
 ## Herkunft
 
-Der Ausgangspunkt ist [Hadmut Danisch, 20. Dezember 2026](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) und die Debatte um KI-gestützte wissenschaftliche Audits. Weitere Perspektiven liefern [Bourdieus Kapitalformen](https://jan.ucc.nau.edu/~sj6/Bourdieu%2C%20The%20Forms%20of%20Capital.pdf), [Webers Bürokratiemodell](https://doi.org/10.1093/acrefore/9780190228637.013.166), Forschung zu [sozialer Verstärkung moralischer Empörung](https://doi.org/10.1126/sciadv.abe5641) und der [Bericht der National Academies zur Reproduzierbarkeit](https://doi.org/10.17226/25303).
+Ausgangspunkt: [Hadmut Danisch, 20. Dezember 2026](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) und die Debatte um KI-gestützte wissenschaftliche Audits. Denkgrundlagen: [Bourdieus Kapitalformen](https://jan.ucc.nau.edu/~sj6/Bourdieu%2C%20The%20Forms%20of%20Capital.pdf), [Webers Bürokratiemodell](https://doi.org/10.1093/acrefore/9780190228637.013.166), [soziale Verstärkung moralischer Empörung](https://doi.org/10.1126/sciadv.abe5641) und [wissenschaftliche Reproduzierbarkeit](https://doi.org/10.17226/25303). Keine empirische Typologie realer Menschen; die Spielwerte sind hypothetisch, keine Live-Messungen der Gesellschaft.
 
-Diese Ansätze sind Denkanstöße, keine empirische Schablone für die vier fiktionalen Tribes. Die Spielwerte sind hypothetisch, keine Live-Messungen der Gesellschaft.
-
----
-
-[Spielwelt](docs/gameplay.md) · [Simulationsmodell](docs/model.md) · [Design-Spezifikation](docs/design.md) · [Engineering](docs/engineering.md)
+[Spielwelt](docs/gameplay.md) · [Simulationsmodell](docs/model.md) · [Design](docs/design.md) · [Engineering](docs/engineering.md)

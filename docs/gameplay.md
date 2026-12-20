@@ -6,7 +6,7 @@ Dezember 2026. Überprüfen wird plötzlich skalierbar. Ein akademischer Titel, 
 
 Vier Tribes mobilisieren ihre jeweiligen Möglichkeiten. Die Entzauberten öffnen Archive, die Reformer bestehen auf belastbarer Prüfung, die Institutionellen verteidigen Verfahren und die Disruptoren industrialisieren den Prüfvorgang. Keine dieser Perspektiven ist automatisch richtig oder falsch.
 
-Die Spielwelt fragt, wie Autorität verschoben wird: Kann ein öffentlicher Verdacht institutionelle Entscheidungen erzwingen? Kann ein Unternehmen ohne kulturelle Legitimität das Wissen einer Gesellschaft prägen? Wann lässt sich Aufmerksamkeit in tatsächliche Arbeit übersetzen — und wann bleibt sie bloßer Status?
+Die Spielwelt fragt, wie Autorität verschoben wird: Kann ein öffentlicher Verdacht institutionelle Entscheidungen erzwingen? Kann ein Unternehmen ohne kulturelle Legitimität das Wissen einer Gesellschaft prägen? Wann lässt sich Aufmerksamkeit in tatsächliche Arbeit übersetzen, und wann bleibt sie bloßer Status?
 
 ## Einsteigen
 

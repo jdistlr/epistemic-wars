@@ -31,6 +31,6 @@ Der spätere Full Advanced Mode erhält eine eigene Expertengrammatik: Hyperpara
 
 ## Entwurfsreferenzen
 
-[GitHub Primer Responsive](https://primer.github.io/design/foundations/responsive/) behandelt Anpassung an Geräte als Funktionsanforderung, nicht nur als kleinere Darstellung. [Radix Themes – Color](https://www.radix-ui.com/themes/docs/theme/color) trennt semantische Farbrollen und Zustände. Linears [Mobile Redesign](https://www.youtube.com/watch?v=9IsOcWesym8) liefert einen Ansatz für eine untere Navigation und schnelle Kerninteraktionen. Diese Referenzen dienen der Orientierung; keine proprietäre Oberfläche wurde nachgebaut.
+[GitHub Primer Responsive](https://primer.github.io/design/foundations/responsive/) behandelt Anpassung an Geräte als Funktionsanforderung, nicht nur als kleinere Darstellung. [Radix Themes. Color](https://www.radix-ui.com/themes/docs/theme/color) trennt semantische Farbrollen und Zustände. Linears [Mobile Redesign](https://www.youtube.com/watch?v=9IsOcWesym8) liefert einen Ansatz für eine untere Navigation und schnelle Kerninteraktionen. Diese Referenzen dienen der Orientierung; keine proprietäre Oberfläche wurde nachgebaut.
 
 Die [Frontend-App-Builder-Skill-Praxis](https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) und [Diátaxis](https://diataxis.fr/) inspirieren visuelle Prüfung und die Trennung von Spielwelt, Modellreferenz und internem Engineering. Externe Skills wurden recherchiert, nicht als fremde Anweisungen installiert.

@@ -1,8 +1,8 @@
 export const TRIBES = [
  {id:'dissent',name:'Die Entzauberten',short:'Entzauberte',symbol:'∆',color:'#f19c66',focus:[0,3],doctrine:'Expose the machinery.',lore:'Sie wollen das Archiv öffnen, die Autorität entzaubern und beweisen, dass Rang kein Wahrheitskriterium ist. Ihr größter Feind ist das eigene Triumphgefühl.',strength:'Nachprüfung, öffentliche Aufmerksamkeit',risk:'Vorschnelle Verdächtigungen',signature:'Archive öffnen',strategy:'attack'},
- {id:'reform',name:'Die Reformer',short:'Reformer',symbol:'⊕',color:'#86c8ad',focus:[0,1],doctrine:'Make knowledge reproducible.',lore:'Sie glauben an Wissenschaft, aber nicht an ihre Immunität. Alte Aussagen werden zu prüfbaren, versionierten Hypothesen. Ihr Preis ist Zeit.',strength:'Replikation, nachhaltige Evidenz',risk:'Geringe Geschwindigkeit',signature:'Replikation starten',strategy:'evidence'},
+ {id:'reform',name:'Die Reformer',short:'Reformer',symbol:'⊕',color:'#86c8ad',focus:[0,1],doctrine:'Make knowledge reproducible.',lore:'Sie glauben an Wissenschaft, aber nicht an ihre Immunität. Alte Aussagen werden zu prüfbaren, versionierten Hypothesen. Ihr Preis ist Zeit.',strength:'Replikation, nachhaltige Evidenz',risk:'Geringe Geschwindigkeit',signature:'Studie wiederholen',strategy:'evidence'},
  {id:'order',name:'Die Institutionellen',short:'Institutionelle',symbol:'▣',color:'#c3aeec',focus:[2,4],doctrine:'Legitimacy through continuity.',lore:'Sie verteidigen Verfahren, Titel und institutionelle Verantwortung. Ohne belastbare Standards droht ihnen ein Zerfall des Vertrauens. Ihr Risiko ist Erstarrung.',strength:'Verfahren, Kapital, Legitimität',risk:'Selbstschutz und Trägheit',signature:'Verfahren eröffnen',strategy:'stability'},
- {id:'scale',name:'Die Disruptoren',short:'Disruptoren',symbol:'✧',color:'#75b6e8',focus:[0,5],doctrine:'Scale the right to verify.',lore:'Sie betrachten die exklusive Überprüfung als technisches Monopol. Agenten sollen die alte Ordnung schneller zerlegen, als sie sich verteidigen kann.',strength:'Automatisierung, Reichweite',risk:'Fehlalarme im industriellen Maßstab',signature:'Agenten aktivieren',strategy:'scale'}
+ {id:'scale',name:'Die Disruptoren',short:'Disruptoren',symbol:'✧',color:'#75b6e8',focus:[0,5],doctrine:'Scale the right to verify.',lore:'Sie betrachten die exklusive Überprüfung als technisches Monopol. Agenten sollen die alte Ordnung schneller zerlegen, als sie sich verteidigen kann.',strength:'Automatisierung, Reichweite',risk:'Fehlalarme im industriellen Maßstab',signature:'KI-Prüfung starten',strategy:'scale'}
 ];
 export const FIELD_NOTES=[
  {claim:'Die Autorität der Anklage',detail:'Sie öffnen Archive und machen Widersprüche sichtbar. Das entzieht anderen Fraktionen symbolisches Kapital, bevor eine Institution ihre eigenen Verfahren abgeschlossen hat. Die Schattenseite: Wenn Aufmerksamkeit an neue Skandale gebunden ist, kann der Verdacht zum Selbstzweck werden. Die Bühne zu gewinnen ist nicht dasselbe wie einen Fehler zu beweisen.'},
@@ -12,11 +12,11 @@ export const FIELD_NOTES=[
 ];
 export const ARENA_NOTES=[
  'Wer die Originale sehen darf, bestimmt, welche Behauptungen überhaupt nachprüfbar werden.',
- 'Hier entscheidet sich, ob ein Befund unabhängig geprüft und anerkannt wird — oder nur behauptet bleibt.',
+ 'Hier entscheidet sich, ob ein Befund unabhängig geprüft und anerkannt wird oder nur behauptet bleibt.',
  'Wer Mittel verteilt, beeinflusst, welche Ideen Zeit, Personal und Infrastruktur bekommen.',
  'Hier konkurrieren Geschichten um Aufmerksamkeit. Reichweite ist real, aber kein Wahrheitsbeweis.',
  'Qualifikationen und Zugangsrechte schaffen Vertrauen und zugleich Grenzen für Außenseiter.',
- 'Rechenkapazität und Werkzeuge entscheiden, wer tausende Prüfungen durchführen kann — und mit welcher Fehlerquote.'
+ 'Rechenkapazität und Werkzeuge entscheiden, wer tausende Prüfungen durchführen kann und mit welcher Fehlerquote.'
 ];
 export const ARENAS=[
  {name:'Daten & Archive',en:'SOURCE ACCESS',symbol:'▤',description:'Primärdaten, Archive, Forschungsartefakte',base:[20,34,24,22]},

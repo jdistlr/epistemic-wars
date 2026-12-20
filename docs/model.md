@@ -19,7 +19,7 @@ Jede Runde umfasst ein Ereignis, die Auswahl einer Region und Arena, die Handlun
 
 In der Campaign zieht der Spieler zuerst; im Mastermind rotiert der erste Akteur. Ein pseudorandomisierter Generator mit festem Seed macht gleiche Versuchskonfigurationen reproduzierbar. Globales Vertrauen unter 15 beendet den Lauf als Kollaps.
 
-Die Agenten wägen Handlungen anhand von Strategie, Ressourcen, lokalen Bedingungen und stochastischer Variation ab. Es sind regelbasierte Agenten — keine entfernten LLM-Aufrufe.
+Die Agenten wägen Handlungen anhand von Strategie, Ressourcen, lokalen Bedingungen und stochastischer Variation ab. Die Agenten sind regelbasiert und verwenden keine entfernten LLM-Aufrufe.
 
 ## Was die Machtwerte bedeuten
 
