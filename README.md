@@ -1,27 +1,24 @@
 # Epistemic Wars
 
-*Der Kampf um die Deutungshoheit.*
+*Wer prüft die Prüfer?*
 
-Ein auffälliger Datensatz ist schnell gefunden. Wer darf nachmessen? Wer kann eine Korrektur beschließen? Wer legt fest, was beim nächsten Verdacht als legitimer Einwand zählt?
+Zwei Messreihen fallen auf. Die Nachprüfung bestätigt einen Fehler und entkräftet den zweiten Verdacht. Während die Redaktion am Korrekturtext feilt, handeln vier Fraktionen aus, wer bei der nächsten Meldung überhaupt in die Originale schauen darf.
 
-**[Das offene Archiv spielen](https://jdistlr.github.io/epistemic-wars/#play)**
+**[Das offene Archiv spielen](https://jdistlr.github.io/epistemic-wars/)**
 
-## Das offene Archiv
+Du hast sechs Züge. Sichere Daten, verbünde dich oder finanziere eine Prüfung. Dann trifft der nächste Verdacht das Prüfnetzwerk selbst. Das Ende zeigt, wessen Version zirkuliert, was geprüft wurde und wer beim nächsten Mal Zugang hat.
 
-Ein öffentliches Archiv gibt einen Hinweis preis. Redaktion, unabhängige Teams und ein Prüfunternehmen können ihn aufklären. Sie hinterlassen verschiedene Zugangsrechte. Die Partie endet mit einem neuen Verdacht gegen das Prüfnetzwerk selbst. Erst dann zeigt sich, wer künftig Einsicht und Widerspruch verlangen kann.
+## Zwei Spielwelten, ein Brett
 
-Du kannst entscheiden, bis zur Gegenprobe zuschauen oder einen Verlauf merken und anders spielen. Das Spielfeld zeigt, wo Daten, Prüfung, Anerkennung, Geld, Infrastruktur und öffentliche Deutung liegen.
+| Spielwelt | Der Streit |
+| --- | --- |
+| **Das offene Archiv** | Eine wissenschaftliche Korrektur bedroht das Ansehen der Redaktion und das Monopol auf den Prüfweg. |
+| **Transformation im Konzern** | Ein internes Netzwerk bringt die Fortschrittsberichte eines alten Führungskreises ins Wanken. Budget, Mandat und Verfahren werden neu verhandelt. |
 
-## Vertiefen
+Spiele eine Fraktion, schau der Partie zu oder vergleiche die Folgen möglicher Züge. Der zweite Hinweis bleibt derselbe.
 
-- **[Fälle](https://jdistlr.github.io/epistemic-wars/#cases)** · Ein Transformationsmandat im Konzern, eine Korrekturklausel im Journal und ein überprüfbarer Umsatzvergleich aus der KI-Debatte.
-- **[Weltkarte](https://jdistlr.github.io/epistemic-wars/#campaign)** · Vier asymmetrische Tribes konkurrieren in sechs Arenen. Einflussgewinn, alte Zuständigkeit und Handlungskapazität können bei unterschiedlichen Seiten liegen.
-- **[Mastermind](https://jdistlr.github.io/epistemic-wars/#mastermind)** · Vergleicht autonome Weltläufe unter kontrollierten Änderungen an Datenzugang und institutionellen Hürden.
+## Woher die Fälle kommen
 
-## Herkunft und Grenzen
-
-Die Debatte um KI-gestützte Forschungsaudits liefert die Ausgangsfrage. [Hadmut Danisch](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) ist der polemische Zündfunke. Die [Blacklight-Untersuchung](https://blacklight.science/posts/papers-report-rng-data/) und die [Antwort des Institute for Protein Design](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/) belegen unterschiedliche Stationen zwischen Hinweis und Nachprüfung.
-
-Die Partien und Weltparameter sind fiktiv. Der [Accenture-Realitätscheck](welt.html) hält publizierte Zahlen, rechnerische Ableitungen und konstruierte Verläufe auseinander.
+Danischs [Kommentar zum Wissenschaftsaudit](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) war der Anstoß. Recherche und Gegenprüfung stehen getrennt in der [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html). Sie wächst mit weiteren Fällen. Die Zahlen auf dem Brett sind Spielwerte.
 
 [Spielregeln](docs/gameplay.md) · [Modell](docs/model.md) · [Design](docs/design.md) · [Engineering](docs/engineering.md) · [Audit](docs/audit.md)

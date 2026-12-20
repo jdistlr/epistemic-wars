@@ -1,31 +1,23 @@
 # Engineering
 
-## Local development
+The game uses ES modules and standard browser APIs. GitHub Pages serves the repository root.
 
 ```sh
 npm test
 npm run serve
-# http://localhost:8080
 ```
 
-No dependency installation or bundling is required. GitHub Pages serves the repository root directly from `main`. The UI uses HTML, CSS and native ES modules; Monte Carlo experiments run in a Web Worker. Campaign state is stored in the browser, with no telemetry or account requirement.
+Open [localhost:8080](http://localhost:8080) for the game.
 
-## Codebase
-
-| Path | Responsibility |
+| Entry point | Responsibility |
 | --- | --- |
-| `data/world.js` | Scenario, tribe, arena and source definitions |
-| `data/impulses.example.json` | Valid example of a sourced hypothetical impulse |
-| `src/archive.js`, `src/archive-ui.js`, `src/archive.css` | Archive episode rules, accessible presentation, and layout |
-| `src/engine.js` | DOM-independent deterministic transition and aggregation functions |
-| `src/worker.js` | Reproducible simulation scheduler |
-| `prototypes/falllabor.html` | Shared authored case machine and playable scenes |
-| `welt.html`, `src/economics.js` | Sourced evidence and a deterministic revenue bridge |
-| `src/evidence.js` | Rendering and scenario selection for the evidence page |
-| `src/app.js` | Interaction, rendering and local state |
-| `src/style.css` | Visual system and responsive layout |
-| `tests/` | Archive paths, state and access rules, macro invariants, evidence arithmetic and input validation |
+| `src/board.js` | Scenario settings, legal moves, faction policies, state transitions and comparative endpoints. |
+| `src/board-ui.js` | Board rendering, autoplay, history and next-move analysis. |
+| `signale.html` | Source and interpretation register. |
+| `welt.html` | Worked example of competing explanations for the same revenue figure. |
 
-See the [model reference](model.md), [game design](gameplay.md) and [design specification](design.md) for the corresponding contracts. The engine is exploratory rather than empirically calibrated; the impulse interface permits structured external observations, but no live ingestion is currently configured.
+`boardTurn` returns the input for a finished board or an illegal move. Valid turns clone the board. The player moves first, the other factions respond in a fixed order, and coalition offers resolve at the end of each turn. The view retains past snapshots for undo.
 
-For static Pages deployments, bump the asset version query strings in HTML and ES module imports together with the application version. Engine save-schema versions are independent of asset versions.
+An indicial entry should carry a primary source and a dated observation. Use explicit labels for calculated quantities and counterfactuals. A source may motivate a game rule. It does not calibrate its parameters by default.
+
+Future expert controls can change engine assumptions through scenario settings. Keep the introductory turn sequence readable without exposing those controls.

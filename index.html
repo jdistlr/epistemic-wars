@@ -1,57 +1,94 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101210"><meta name="description" content="Ein Strategiefall über den Weg vom wissenschaftlichen Verdacht zum Prüfstandard."><title>Epistemic Wars — Der Kampf um die Deutungshoheit</title><link rel="stylesheet" href="./src/style.css?v=0.3.0"><link rel="stylesheet" href="./src/archive.css?v=0.3.0"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231a201c'/%3E%3Cpath d='M13 18h38v5H13zm0 12h26v5H13zm0 12h38v5H13z' fill='%23dfecaf'/%3E%3C/svg%3E"></head>
-<body><a class="skip" href="#main">Zum Spiel springen</a><header class="topbar"><a class="wordmark" href="#play" aria-label="Epistemic Wars, Spielen"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Epistemic <span class="word-accent">Wars</span></span></a><nav aria-label="Spielbereiche"><button data-mode="play" class="nav active">Spielen</button><button data-mode="cases" class="nav">Fälle</button><button data-mode="campaign" class="nav">Weltkarte</button><button data-mode="mastermind" class="nav">Mastermind</button><button data-mode="codex" class="nav">Codex</button></nav><a class="repo" href="https://github.com/jdistlr/epistemic-wars" target="_blank" rel="noopener">GitHub ↗</a></header>
-<main id="main">
-<section id="play" class="view" aria-labelledby="archive-title">
-  <header class="archive-header">
-    <h1 id="archive-title">Das offene Archiv</h1>
-    <p>Wer bekommt die Macht, aus einem Befund eine verbindliche Regel zu machen?</p>
-  </header>
-  <div class="archive-layout">
-    <div class="archive-case">
-      <ol class="archive-stages" id="archive-stages" aria-label="Fallverlauf"></ol>
-      <section class="archive-turn" aria-labelledby="archive-scene-title">
-        <h2 id="archive-scene-title" tabindex="-1"></h2>
-        <p id="archive-description"></p>
-        <p class="archive-consequence" id="archive-consequence" role="status" hidden></p>
-        <h3 id="archive-question"></h3>
-        <div class="archive-actions" id="archive-actions"></div>
-        <dl class="archive-results" id="archive-results" hidden></dl>
-        <div class="archive-controls">
-          <button type="button" class="quiet" id="archive-watch">Bis zur Gegenprobe zuschauen</button>
-          <button type="button" class="quiet" id="archive-pause" hidden>Pause</button>
-          <button type="button" class="quiet" id="archive-back" disabled>Zug zurück</button>
-          <button type="button" class="quiet" id="archive-replay" hidden>Verlauf merken und neu spielen</button>
-        </div>
-      </section>
-      <section class="archive-compare" id="archive-compare" aria-label="Verläufe vergleichen" hidden></section>
-    </div>
-    <aside class="archive-board" aria-labelledby="archive-board-title">
-      <div class="archive-board-head">
-        <h2 id="archive-board-title">Wo die Macht liegt</h2>
-        <p id="archive-clock"></p>
-      </div>
-      <dl id="archive-ledger"></dl>
-      <details>
-        <summary>Entscheidungsprotokoll</summary>
-        <ol id="archive-log"></ol>
-      </details>
-      <details>
-        <summary>Quellen und Fiktion</summary>
-        <p>Die Partie ist fiktiv. Die Auslöser orientieren sich an der Debatte über KI-gestützte Audits veröffentlichter Studien. Die Spielwerte sind keine realen Schadens- oder Zeitmessungen.</p>
-        <p><a href="https://blacklight.science/posts/papers-report-rng-data/">Blacklight-Untersuchung</a> · <a href="https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/">Antwort des Institute for Protein Design</a></p>
-      </details>
-    </aside>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141713">
+  <meta name="description" content="Epistemic Wars. Eine Strategiesimulation über Prüfung, Deutung und Macht.">
+  <title>Epistemic Wars</title>
+  <link rel="stylesheet" href="./src/board.css?v=0.4.0">
+</head>
+<body>
+<a class="skip" href="#decision">Zum Zug</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="./">Epistemic <strong>Wars</strong></a>
+    <a class="archive-link" href="./signale.html">Indiziensammlung</a>
   </div>
-</section>
-<section id="cases" class="view" hidden>
-<header class="case-intro">
-<h1>Weitere Fälle</h1>
-<p>Prüfmacht, Mandat und Umsetzung in anderen Organisationen.</p>
 </header>
-<div class="case-list">
-<article class="case-item"><div><h2>Wer bekommt das Mandat?</h2><p>Im Konzern wird aus einem Gegennarrativ ein offizielles Programm. Die entscheidende Klausel steht im Anhang.</p></div><a class="case-link" href="./prototypes/falllabor.html?case=company">Konzernfall spielen</a></article>
-<article class="case-item"><div><h2>Die Klausel im Journal</h2><p>Eine unabhängige Prüfung findet einen Fehler. Die Redaktion übernimmt die Korrektur und verhandelt den Zugang zum nächsten Einwand.</p></div><a class="case-link" href="./prototypes/falllabor.html?case=science">Kurzen Audit spielen</a></article>
-<article class="case-item"><div><h2>Wem gehört der Produktivitätsgewinn?</h2><p>Accenture erwartet 3 bis 6 Prozent Wachstum. Prüfe, wie Preisdruck, mehr Aufträge und Zukäufe dasselbe Umsatzbild erzeugen können.</p></div><a class="case-link" href="./welt.html">Zahlen untersuchen</a></article>
-</div>
-</section><section id="campaign" class="view" hidden><div id="campaign-content"></div></section><section id="mastermind" class="view" hidden><div class="page-heading"><div><h1>Mastermind</h1><p>Was passiert, wenn du die Regeln der Welt veränderst? Lass die vier Tribes viele mögliche Zukunftsverläufe durchspielen.</p></div><div class="model-label">Modell · keine Live-Weltmessung</div></div><div class="lab-layout"><aside id="lab-controls" class="panel lab-controls"><h2>Wie soll die Welt aussehen?</h2><label for="scenario">Spielwelt</label><select id="scenario"></select><p class="muted small" id="scenario-desc"></p><details class="advanced-settings"><summary>Simulation genauer einstellen</summary><div id="parameters"></div><div class="form-grid"><label>Durchläufe je Variante<select id="runs"><option>100</option><option selected>250</option><option>500</option><option>1000</option></select></label><label>Anzahl Runden<select id="horizon"><option>8</option><option selected>12</option><option>24</option><option>36</option></select></label></div><label>Seed<input id="seed" type="number" min="0" max="4294967295" value="20261220"></label><h3>Wie sollen die Tribes handeln?</h3><div id="strategies"></div><label class="check"><input type="checkbox" id="compare" checked> Zusätzliche Vergleichswelten berechnen</label><details><summary>Eigene Impulse importieren</summary><p class="small muted">JSON mit Quelle, Runde, Region, Arena als thematischem Bezug und hypothetischen Effekten auf die Region. <a href="./data/impulses.example.json" target="_blank" rel="noopener">Beispiel</a></p><input type="file" id="impulse-file" accept="application/json,.json"><p id="impulse-status" class="small" role="status">Keine zusätzlichen Impulse.</p><button class="quiet" id="clear-impulses">Entfernen</button></details></details><div class="button-row"><button class="primary" id="simulate">Welten durchspielen <span>↗</span></button><button class="quiet" id="cancel" disabled>Stopp</button></div><progress id="sim-progress" value="0" max="100" hidden></progress><p id="sim-status" aria-live="polite" class="small muted">Bereit.</p></aside><div id="sim-output" class="lab-output"><div class="empty panel"><h2>Welche Welt entsteht?</h2><p>Wähle eine Spielwelt und starte den Versuch. Du siehst danach, wer wie oft gewinnt, ob das Vertrauen hält und wie sich die Regionen unterscheiden.</p></div></div></div></section><section id="codex" class="view" hidden><div class="page-heading"><div><h1>Codex</h1><p>Die vier Tribes, ihre Machtzentren und die Ideen hinter dem Spiel.</p></div></div><div id="codex-content"></div></section></main><footer><span>Epistemic Wars / v0.3.1</span><span>Fiktionales Modell · keine politischen Prognosen · keine Telemetrie</span></footer><script type="module" src="./src/app.js?v=0.3.0"></script><script type="module" src="./src/archive-ui.js?v=0.3.1"></script></body></html>
+<main id="game" class="shell">
+  <section class="briefing" aria-labelledby="case-title">
+    <div>
+      <h1 id="case-title">Das offene Archiv</h1>
+      <p id="premise"></p>
+    </div>
+    <div class="setup">
+      <label for="scenario">Spielwelt</label>
+      <select id="scenario"></select>
+      <label for="perspective">Du spielst</label>
+      <select id="perspective" aria-describedby="aim"></select>
+      <p class="role-aim" id="aim"></p>
+    </div>
+  </section>
+
+  <div class="table-layout">
+    <section class="field" aria-labelledby="field-title">
+      <div class="field-header">
+        <h2 id="field-title">Das Machtbrett</h2>
+        <span id="round-count"></span>
+      </div>
+      <div class="case-file">
+        <div>
+          <div class="field-label" id="case-label">Strittiger Befund</div>
+          <h3 id="subject"></h3>
+        </div>
+        <p id="file-status"></p>
+      </div>
+      <dl class="axes" id="axes"></dl>
+      <div class="factions" id="factions" aria-label="Fraktionen und Mittel"></div>
+    </section>
+
+    <section class="moves" id="decision" aria-labelledby="phase" tabindex="-1">
+      <ol class="rounds" id="rounds" aria-label="Ablauf der Partie"></ol>
+      <h2 id="phase" tabindex="-1"></h2>
+      <p id="round-context"></p>
+      <p id="last-move" class="last-move" hidden></p>
+      <div id="actions" class="action-list"></div>
+      <details id="more" class="more">
+        <summary>Weitere Züge</summary>
+        <div id="more-actions" class="action-list"></div>
+      </details>
+      <section id="outcome" class="outcome" aria-label="Stand am Ende" hidden></section>
+      <div class="transport">
+        <button type="button" class="plain" id="watch">Zuschauen</button>
+        <button type="button" class="plain" id="pause" hidden>Pause</button>
+        <button type="button" class="plain" id="undo" disabled>Zug zurück</button>
+        <button type="button" class="plain" id="reset" disabled>Neu starten</button>
+      </div>
+    </section>
+  </div>
+
+  <section class="reaction" aria-labelledby="reaction-title" id="reaction" hidden>
+    <h2 id="reaction-title">Was sich verschoben hat</h2>
+    <ol id="latest" aria-live="polite"></ol>
+  </section>
+  <details class="sidecar" id="compare">
+    <summary>Spielvarianten vergleichen</summary>
+    <p>Jeder mögliche nächste Zug wird einmal ausgeführt. Danach spielen dieselben Fraktionen nach ihren Regeln weiter.</p>
+    <button type="button" id="evaluate" class="button">Varianten berechnen</button>
+    <div id="variants"></div>
+  </details>
+  <details class="sidecar">
+    <summary>Partieprotokoll und Quellen</summary>
+    <ol id="history"></ol>
+    <p>Fiktive Szenarien und Modellwerte. Die Quellen geben Anstöße zum Fall und bestimmen keine Echtheits- oder Machtwerte.</p>
+    <ul id="sources"></ul>
+  </details>
+  <footer>
+    <span>Epistemic Wars 0.4</span>
+    <a href="https://github.com/jdistlr/epistemic-wars">Repository und Regeln</a>
+  </footer>
+</main>
+<script type="module" src="./src/board-ui.js?v=0.4.0"></script>
+</body>
+</html>

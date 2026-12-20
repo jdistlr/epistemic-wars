@@ -1,48 +1,15 @@
-# Design-Spezifikation
+# Design
 
-## Visuelle Sprache
+Die Oberfläche ist ein Spieltisch. Auf großen Bildschirmen stehen Lage und Zugwahl nebeneinander. Mobil rücken die Entscheidungen direkt unter die Fallbeschreibung. Zwei Spalten zeigen die sechs Machtzentren. Das Protokoll und der Variantenvergleich öffnen sich bei Bedarf.
 
-Eine ruhige, präzise Strategieoberfläche mit neutralem Graphit, kontrolliertem Oliv als Interaktionssignal und vier festen Fraktionsfarben. Keine dekorativen Statussymbole, künstlichen Live-Daten oder spielzeugartigen Effekte. Schrift, Abstand und Zustände legen die Hierarchie fest.
+| Element | Aufgabe |
+| --- | --- |
+| Falldatei | Strittiger Befund und Status der Prüfung. |
+| Fraktionen | Gleichbleibende Farben, Klarname, Mittel und Reichweite. |
+| Züge | Kurze Verben, unmittelbare Konsequenz und Kosten vor der Wahl. |
+| Machtbrett | Jede veränderte Zelle bleibt bis zum nächsten Zug markiert. |
+| Auswertung | Künftiges Zugangsrecht, geprüfter Befund und Reichweite. |
 
-| Token | Wert | Bedeutung |
-| --- | --- | --- |
-| `--bg` | `#111311` | Hintergrund |
-| `--surface` | `#181b18` | Bedienfläche |
-| `--line` | `#373d37` | Struktur |
-| `--text` | `#f0f1eb` | Inhalt |
-| `--muted` | `#aeb8ac` | Kontext |
-| `--accent` | `#dce7a4` | Hauptaktion und Fokus |
+Systemschrift und Georgia funktionieren ohne Schriftabruf. Native Auswahlen, Aufklappbereiche und mindestens 44 Pixel hohe interaktive Flächen tragen die Bedienung. Fokusmarkierungen und Zustandswörter machen die Oberfläche unabhängig von Farbe. Die kurze Hervorhebung geänderter Felder folgt der Systemeinstellung für reduzierte Bewegung.
 
-Fraktionsfarben bleiben über Auswahl, Balken und Auswertungen hinweg konsistent. Zahlen verwenden tabellarische Monospace-Schrift, Fließtext die Systemschrift. Keine externe Font-Abhängigkeit.
-
-## Mobile zuerst
-
-- Spielen, weitere Fälle, Weltkarte, Mastermind und Codex sind mobil über eine untere Navigation erreichbar. Der Einstieg öffnet den ersten Fund im offenen Archiv.
-- Hauptpartie: Szene und Entscheidungen stehen vor dem Machtbrett. Auf schmalen Displays folgt ein zweispaltiges Brett unter den Entscheidungen. Die Fraktionswahl erfolgt innerhalb der Weltkarte.
-- Campaign: Ereignis, Region, Auswahl der Arena, Zug und Reaktionen stehen im Vordergrund. Ranglisten und vertiefende Kennzahlen folgen erst danach.
-- Regionenauswahl mobil als kompakte Auswahlliste; sechs Arenen auf einem zweispaltigen Raster. Eine direkte Aktion führt in den gewählten Machtbereich.
-- Große Bedientasten, Fokuszustände, klare Auswahl und ungestörte Scrollflächen. Die Desktopansicht nutzt dagegen den Platz für parallele Übersicht.
-
-## Zwei Ebenen der Komplexität
-
-Der Einstieg erklärt, was man tun kann und welche Folge eine Entscheidung hat. Mastermind bietet verständliche Spielwelten, einfache Auswertung und optionale Einstellungen. Fachbegriffe werden dort erläutert, wo sie zur Erkenntnis beitragen.
-
-Der spätere Full Advanced Mode erhält eine eigene Expertengrammatik: Hyperparameter, Agentenpolitiken, Kalibrierung, Verteilungen und Sensitivitätsanalysen. Diese Tiefe darf die Spielbarkeit der Campaign nicht verschlechtern.
-
-## Entwurfsreferenzen
-
-[GitHub Primer Responsive](https://primer.github.io/design/foundations/responsive/) behandelt Anpassung an Geräte als Funktionsanforderung, nicht nur als kleinere Darstellung. [Radix Themes. Color](https://www.radix-ui.com/themes/docs/theme/color) trennt semantische Farbrollen und Zustände. Linears [Mobile Redesign](https://www.youtube.com/watch?v=9IsOcWesym8) liefert einen Ansatz für eine untere Navigation und schnelle Kerninteraktionen. Diese Referenzen dienen der Orientierung; keine proprietäre Oberfläche wurde nachgebaut.
-
-Die [Frontend-App-Builder-Skill-Praxis](https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) und [Diátaxis](https://diataxis.fr/) inspirieren visuelle Prüfung und die Trennung von Spielwelt, Modellreferenz und internem Engineering. Externe Skills wurden recherchiert, nicht als fremde Anweisungen installiert.
-
-
-## Fallansicht und Realitätscheck
-
-In der Fallansicht stehen öffentliche Ansage und tatsächliche Beschlussklausel zusammen. Der Zuschauermodus hält an der Wendung an. Die Einblendung respektiert die Systemeinstellung für reduzierte Bewegung. Statusfelder zeigen die tatsächlich veränderten Rechte.
-
-Der Realitätscheck enthält Quellenwerte mit Zeitbezug und davon getrennte Modellverläufe. Die Varianten zeigen denselben Gesamterlös und unterscheiden Preise, Mengen, Arbeitsstunden und Beiträge aus Zukäufen.
-
-
-## Die visuelle Gegenprobe
-
-Die Zeitleiste zeigt die fünf Stationen des Falls. Eine geänderte Zelle im Machtbrett markiert die Folge des letzten Zuges. Das Entscheidungsprotokoll nennt den Grund. Der Zuschauermodus endet vor der Gegenprobe und überlässt den letzten Eingriff dem Spieler. Der Vergleich zeigt Beschluss, Prüfträger, Zugangsrecht und Folge des nächsten Hinweises nebeneinander.
+Die [GitHub Primer Foundation](https://primer.style/foundations/) ist eine Referenz für responsive Flächen und klare Zustände. Die [Diátaxis-Dokumentationsstruktur](https://diataxis.fr/) inspiriert die Trennung von Spielregeln, Modell und Engineering.

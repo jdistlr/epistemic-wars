@@ -1,7 +1,5 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { runInNewContext } from 'node:vm';
 import { baseline, evaluate, growth, scenarios } from '../src/economics.js';
 
 test('the revenue total converges while its causes and labor hours differ', () => {
@@ -19,25 +17,3 @@ test('the revenue total converges while its causes and labor hours differ', () =
   assert.throws(() => growth(12, 0), RangeError);
 });
 
-test('three cases share one decision rule and preserve source-specific consequences', () => {
-  const html = readFileSync(new URL('../prototypes/falllabor.html', import.meta.url), 'utf8');
-  const script = html.match(/<script>([\s\S]+)<\/script>/)[1];
-  const { cases, begin, takeTurn } = runInNewContext(
-    script.slice(0, script.indexOf('const example')) + '\n;({ cases, begin, takeTurn })',
-    {}
-  );
-  for (const id of Object.keys(cases)) {
-    const quiet = ['request', 'agreement', 'review', 'petition'].reduce(takeTurn, begin(id));
-    const sponsored = ['public', 'sponsor', 'review', 'petition', 'limit'].reduce(takeTurn, begin(id));
-    assert.equal(quiet.dissent, 'angebotene Kontrolle');
-    assert.equal(sponsored.dissent, 'angebotene Kontrolle');
-    assert.strictEqual(takeTurn(sponsored, 'protect'), sponsored);
-    assert(takeTurn(sponsored, 'enact').enacted);
-    const protectedOutcome = takeTurn(takeTurn(quiet, 'protect'), 'enact');
-    assert.equal(protectedOutcome.dissent, 'offen abgesichert');
-    assert(protectedOutcome.enacted);
-    assert(protectedOutcome.trace.at(-1).action.includes(cases[id].turning.protected));
-    assert.equal(takeTurn(quiet, 'decline').enacted, false);
-  }
-  assert.equal(Object.keys(cases).length, 3);
-});
