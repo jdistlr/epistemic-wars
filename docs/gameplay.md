@@ -10,9 +10,15 @@ Die Spielwelt fragt, wie Autorität verschoben wird: Kann ein öffentlicher Verd
 
 ## Einsteigen
 
+Die Startseite führt zuerst zu drei Fällen. Im Konzern geht es um ein Transformationsmandat, im Audit um die Berichtigung und in der Vertragsrunde um den Preis eingesparter Arbeit. Der Zuschauermodus hält am Beschluss an. Anschließend lässt sich entscheiden, ob die umstrittene Klausel gilt, geändert wird oder der Befund ohne Beschluss veröffentlicht wird.
+
+Im [Realitätscheck](../welt.html) wechseln drei fiktive Erklärungen für dieselbe Umsatzentwicklung. Welche Erklärung für Accenture zutrifft, ist aus der Konzernprognose allein nicht ableitbar.
+
+## Campaign
+
 1. Wähle einen Tribe. Seine Stärken und besondere Aktion unterscheiden sich von denen der anderen.
 2. Wähle eine Region und eines der sechs Machtzentren. Die farbigen Anteile zeigen dir, wer dort gerade Einfluss besitzt.
-3. Entscheide, was du tun möchtest: eine Behauptung prüfen, öffentlich Stellung beziehen, ein Bündnis suchen, die Fähigkeit deines Tribes nutzen oder Mittel für später sammeln.
+3. Entscheide, was du tun möchtest: eine Behauptung prüfen, öffentlich Stellung beziehen, eine Kooperationsgeste machen, die Fähigkeit deines Tribes nutzen oder Mittel für später sammeln.
 4. Die drei Rivalen ziehen autonom. Neue Ereignisse verändern die Lage. Achte auch auf Vertrauen, Beleglage und Spannung.
 5. Nach zehn Runden gewinnt, wer seit Spielbeginn am meisten Macht hinzugewonnen hat. Fällt das gemeinsame Vertrauen zu weit, verlieren alle.
 

@@ -63,9 +63,13 @@ Die Corporate-LinkedIn-Ambivalenz: Sichtbarkeit kann Menschen, Geld und Arbeit m
 
 ## Spielen
 
-**Campaign:** Wähle deinen Tribe und deine Eingriffe. Drei autonome Rivalen reagieren über sieben vernetzte Regionen. Zehn Runden, ein gemeinsames Vertrauensproblem.
+**Fälle.** Im Konzern, beim wissenschaftlichen Audit und am Vertragstisch geht es um Zugang, Belege und den Preis eines Mandats. Schau bis zum Beschluss zu, entscheide selbst oder wiederhole den Fall.
 
-**Mastermind:** Verändere Datenzugang, KI-Kapazität oder institutionelle Hürden. Lass bis zu 1.000 mögliche Verläufe pro Variante gegeneinander antreten und vergleiche Vertrauen, Beleglage und Spannung. Es gibt keinen vorherbestimmten Sieger.
+**Realitätscheck.** Die belegten Accenture-Zahlen vom 17. Dezember 2026 stehen neben drei fiktiven Verläufen mit exakt demselben Umsatzwachstum. Preis, Menge, Arbeitsaufwand und Zukäufe führen zu unterschiedlichen Folgen. [Zahlen untersuchen](welt.html)
+
+**Campaign.** Vier Tribes, sechs Machtzentren und zehn Runden in einer fiktiven Welt.
+
+**Mastermind.** Vergleiche viele autonome Verläufe. Bei gleichem Startwert und gleicher Schockeinstellung sehen die Varianten pro Runde dieselben äußeren Ereignisse. Agenten können sich unterschiedlich entscheiden.
 
 ## Herkunft
 

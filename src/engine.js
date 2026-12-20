@@ -1,4 +1,4 @@
-import {TRIBES,ARENAS,REGIONS,SCENARIOS,EVENTS,ACTIONS} from '../data/world.js?v=0.1.2';
+import {TRIBES,ARENAS,REGIONS,SCENARIOS,EVENTS,ACTIONS} from '../data/world.js?v=0.2.0';
 export const VERSION='0.1.0';
 const clamp=(x,min=0,max=100)=>Math.max(min,Math.min(max,x));
 const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
@@ -23,7 +23,21 @@ function snapshot(s){const g=aggregate(s);s.history.push({round:s.round,trust:g.
 // External impulses are explicit, bounded scenario inputs; source is provenance, not validation.
 export function validateImpulses(input){if(!Array.isArray(input)||input.length>50)throw Error('Erwartet: höchstens 50 Impulse als JSON-Array.');return input.map((e,i)=>{if(!e||typeof e.title!=='string'||e.title.length<1||e.title.length>140||!Number.isInteger(e.round)||e.round<1||e.round>36||!Number.isInteger(e.region)||e.region<0||e.region>=REGIONS.length||!Number.isInteger(e.arena)||e.arena<0||e.arena>=ARENAS.length)throw Error(`Impuls ${i+1}: Titel, Runde, Region und Arena prüfen.`);const source=typeof e.source==='string'&&/^https?:\/\//i.test(e.source)?e.source:null;if(!source)throw Error(`Impuls ${i+1}: http(s)-Quelle erforderlich.`);const n=k=>{const x=e[k]??0;if(typeof x!=='number'||!Number.isFinite(x)||Math.abs(x)>15)throw Error(`Impuls ${i+1}: ${k} muss zwischen -15 und 15 liegen.`);return x};return {title:e.title,round:e.round,region:e.region,arena:e.arena,source,trust:n('trust'),evidence:n('evidence'),heat:n('heat'),desc:'Manuell eingegebener Modellimpuls · Wirkung hypothetisch.'}})}
 function applyEvent(s,e,region,severity=1){const n=s.nodes[region];for(const k of ['trust','evidence','heat']){const d=(e[k]||0)*severity;n[k]=clamp(n[k]+d);for(const l of REGIONS[region].links)s.nodes[l][k]=clamp(s.nodes[l][k]+d*.18)}if(e.capital)s.capital=s.capital.map(x=>clamp(x+e.capital,0,10));}
-function nextEvent(s){const injected=s.impulses.filter(x=>x.round===s.round+1);let template=s.round===0?EVENTS[0]:rnd(s)<s.cfg.shock?pick(s,EVENTS):EVENTS[(s.round)%EVENTS.length];const region=pick(s,REGIONS.map((_,i)=>i));const severity=.7+rnd(s)*.7+s.cfg.shock*.45;s.event={...template,region,severity};applyEvent(s,template,region,severity);for(const e of injected)applyEvent(s,e,e.region,1);s.event.injected=injected;s.events.push(s.event);}
+// A round's external draws are independent of candidate scoring and action order.
+function nextEvent(state) {
+  const random = { rng: (state.seed ^ Math.imul(state.round + 1, 0x9E3779B9)) >>> 0 };
+  const alternative = rnd(random) < state.cfg.shock;
+  const randomEvent = pick(random, EVENTS);
+  const region = Math.floor(rnd(random) * REGIONS.length);
+  const severity = .7 + rnd(random) * .7 + state.cfg.shock * .45;
+  const template = state.round === 0 ? EVENTS[0] : alternative ? randomEvent : EVENTS[state.round % EVENTS.length];
+  const injected = state.impulses.filter(impulse => impulse.round === state.round + 1);
+  state.event = { ...template, region, severity, injected };
+  applyEvent(state, template, region, severity);
+  for (const impulse of injected) applyEvent(state, impulse, impulse.region);
+  state.events.push(state.event);
+}
+
 export function available(s,i,action){return !s.done&&ACTIONS.some(a=>a.id===action&&a.cost<=s.capital[i])}
 function transfer(a,i,gain){const old=a[i];const delta=clamp(gain,0,100-old);const remainder=100-old;if(remainder<.0000001)return 0;for(let j=0;j<a.length;j++)if(j!==i)a[j]*=(remainder-delta)/remainder;a[i]+=delta;return delta;}
 function impact(s,i,region,arena,action){const n=s.nodes[region],r=REGIONS[region],cfg=s.cfg,t=TRIBES[i];const focus=t.focus.includes(arena)?2:0;const openness=(r.openness+cfg.open)/2, throughput=(r.capacity+cfg.compute)/2, friction=(r.friction+cfg.friction)/2;let gain=0,trust=0,evidence=0,heat=0,cred=0,activation=0;let partner=-1;

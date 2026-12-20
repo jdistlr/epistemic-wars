@@ -17,8 +17,8 @@ Fraktionsfarben bleiben über Auswahl, Balken und Auswertungen hinweg konsistent
 
 ## Mobile zuerst
 
-- Drei Spielbereiche in einer unteren, daumenerreichbaren Navigation mit Safe Area.
-- Einstieg: kompakte Vorstellung der Welt, vier Fraktionen mit klaren Stärken, große Startaktion. Ausführliche Lore gehört in den Codex.
+- Fälle, Campaign, Mastermind und Codex sind mobil über eine untere Navigation erreichbar. Der Einstieg führt direkt zu einer konkreten Entscheidung.
+- Einstieg: kurze Fallbeschreibungen und direkte Links ins Spiel oder zum Realitätscheck. Die Fraktionswahl erfolgt innerhalb der Campaign.
 - Campaign: Ereignis, Region, Auswahl der Arena, Zug und Reaktionen stehen im Vordergrund. Ranglisten und vertiefende Kennzahlen folgen erst danach.
 - Regionenauswahl mobil als kompakte Auswahlliste; sechs Arenen auf einem zweispaltigen Raster. Eine direkte Aktion führt in den gewählten Machtbereich.
 - Große Bedientasten, Fokuszustände, klare Auswahl und ungestörte Scrollflächen. Die Desktopansicht nutzt dagegen den Platz für parallele Übersicht.
@@ -34,3 +34,10 @@ Der spätere Full Advanced Mode erhält eine eigene Expertengrammatik: Hyperpara
 [GitHub Primer Responsive](https://primer.github.io/design/foundations/responsive/) behandelt Anpassung an Geräte als Funktionsanforderung, nicht nur als kleinere Darstellung. [Radix Themes. Color](https://www.radix-ui.com/themes/docs/theme/color) trennt semantische Farbrollen und Zustände. Linears [Mobile Redesign](https://www.youtube.com/watch?v=9IsOcWesym8) liefert einen Ansatz für eine untere Navigation und schnelle Kerninteraktionen. Diese Referenzen dienen der Orientierung; keine proprietäre Oberfläche wurde nachgebaut.
 
 Die [Frontend-App-Builder-Skill-Praxis](https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) und [Diátaxis](https://diataxis.fr/) inspirieren visuelle Prüfung und die Trennung von Spielwelt, Modellreferenz und internem Engineering. Externe Skills wurden recherchiert, nicht als fremde Anweisungen installiert.
+
+
+## Fallansicht und Realitätscheck
+
+In der Fallansicht stehen öffentliche Ansage und tatsächliche Beschlussklausel zusammen. Der Zuschauermodus hält an der Wendung an. Die Einblendung respektiert die Systemeinstellung für reduzierte Bewegung. Statusfelder zeigen die tatsächlich veränderten Rechte.
+
+Der Realitätscheck enthält Quellenwerte mit Zeitbezug und davon getrennte Modellverläufe. Die Varianten zeigen denselben Gesamterlös und unterscheiden Preise, Mengen, Arbeitsstunden und Beiträge aus Zukäufen.

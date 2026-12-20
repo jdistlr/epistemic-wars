@@ -5,3 +5,17 @@ test('identical seeds reproduce the same agent trajectories',()=>assert.deepEqua
 test('different parameter assumptions and seed change trajectory',()=>{const a=runTrial({seed:321,rounds:8});assert.notDeepEqual(a,runTrial({seed:322,rounds:8}));assert.notDeepEqual(a,runTrial({seed:321,rounds:8,overrides:{compute:1,open:1,shock:1}}))});
 test('summary represents all wins, ties and collapses',()=>{const trials=Array.from({length:20},(_,seed)=>runTrial({seed,rounds:8}));const summary=summarize(trials);assert.ok(Math.abs(summary.wins.reduce((a,b)=>a+b,0)+summary.collapse-100)<1e-8);assert.equal(summary.total,20);assert.equal(summary.regions.length,7);assert.ok(summary.metrics.trust.p10<=summary.metrics.trust.median&&summary.metrics.trust.median<=summary.metrics.trust.p90)});
 test('user impulses validate source and effect bounds',()=>{const good=[{title:'Test',round:2,region:1,arena:0,source:'https://example.com',trust:3}];assert.equal(validateImpulses(good).length,1);assert.throws(()=>validateImpulses([{...good[0],trust:99}]));assert.throws(()=>validateImpulses([{...good[0],source:'javascript:alert(1)'}]));const a=createGame({seed:5}),b=createGame({seed:5,impulses:validateImpulses(good)});turn(a,choose(a,1));turn(b,choose(b,1));assert.notDeepEqual(aggregate(a),aggregate(b));});
+
+test('policy, data access, and friction do not change external events', () => {
+  const options = { seed: 20261220, rounds: 12, player: -1 };
+  const eventsFor = (overrides = {}, strategies) => {
+    const state = createGame({ ...options, overrides, strategies });
+    while (!state.done) turn(state);
+    return state.events.map(({ id, region, severity }) => ({ id, region, severity }));
+  };
+  const baseline = eventsFor();
+  assert.equal(baseline.length, 12);
+  assert.deepEqual(eventsFor({ open: .8 }), baseline);
+  assert.deepEqual(eventsFor({ friction: .8 }), baseline);
+  assert.deepEqual(eventsFor({}, ['adaptive', 'attack', 'stability', 'scale']), baseline);
+});

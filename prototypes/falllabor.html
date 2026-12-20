@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Epistemic Wars · Falllabor</title>
+<style>
+:root{color-scheme:dark;--base:#111311;--card:#1b201b;--line:#3a4337;--ink:#f0f1eb;--dim:#b3beb0;--accent:#dce7a4;--rust:#f0b391;--paper:#29211c;--ease-out:cubic-bezier(0.23,1,0.32,1);font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink)}main{max-width:840px;margin:auto;padding:clamp(16px,5vw,48px);padding-bottom:max(24px,env(safe-area-inset-bottom));padding-left:max(clamp(16px,5vw,48px),env(safe-area-inset-left));padding-right:max(clamp(16px,5vw,48px),env(safe-area-inset-right))}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2.15rem,6vw,4.2rem);line-height:1.04;letter-spacing:-.05em;margin:10px 0}
+a{color:var(--accent);text-underline-offset:3px}fieldset{margin-top:16px}
+h2{font-size:1.35rem;line-height:1.2}h3{font-size:1rem}p,small,li{color:var(--dim)}small{font-size:.85rem}
+fieldset{padding:0;margin:0 0 20px;border:0}legend{padding:0;margin-bottom:8px;font-size:.86rem;color:var(--dim)}
+.switch,.controls{display:flex;flex-wrap:wrap;gap:8px}
+button{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(hover:hover) and (pointer:fine){button:hover:not(:disabled){border-color:var(--accent)}}button{touch-action:manipulation}button:disabled{opacity:.55;cursor:default}
+.scene,.panel{padding:clamp(14px,4vw,24px);background:var(--card);border:1px solid var(--line);border-radius:12px;margin-top:12px}
+#scene p{margin:8px 0}.meta{color:var(--accent);font-size:.86rem}
+#state,.moves,.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.tile,.move{border:1px solid var(--line);border-radius:8px;padding:10px;overflow-wrap:anywhere}
+.tile.changed{border-color:var(--accent);background:#262e22}
+.move{text-align:left;display:grid;gap:4px;align-content:start}.move strong{font-weight:650}.controls{margin-top:14px}
+#old{border-color:#76594a}
+#turning-point{border-left:3px solid var(--rust);background:var(--paper);margin-top:16px;padding:13px 15px}
+#turning-point h3{color:var(--rust)}
+#turning-point p{margin:5px 0}
+#turning-point .clause{color:var(--ink)}
+#turning-point[data-entry="observed"]{animation:reveal-clause 200ms var(--ease-out) both}
+@keyframes reveal-clause{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#turning-point[data-entry="observed"]{animation:none}}
+.trace{display:grid;gap:8px;margin:8px 0;padding-left:23px}
+.trace li p{margin:4px 0}.trace li strong{color:var(--ink)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--accent)}
+footer{margin-top:18px;font-size:.8rem;color:var(--dim)}
+[hidden]{display:none!important}
+@media(max-width:570px){.moves,.comparison{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../#cases">Zurück zu den Fällen</a></p>
+<fieldset>
+<legend>Fall wählen</legend>
+<div class="switch" id="cases"></div>
+</fieldset>
+<header>
+<h1 id="case-title"></h1>
+<p id="case-intro"></p>
+<p id="source-link" hidden><a href="../welt.html">Quellen und alternative Umsatzverläufe</a></p>
+</header>
+<section class="scene" id="scene">
+<p class="meta" id="step"></p>
+<h2 id="decision" tabindex="-1">Deine Entscheidung</h2>
+<p id="reaction" aria-live="polite"></p>
+<p id="deadline"></p>
+<aside id="turning-point" aria-labelledby="turning-title" hidden>
+<h3 id="turning-title"></h3>
+<p><strong>Ansage</strong><br><span id="turning-quote"></span></p>
+<p class="clause"><strong>Im Beschluss</strong><br><span id="turning-clause"></span></p>
+</aside>
+<div id="moves" class="moves"></div>
+<div class="controls">
+<button type="button" id="undo">Zug zurücknehmen</button>
+<button type="button" id="replay">Verlauf merken und neu starten</button>
+<button type="button" id="example">Bis zum Beschluss zuschauen</button>
+<button type="button" id="pause" hidden>Pause</button>
+</div>
+</section>
+<section id="state" aria-label="Stand des Falls"></section>
+<section class="comparison" id="comparison" hidden>
+<article class="panel" id="old"></article>
+<article class="panel" id="new"></article>
+</section>
+<details class="panel">
+<summary>Entscheidungen und Reaktionen</summary>
+<ol id="trace" class="trace"></ol>
+</details>
+<footer>Fiktive Fälle. Der äußere Prüf- und Budgettermin liegt in beiden Wiederholungen fest.</footer>
+</main>
+<script>
+const cases = {
+  company: {
+    label: 'Konzerntransformation',
+    title: 'Wer bekommt das Mandat?',
+    intro: 'Im Konzern läuft die Kampagne »Wir vertrauen euch«. Wer Technikzugang für einen bereichsübergreifenden Versuch beantragt, braucht weiterhin drei Freigaben. Zwei Teams wollen zeigen, was passiert, wenn man ihnen einen Teil der Entscheidungen tatsächlich überlässt.',
+    partner: 'Die Bereichsleitung',
+    sponsor: 'Der Vorstandssponsor',
+    board: 'Der Lenkungskreis',
+    check: 'Zwei Teams bestätigen kürzere Übergaben. Die gemeinsame Datenfreigabe bleibt nötig.',
+    enact: 'Ein weiterer Bereich übernimmt den neuen Ablauf und bekommt dafür verbindlich Personal.',
+    framing: 'Im Intranet lobt ein Botschafter den Hinweis als Zeichen »mutiger Offenheit«. Die im Beitrag genannte Freigabehürde fehlt in seiner Zusammenfassung.',
+    objection: 'Euer Beleg fällt schmaler aus als der virale Vorwurf. Zwei Befürworter teilen weiterhin den alten Beitrag. Die Bereichsleitung will mit dem geprüften Ergebnis arbeiten.',
+    turning: {
+      title: 'Euer Widerspruch wird Konzernstandard',
+      quote: '»Widerspruch ist ein Geschenk«, steht auf der Schlussfolie. »Bitte reichen Sie ihn über Ihre Führungskraft ein.«',
+      clause: 'Der neue Ablauf bekommt Personal. Künftige Einwände gegen das Transformationsprogramm zählen erst nach Freigabe durch die Programmleitung als offene Fälle.',
+      controlled: 'Das Team bekommt die Stellen. Im Quartalsbericht sinkt die Zahl offener Einwände. Ein neuer Einwand der Schicht bleibt bei der Programmleitung liegen.',
+      protected: 'Der neue Ablauf startet mit einer Klausel. Auch die nächste Schicht kann einen Einwand direkt ins gemeinsame Protokoll eintragen.',
+      deferred: 'Das Team legt den Befund samt abgelehnter Klausel offen. Der Vorstand vertagt die Mittel. Der Widerspruchsweg bleibt nachprüfbar, der Ablauf bleibt vorerst beim Alten.'
+    },
+    appointment: 'Die Budgetrunde zieht alle ungebundenen Mittel zurück. Schriftliche Zusagen bleiben bestehen.'
+  },
+  economy: {
+    label: 'Vertragsrunde',
+    title: 'Die eingesparte Stunde',
+    intro: 'Fiktiver Fall. Euer Team liefert dieselbe Arbeit mit weniger Stunden. Der Kunde fordert den Preisvorteil. Die Geschäftsleitung will zeigen, dass ihr Transformationsprogramm wächst. Die ursprüngliche Zeiterfassung liegt beim Lieferteam.',
+    partner: 'Die Vertragsprüferin',
+    sponsor: 'Der Vertriebsvorstand',
+    board: 'Das Vertragsgremium',
+    check: 'Für 100 vergleichbare Aufträge sinkt der Aufwand im Modell von 1.000 auf 700 Stunden. Qualität und Umfang bleiben in dieser Spielannahme gleich. Aus der Stundenersparnis folgt noch kein neuer Preis.',
+    enact: 'Der Vertrag bleibt im Bestand und wird zu 85 statt 100 Geldeinheiten pro Auftrag verlängert.',
+    framing: 'Im Vertrieb heißt es »Wachstum durch Befreiung von Routine«. Der Kunde hört »weniger Stunden« und eröffnet die Preisverhandlung.',
+    objection: 'Die 300 eingesparten Stunden sind belegt. Die Prognose für neue Aufträge steht weiterhin ohne Bestellungen in der Präsentation.',
+    turning: {
+      title: 'Die Effizienzprämie',
+      quote: '»Wir haben 300 Stunden freigesetzt.« Die Folie bleibt stehen, während der Kunde die neue Preisliste unterschreibt.',
+      clause: 'Der Kunde erhält den Preisvorteil. Der Sponsor will den Preisnachlass künftig als Effizienzleistung des Programms ausweisen und die Vergleichsdaten zu Aufwand und Preis zurückhalten.',
+      controlled: 'Der Nachlass wird sichtbar, seine Verteilung nicht. Für die nächste Verlängerung bekommen unabhängige Prüfer nur die verdichtete Präsentation.',
+      protected: 'Der Nachlass gilt. Vertragsprüfer dürfen Preis, Aufwand und Qualität künftig nebeneinander einsehen. Die Werbung mit neuem Geschäft setzt Bestellungen voraus.',
+      deferred: 'Das Team hinterlegt die geprüften Zahlen und weist den Entwurf zurück. Der Kunde verlängert zu diesen Bedingungen vorerst nicht.'
+    },
+    appointment: 'Die Budgetrunde schließt die Reserve. Schriftlich zugesagte Prüfzeit gilt weiter.'
+  },
+  science: {
+    label: 'Wissenschaftlicher Audit',
+    title: 'Wer darf den Befund korrigieren?',
+    intro: 'Ein unabhängiges Team findet eine Auffälligkeit in einem veröffentlichten Datensatz. Während die Redaktion den Fall prüft, kündigt der Verlag eine Sonderausgabe über »radikale Korrigierbarkeit« an. Das Ergebnis des Audits kennt er noch nicht.',
+    partner: 'Das Archiv und ein unabhängiges Labor',
+    sponsor: 'Der Herausgeber',
+    board: 'Das Prüfungsgremium',
+    check: 'Die unabhängige Prüfung bestätigt eine fehlerhafte Auswertung. Für die weitergehende Anklage findet sie keinen hinreichenden Beleg.',
+    enact: 'Die Berichtigung und der geprüfte Datensatz werden beim Artikel hinterlegt.',
+    framing: 'Eine Branchenkolumne erklärt jeden Zweifel am Verdacht zum »Reflex der alten Garde«. Der Herausgeber bewirbt den bevorstehenden Audit als Nachweis seiner Offenheit.',
+    objection: 'Der Fehler ist belegt. Für den persönlich zugespitzten Vorwurf gibt die Prüfung nichts her. Der Journalist, der den Fund groß gemacht hat, meldet sich zur Berichtigung nicht.',
+    turning: {
+      title: 'Die Korrektur wird zum Gütesiegel',
+      quote: 'Der Verlag legt euch das neue Siegel vor. »Unabhängig hinterfragt.« Es ist bereits auf der Titelseite.',
+      clause: 'Der Artikel wird berichtigt. Künftige Hinweise auf Fehler in der Berichtigung erscheinen erst, wenn der Herausgeber sie als prüfenswert markiert.',
+      controlled: 'Die Berichtigung erscheint. Ein zweites Labor findet einen möglichen Folgefehler. Seine Anmerkung steht im internen Posteingang, auf der Artikelseite gibt es keinen offenen Einwand.',
+      protected: 'Die Berichtigung erscheint. Ein zweites Labor kann seinen Einwand mitsamt Beleg direkt am öffentlichen Prüfprotokoll hinterlegen.',
+      deferred: 'Das Team veröffentlicht seinen Prüfbericht mit dem Einwand gegen die Klausel. Die Redaktion verschiebt die offizielle Berichtigung.'
+    },
+    appointment: 'Das geplante Prüfkontingent wird geschlossen. Schriftlich zugesagte Prüfzeit bleibt verfügbar.'
+  }
+};
+
+const limit = 7;
+
+function begin(caseId) {
+  return {
+    caseId,
+    round: 0,
+    communication: 'intern',
+    offer: 'keines',
+    access: 'gesperrt',
+    review: 'offen',
+    mandate: 'keines',
+    committed: false,
+    reserveOpen: true,
+    enacted: false,
+    dissent: 'ungeklärt',
+    trace: []
+  };
+}
+
+const moves = [
+  {
+    id: 'public',
+    title: 'Hinweis öffentlich machen',
+    help: 'Schafft Aufmerksamkeit. Vor der Prüfung kann der Sponsor den Rahmen übernehmen.',
+    permitted: s => s.communication === 'intern',
+    apply(s) {
+      s.communication = s.review === 'geprüft' ? 'geprüfter Befund öffentlich' : 'Sponsor setzt den Rahmen';
+      if (s.access === 'gesperrt' && s.offer === 'keines' && s.review === 'offen' && s.reserveOpen) s.offer = 'angeboten';
+      return 'Der Hinweis erreicht ein zweites Publikum.';
+    }
+  },
+  {
+    id: 'request',
+    title: 'Unabhängigen Zugang aushandeln',
+    help: 'Der Partner verlangt begrenzten Umfang und eine dokumentierte Prüfung.',
+    permitted: s => s.reserveOpen && s.access === 'gesperrt' && s.offer !== 'Bedingungen für Zugang',
+    apply(s) {
+      s.offer = 'Bedingungen für Zugang';
+      return 'Das Team bittet um Originaldaten und Prüfzeit.';
+    }
+  },
+  {
+    id: 'agreement',
+    title: 'Bedingungen des Partners zusagen',
+    help: 'Der Partner bindet Prüfzeit. Das Ergebnis wird unabhängig vom Ausgang dokumentiert.',
+    permitted: s => s.reserveOpen && s.offer === 'Bedingungen für Zugang',
+    apply(s) {
+      s.offer = 'vereinbart';
+      s.access = 'unabhängig';
+      s.committed = true;
+      return 'Prüfzeit und Zugang sind schriftlich zugesagt.';
+    }
+  },
+  {
+    id: 'sponsor',
+    title: 'Ressourcen des Sponsors annehmen',
+    help: 'Schneller Zugang und reservierte Kapazität gegen eine zusätzliche Freigabe.',
+    permitted: s => s.reserveOpen && s.offer === 'angeboten' && s.access === 'gesperrt',
+    apply(s) {
+      s.offer = 'vereinbart';
+      s.access = 'über Sponsor';
+      s.committed = true;
+      return 'Der Sponsor sichert Kapazität und behält die Freigabe für eine spätere Umsetzung.';
+    }
+  },
+  {
+    id: 'review',
+    title: 'Hinweis prüfen lassen',
+    help: 'Die Prüfung kann die Behauptung eingrenzen und verändert, was sich beantragen lässt.',
+    permitted: s => s.access !== 'gesperrt' && s.review === 'offen',
+    apply(s, scenario) {
+      s.review = 'geprüft';
+      return scenario.check;
+    }
+  },
+  {
+    id: 'petition',
+    title: 'Verbindlichen Beschluss beantragen',
+    help: 'Das Gremium entscheidet über die Umsetzung. Früh beantragt, kann der Antrag abgewiesen werden.',
+    permitted: s => s.mandate === 'keines' || (s.mandate === 'abgelehnt' && s.review === 'geprüft'),
+    apply(s) {
+      s.mandate = 'beantragt';
+      return 'Der Antrag kommt auf die Tagesordnung.';
+    }
+  },
+  {
+    id: 'limit',
+    title: 'Eng begrenzte Umsetzung vorschlagen',
+    help: 'Der Sponsor kann eine kleine Umsetzung freigeben. Die Aufsicht bleibt bei ihm.',
+    permitted: s => s.mandate === 'Sponsor mit Veto',
+    apply(s) {
+      s.mandate = 'begrenzt genehmigt';
+      return 'Der Vorschlag beschränkt die Umsetzung auf eine nachprüfbare Änderung.';
+    }
+  },
+  {
+    id: 'protect',
+    title: 'Offenen Widerspruch festschreiben',
+    help: 'Kostet einen Zug. Die nächste Kritik darf direkt ins Prüfprotokoll.',
+    permitted: s => s.dissent === 'angebotene Kontrolle' && s.access === 'unabhängig',
+    apply(s) {
+      s.dissent = 'offen abgesichert';
+      return 'Der unabhängige Partner macht seine Unterschrift davon abhängig, dass weitere Einwände sichtbar bleiben. Das Gremium akzeptiert die Klausel.';
+    }
+  },
+  {
+    id: 'decline',
+    title: 'Befund offenlegen und Paket ablehnen',
+    help: 'Die Entscheidung bleibt offen. Der Befund und die strittige Klausel werden dokumentiert.',
+    permitted: s => s.dissent === 'angebotene Kontrolle',
+    apply(s, scenario) {
+      s.dissent = 'Paket abgelehnt';
+      return scenario.turning.deferred;
+    }
+  },
+  {
+    id: 'enact',
+    title: 'Beschluss in Kraft setzen',
+    help: 'Die Änderung wird umgesetzt. Die aktuelle Regel für künftige Einwände gilt weiter.',
+    permitted: s => !s.enacted && ['angebotene Kontrolle', 'offen abgesichert'].includes(s.dissent),
+    apply(s, scenario) {
+      s.enacted = true;
+      if (s.dissent === 'offen abgesichert') return scenario.enact + ' ' + scenario.turning.protected;
+      s.dissent = 'Einwände unter Vorbehalt';
+      return scenario.enact + ' ' + scenario.turning.controlled;
+    }
+  },
+  {
+    id: 'wait',
+    title: 'Beschluss vertagen',
+    help: 'Der Kalender läuft weiter. Bestehende Zusagen bleiben im Protokoll.',
+    permitted: () => true,
+    apply: () => 'Das Team lässt den nächsten Termin verstreichen.'
+  }
+];
+
+function finished(state) {
+  return state.round >= limit || state.enacted || state.dissent === 'Paket abgelehnt';
+}
+
+function takeTurn(state, id) {
+  const move = moves.find(item => item.id === id);
+  if (!move || finished(state) || !move.permitted(state)) return state;
+
+  const scenario = cases[state.caseId];
+  const next = { ...state, round: state.round + 1 };
+  const action = move.apply(next, scenario);
+  const responses = [];
+  if (id === 'public' && next.communication === 'Sponsor setzt den Rahmen') {
+    const offer = next.offer === 'angeboten' ? ' bietet Ressourcen an und' : '';
+    responses.push(scenario.sponsor + offer + ' beansprucht die öffentliche Einordnung.');
+    responses.push(scenario.framing);
+  }
+  if (id === 'review' && state.communication === 'Sponsor setzt den Rahmen') {
+    responses.push(scenario.objection);
+  }
+  if (id === 'request') {
+    responses.push(scenario.partner + ' verlangt einen engen Prüfumfang und eine dokumentierte Auflösung.');
+  }
+  if (id === 'agreement') {
+    responses.push(scenario.partner + ' bestätigt die Zusage und öffnet den Zugang.');
+  }
+  if (id === 'petition') {
+    if (next.review !== 'geprüft') {
+      next.mandate = 'abgelehnt';
+      responses.push(scenario.board + ' lehnt ab. Ein überprüfter Befund fehlt.');
+    } else if (next.access === 'über Sponsor') {
+      next.mandate = 'Sponsor mit Veto';
+      responses.push(scenario.board + ' bestätigt das Mandat. Der Sponsor kann die Umsetzung weiter beschränken.');
+    } else {
+      next.mandate = 'unabhängig';
+      responses.push(scenario.board + ' gibt den eng geprüften Umfang zur Umsetzung frei.');
+    }
+  }
+  if (id === 'limit') {
+    responses.push(scenario.sponsor + ' stimmt dem engen Umfang zu und behält die Aufsicht über eine Ausweitung.');
+  }
+  if (next.dissent === 'ungeklärt' && ['unabhängig', 'begrenzt genehmigt'].includes(next.mandate)) {
+    next.dissent = 'angebotene Kontrolle';
+    responses.push('Im Anhang des Beschlusses erscheint eine neue Regel für den nächsten Einwand.');
+  }
+  if (next.round === 3) {
+    next.reserveOpen = false;
+    if (!next.committed) next.offer = 'verfallen';
+    responses.push(scenario.appointment);
+  }
+  next.trace = [...state.trace, { title: move.title, action, responses }];
+  return next;
+}
+
+function status(state) {
+  return [
+    ['Öffentliche Deutung', state.communication],
+    ['Zugang und Prüfzeit', state.access + (state.committed ? ' · zugesagt' : '')],
+    ['Beleglage', state.review],
+    ['Beschlussrecht', state.mandate],
+    ['Wirkung', state.enacted ? 'Änderung umgesetzt' : 'offen'],
+    ['Wer darf danach widersprechen?', state.dissent],
+    ['Mittel', state.reserveOpen ? 'Reservetopf bis Ende Zug 3 offen' : state.committed ? 'Nur zugesagte Mittel verfügbar' : 'Fenster ohne Zusage geschlossen']
+  ];
+}
+
+const example = ['request', 'agreement', 'review', 'petition'];
+const requestedCase = new URLSearchParams(location.search).get('case');
+const initialCase = Object.hasOwn(cases, requestedCase) ? requestedCase : 'company';
+let stack = [begin(initialCase)];
+let comparison = null;
+let timer = null;
+let exampleStep = 0;
+const current = () => stack.at(-1);
+const byId = id => document.getElementById(id);
+
+function item(tag, copy) {
+  const node = document.createElement(tag);
+  node.textContent = copy;
+  return node;
+}
+
+function stopExample() {
+  clearInterval(timer);
+  timer = null;
+}
+
+function choose(id, focus = false) {
+  const next = takeTurn(current(), id);
+  if (next === current()) return false;
+  stack.push(next);
+  render(focus);
+  return true;
+}
+
+function showComparison(element, heading, state) {
+  element.replaceChildren(item('h3', heading), ...status(state).map(([label, value]) => item('p', label + ' · ' + value)));
+}
+
+function render(focus = false) {
+  const s = current();
+  const scenario = cases[s.caseId];
+  const complete = finished(s);
+  const previous = stack.at(-2);
+  const last = s.trace.at(-1);
+  byId('cases').replaceChildren(...Object.entries(cases).map(([id, value]) => {
+    const button = item('button', value.label);
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(id === s.caseId));
+    button.onclick = () => {
+      if (id === current().caseId) return;
+      stopExample();
+      stack = [begin(id)];
+      comparison = null;
+      render(true);
+    };
+    return button;
+  }));
+  byId('case-title').textContent = scenario.title;
+  byId('case-intro').textContent = scenario.intro;
+  byId('source-link').hidden = s.caseId !== 'economy';
+  byId('step').textContent = complete ? 'Verlauf beendet · ' + s.round + ' Züge' : 'Zug ' + (s.round + 1) + ' von ' + limit;
+  const ending = s.enacted ? 'Die Änderung ist in Kraft' : s.dissent === 'Paket abgelehnt' ? 'Der Befund bleibt öffentlich' : 'Das Zeitfenster ist zu';
+  byId('decision').textContent = complete ? ending : s.dissent === 'angebotene Kontrolle' ? 'Unter welchen Bedingungen gilt der Beschluss?' : 'Deine Entscheidung';
+  const turningPoint = byId('turning-point');
+  const turningPointActive = s.dissent === 'angebotene Kontrolle';
+  if (!turningPointActive) turningPoint.removeAttribute('data-entry');
+  if (turningPointActive && turningPoint.hidden && timer !== null) {
+    turningPoint.setAttribute('data-entry', 'observed');
+  }
+  turningPoint.hidden = !turningPointActive;
+  byId('turning-title').textContent = scenario.turning.title;
+  byId('turning-quote').textContent = scenario.turning.quote;
+  byId('turning-clause').textContent = scenario.turning.clause;
+  byId('reaction').textContent = last ? [last.action, ...last.responses].join(' ') : 'Wähle, wie der Hinweis zu einer überprüften und umsetzbaren Entscheidung werden soll.';
+  byId('deadline').textContent = s.reserveOpen ? 'Bis Ende Zug 3 braucht ihr eine verbindliche Zusage für Prüfzeit.' : '';
+  byId('moves').hidden = complete || timer !== null;
+  byId('moves').replaceChildren(...moves.filter(move => move.permitted(s)).map(move => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'move';
+    button.append(item('strong', move.title), item('small', move.help));
+    button.onclick = () => choose(move.id, true);
+    return button;
+  }));
+  byId('state').replaceChildren(...status(s).map(([label, value], i) => {
+    const box = document.createElement('article');
+    box.className = 'tile' + (previous && status(previous)[i][1] !== value ? ' changed' : '');
+    box.append(item('h3', label), item('p', value));
+    return box;
+  }));
+  byId('trace').replaceChildren(...s.trace.map(record => {
+    const li = document.createElement('li');
+    li.append(item('strong', record.title), item('p', record.action), ...record.responses.map(copy => item('p', copy)));
+    return li;
+  }));
+  byId('undo').disabled = s.round === 0;
+  byId('replay').disabled = s.round === 0;
+  byId('example').hidden = s.round > 0 || timer !== null;
+  byId('pause').hidden = timer === null;
+  byId('comparison').hidden = !comparison;
+  if (comparison) {
+    showComparison(byId('old'), 'Gespeicherter Verlauf', comparison);
+    showComparison(byId('new'), 'Aktueller Verlauf', s);
+  }
+  if (focus) byId('decision').focus();
+}
+
+byId('undo').onclick = () => {
+  stopExample();
+  if (stack.length > 1) stack.pop();
+  render(true);
+};
+byId('replay').onclick = () => {
+  stopExample();
+  comparison = current();
+  stack = [begin(current().caseId)];
+  render(true);
+};
+byId('example').onclick = () => {
+  if (current().round !== 0 || timer !== null) return;
+  exampleStep = 0;
+  timer = setInterval(() => {
+    choose(example[exampleStep++]);
+    if (exampleStep >= example.length) {
+      stopExample();
+      render();
+    }
+  }, 2500);
+  render();
+};
+byId('pause').onclick = () => {
+  stopExample();
+  render(true);
+};
+render();
+</script>
+</body>
+</html>

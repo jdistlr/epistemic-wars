@@ -18,6 +18,9 @@ No dependency installation or bundling is required. GitHub Pages serves the repo
 | `data/impulses.example.json` | Valid example of a sourced hypothetical impulse |
 | `src/engine.js` | DOM-independent deterministic transition and aggregation functions |
 | `src/worker.js` | Reproducible simulation scheduler |
+| `prototypes/falllabor.html` | Shared authored case machine and playable scenes |
+| `welt.html`, `src/economics.js` | Sourced evidence and a deterministic revenue bridge |
+| `src/evidence.js` | Rendering and scenario selection for the evidence page |
 | `src/app.js` | Interaction, rendering and local state |
 | `src/style.css` | Visual system and responsive layout |
 | `tests/engine.test.js` | Conservation, determinism, scenario effects and input validation |

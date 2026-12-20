@@ -33,20 +33,27 @@ Die Agenten wägen Handlungen anhand von Strategie, Ressourcen, lokalen Bedingun
 
 Der letzte Wert ist eine bewusst vereinfachte Spielgröße. Er ist keine Messung der Ernsthaftigkeit realer Aktivisten oder Social-Media-Nutzer.
 
-Narrative Aktionen gewinnen schnell Einfluss, können aber Vertrauen, Beleglage und Aktivierung schmälern. Audit und Replikation steigern die Beleglage. Kooperation teilt begrenzt Einfluss und stärkt Vertrauen. Die besonderen Aktionen bilden die Stärken der Tribes ab. Aktivierung beeinflusst die Umsetzung von Gewinnen; Polarisierung und Sichtbarkeitslücke wirken auf das Vertrauen zurück. Rechenkapazität und institutionelle Hürden beeinflussen regionale Ausbreitung.
+Narrative Aktionen gewinnen schnell Einfluss, können aber Vertrauen, Beleglage und Aktivierung schmälern. Audit und Replikation steigern die Beleglage. Eine Kooperationsgeste gewährt der führenden anderen Fraktion einen kleinen Einflusszuwachs und stärkt Vertrauen. Dieser Campaign-Zug enthält kein verhandeltes Bündnis. Die besonderen Aktionen bilden die Stärken der Tribes ab. Aktivierung beeinflusst die Umsetzung von Gewinnen; Polarisierung und Sichtbarkeitslücke wirken auf das Vertrauen zurück. Rechenkapazität und institutionelle Hürden beeinflussen regionale Ausbreitung.
 
 Die strategische Wertung beginnt für alle bei 50 und kombiniert die Veränderung des globalen Einflusses (1,6), der beiden Fraktionsprioritäten (0,8), der Glaubwürdigkeit (0,25) und der Aktivierung (0,22). Gleichstände teilen den Sieganteil. Die Koeffizienten sind Spielentscheidungen, keine empirisch ermittelten Werte.
 
 ## Viele mögliche Verläufe
 
-Mastermind berechnet N Läufe pro Spielwelt. Die Kontrollvarianten verwenden gemeinsame Seeds. Ausgegeben werden Sieganteile, Kollapsquote, Median und das 10. und 90. Perzentil, regionale Mittelwerte, zeitliche Verläufe und abschließende Machtwerte.
+Mastermind berechnet N Läufe pro Spielwelt. Die Varianten verwenden dieselben Startwerte für den Zufallsgenerator. Seit Version 0.2.0 werden äußere Ereignisse unabhängig von den Agenten aus Startwert, Runde und Schockeinstellung abgeleitet. Damit bleiben Ort, Typ und Stärke des äußeren Ereignisses in den Vergleichswelten pro Runde konstant. Die Oberfläche variiert Datenzugang oder institutionelle Hürden jeweils separat. Agentenentscheidungen und deren Folgen werden neu berechnet. Dieselbe Startzahl in 0.1.2 führt wegen der geänderten Ereignisziehung zu einer anderen Partie. Ausgegeben werden Sieganteile, Kollapsquote, Median und das 10. und 90. Perzentil, regionale Mittelwerte, zeitliche Verläufe und abschließende Machtwerte.
 
 Die Perzentile beschreiben die Streuung **innerhalb der gewählten Annahmen**. Sie sind keine Konfidenzintervalle für die reale Welt.
 
-Eigene Ereignisse können als [JSON](../data/impulses.example.json) importiert werden. Jedes Ereignis enthält eine HTTP(S)-Quelle, Runde, Region und Arena. Die hypothetischen Effekte sind auf ±15 Einheiten je Kennzahl begrenzt. Die Daten bleiben im Browser.
+Eigene Ereignisse können als [JSON](../data/impulses.example.json) importiert werden. Jedes Ereignis enthält eine HTTP(S)-Quelle, Runde, Region und Arena. Importierte Effekte verändern Zustände der Region. Die Arena ist ein thematischer Bezug. Die hypothetischen Effekte sind auf ±15 Einheiten je Kennzahl begrenzt. Die Daten bleiben im Browser.
 
 ## Erkenntnisgrenzen und nächste Schritte
 
 Die Tests prüfen den Erhalt der Einflussanteile, Ressourcengrenzen, Spielbarkeit aller Tribes, Determinismus, Szenarioeffekte, Sieg-/Kollapsrechnung und Eingabevalidierung. Das Modell ist weder empirisch kalibriert noch für gesellschaftliche Prognosen validiert.
 
 Spätere Expertenerweiterungen: editierbare regionale Profile, differenzierte Verteilungen statt Punktannahmen, alternative Netzwerke, systematische Sensitivitätsanalyse, verifizierte Datenherkunft und Live-Import. Eine größere Zahl von Simulationsläufen ersetzt keine belastbaren Annahmen.
+
+
+## Beobachtung, Ableitung und Modell
+
+Der [Accenture-Realitätscheck](../welt.html) unterscheidet veröffentlichte Kennzahlen, Managementprognosen, rechnerische Ableitungen und frei entworfene Modellwerte. Die Modellfälle teilen einen Ausgangsumsatz von 10.000 Geldeinheiten. Der Erlös je Segment ist Menge mal Preis. Arbeitszeit und Lieferkosten werden getrennt berechnet. Der ausgewiesene Beitrag entspricht Umsatz abzüglich der modellierten Lieferkosten. Overhead, Kaufpreis und Finanzierungskosten bleiben außerhalb dieses Beispiels.
+
+Die Fallpartien sind kurze regelbasierte Organisationskonflikte. Derselbe Termin liegt bei jeder Wiederholung in Zug 3. Zugesagte Prüfzeit, Beleglage und Entscheidungsrechte ändern sich gemäß den Aktionen. Die Fälle nutzen eine separate, kleine Zustandsmaschine für die Dramaturgie. Ihre Ergebnisse werden nicht als Parameter in die globale Campaign übernommen.
