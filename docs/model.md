@@ -1,24 +1,20 @@
-# Die sechs Machtzentren
+# Die Machtachsen
 
-Die beiden Fälle verwenden dieselben Regeln. Ein bestätigter Befund, ein populäres Urteil und ein durchsetzbares Mandat werden getrennt geführt.
+An jedem der vier Orte hat jedes Feld einen führenden Tribe. Die Griffstärke liegt zwischen null und vier. Bei null hält der bisherige Tribe das Feld noch, ein weiterer Angriff kann es übernehmen. Erfolge auf einem Feld ersetzen die anderen Machtmittel nicht.
 
-| Machtzentrum | Was sich im Spiel verändert |
+| Machtzentrum | Konsequenz im Spiel |
 | --- | --- |
-| **Daten & Archive** | In der Gegenprobe hängt der Zugang von der geltenden Regel ab. Alle Teams, die bisherige Stelle oder der KI-Anbieter können prüfberechtigt sein. |
-| **Peer Review** | Zwei Teams prüfen je eine Auffälligkeit. Ein Befund wird bestätigt, der zweite Verdacht entkräftet. Eine offizielle Korrektur ist ein eigener Zug. |
-| **Fördermittel** | Züge verbrauchen Budgetpunkte. In Runde drei erhält die Seite, die das erste Bündnis angeboten hat, bis zu zwei Punkte. Ohne Bündnis geht die Reserve an die Institutionellen. |
-| **Öffentliche Bühne** | Eine frühe Anklage bringt drei Reichweitenpunkte und setzt die zuständige Stelle unter Druck. Die Anklage bleibt nach einem Gegenbefund auf der Bühne. Ihre Rücknahme kostet zwei Reichweitenpunkte. |
-| **Titel & Mandate** | Ein Sitz bringt den Reformern bis zu zwei Budgetpunkte und sichert der etablierten Stelle die Freigabe. Wer die Klausel offenlegt, bleibt ohne Sitz und gewinnt einen Reichweitenpunkt. |
-| **KI-Infrastruktur** | Die gemeinsame Prüfung kostet zwei Budgetpunkte und erledigt zwei Aufträge. Der lizenzierte Dienst kostet einen Punkt und erledigt drei. Wer die Werkzeuge betreibt und wer Daten sehen darf, kann am Ende auseinanderfallen. |
+| **Daten & Archive** | Zugriff erlaubt einen Prüfzug. Eine offene Regel erweitert, eine Lizenz begrenzt den Zugang. |
+| **Prüfung** | Ein erarbeiteter Bericht stärkt eine spätere Kampagne und erlaubt einen Antrag aufs Mandat. |
+| **Geld & Personal** | Führende Seiten erhalten zusätzliche Mittel. Ein finanzierter Auftrag wandert in der nächsten Runde an den verbundenen Ort. |
+| **Öffentliche Bühne** | Eine Kampagne kann Gehör und Zugriff an zwei Orten verschieben. Ein unbelegter Gegenruf kann eine bereits verbreitete Geschichte weitertragen. |
+| **Titel & Mandate** | Wer die Unterschrift besitzt und die nötige Prüfung oder Infrastruktur hinter sich hat, kann eine Zugangsregel erlassen. |
+| **Infrastruktur** | Ein gestarteter Betrieb verschiebt Kontrolle. Eine Lizenz verbindet die Kontrolle über eine Anlage mit dem Recht auf Prüfung und Start neuer Betriebe. |
 
-## Wie ein Beschluss zustande kommt
+Eine Zugangsregel kann über ein Bündnis übernommen werden. Der neue Ort kann dadurch denselben Betreiber übernehmen. Kampagnen erhöhen die Reichweite teilweise dort, wo die Geschichte bereits verbreitet ist. Volksgruppen oder individuelle Einstellungen werden nicht simuliert. Sichtbar sind konkurrierende Erzählungen und verschiedene Zugriffsmöglichkeiten.
 
-Offener Datenzugang kann in Runde vier beschlossen werden. Der Zug braucht ein Bündnis, eine offizielle Korrektur, eingerichtete Prüfkapazität und einen Budgetpunkt. Ein zuvor unterzeichneter Beschluss bindet die Partie. Ein Sitz kann deshalb die Finanzierung verbessern und den offenen Zugang für diese Partie blockieren.
+## Was ein Vergleich leistet
 
-Ein regulärer Prüfzug klärt den neuen Hinweis nur mit dem nötigen Zugang. Eine Sonderprüfung kostet zwei Budgetpunkte und behandelt den Einzelfall. Das Zugangsrecht für weitere Anfragen bleibt bestehen.
+Die Welt ist deterministisch. Geplante Züge werden in rotierender Reihenfolge auf ihre Gültigkeit geprüft. Die anderen Seiten folgen Rollenregeln. Der Vergleich lässt bei identischer Ausgangslage einmal alle eigenständig handeln und setzt einmal deine Auswahl ein. Beide Varianten laufen mit denselben Regeln zum Endstand.
 
-## Was die Simulation zeigt
-
-**Folgen vergleichen** startet beim aktuellen Stand, setzt jeweils einen verfügbaren Zug und spielt die restlichen Runden mit denselben Fraktionsregeln durch. Der Wortlaut der letzten Anfrage bleibt gleich. Der Spielstand bestimmt, ob ein Sitz vergeben wurde und wer die Daten freigibt. Die Budgets und das Verhalten der Tribes sind Spielannahmen. Die Ergebnisse sind mögliche Verläufe unter diesen Annahmen.
-
-[Quellen und offene Fragen](audit.md)
+Die Quellen begründen Zusammenhänge, die im Spiel vorkommen können. Sechs Runden, Budgets, Reichweitenschwellen und die Reaktion eines Tribes sind gesetzte Annahmen. Es gibt noch keine empirische Kalibrierung, unabhängige Modellvalidierung oder Spielerhebung. [Forschungsgrundlagen](audit.md)

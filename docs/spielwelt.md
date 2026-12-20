@@ -1,39 +1,19 @@
 # Spielwelt
 
-## Das offene Archiv
+Die Verwaltung führt einen Standard für unabhängige Prüfung ein. Die Wissenschaft übernimmt ihn, weil ihre Förderer Ergebnisse vergleichen wollen. Der Konzern bietet den Betrieb an. Auf der Plattform lautet die Nachricht, die alte Macht sei entzaubert. Am nächsten Morgen fragt ein kleiner Prüfverbund nach einem Zugang. Er bekommt die Nummer des Lizenzvertrags.
 
-Ein KI-Audit markiert zwei Messreihen einer begutachteten Studie. Jemand durchsucht ohne Einladung Tausende veröffentlichte Datensätze nach Auffälligkeiten. Nachmessen, den Fehler zuordnen und eine Korrektur durchsetzen kostet weiterhin Zeit. Auf der öffentlichen Bühne fällt in der Zwischenzeit schon das Urteil über das ganze Fach.
+Solche Szenen entstehen aus Kampagnen, Bündnissen, Investitionen und den Regeln am Ziel. Die vier Tribes beginnen mit unterschiedlichen Stärken und können andere Machtmittel erwerben.
 
-Die Lage ist für das Journal ausgerechnet deshalb so brisant, weil es Originaldaten veröffentlicht hat. Das geschlossene Nachbararchiv liefert dem Audit weder einen Treffer noch eine Entlastung. Nach außen sehen beide Fälle sehr unterschiedlich aus. Wer künftig offenlegt, muss damit rechnen, als Erster auf der Anklagebank zu sitzen.
+**Entzauberte** holen einen Streit aus dem geschlossenen Raum. Damit gewinnen sie Leute, Druck und Verhandlungspartner. Wer ihre Anklage öffentlich angreift, kann sie noch einmal verbreiten.
 
-## Vier Tribes
+**Reformer** organisieren Nachprüfung. Sobald aus ihren Befunden ein verbindlicher Standard wird, wirkt er auch gegen Verbündete. Ein offener Prüfbericht kann eine Tür öffnen, aus der wenig später ein Kriterienkatalog wird.
 
-### Entzauberte
+**Institutionelle** können Geld, Personal und Zuständigkeit über die nächste Empörung hinweg zusammenhalten. Ihre Unterschrift kann Gegenprüfung absichern. Dieselbe Unterschrift kann einen neuen Betreiber zum Torwächter machen.
 
-Sie machen die Dinge öffentlich, die man intern jahrelang mit sich herumgetragen hat. Damit zwingen sie Institutionen zur Reaktion. Wer nach dem ersten Fund schon das ganze Fach für erledigt erklärt hat, muss später vor demselben Publikum erzählen, was am eigenen Urteil falsch war.
+**Disruptoren** bringen ein Verfahren tatsächlich zum Laufen. Je mehr Orte ihre Technik übernehmen, desto leichter wird aus einer Dienstleistung eine Zugangsbedingung.
 
-### Reformer
+## Wo das Absurde herkommt
 
-Sie wollen, dass selbst ihre Gegner einen Befund nachprüfen können. Dafür brauchen sie Originaldaten, Leute und Zeit. Wenn die Institutionellen ihnen einen Sitz und Budget anbieten, können sie morgen tatsächlich weiterarbeiten. Im Kleingedruckten steht, wer danach ihre eigenen Daten sehen darf.
+Ein Widerspruch vergrößert unter bestimmten Bedingungen das Publikum beider Seiten. Eine Lizenz, die an einem Ort als Ausnahme verkauft wird, kann zwei Runden später in einer anderen Institution gelten. Ein bewilligtes Vorhaben kann am Ziel an genau der Regel hängen bleiben, die sein Förderer mitgetragen hat. Die Szenen im Protokoll zeigen solche Kollisionen, sobald sie im Spiel passieren.
 
-### Institutionelle
-
-Sie können einen Verdacht in eine offizielle Korrektur verwandeln. Sie halten Verfahren, Geld und Personal zusammen. Ein offener Streit bedroht auch die Geltung von Entscheidungen, die seit Jahren auf diesen Verfahren beruhen. Ein Beirat mit den lautesten Kritikern kann Vertrauen schaffen und zugleich die Freigabe im alten Kreis halten.
-
-### Disruptoren
-
-Sie machen aus einer Prüfung, für die früher niemand Zeit hatte, einen skalierbaren Dienst. Ihre Technik bringt Fälle ans Licht, die sonst in Archiven bleiben. Wenn der Vertrag ihnen die Schnittstelle und den Zugang sichert, können sie selbst bestimmen, wer die Arbeit der neuen Prüfer überprüfen darf.
-
-## Die eigene Akte
-
-In einem möglichen Verlauf unterschreiben die Reformer. Auf der Bühne gilt der Sitz als Beweis, dass das Verfahren jetzt offen ist. Hinter der Bühne bleibt die Freigabe bei der Redaktion.
-
-Dann kommt die Anfrage der Doktorandin. Sie braucht keine neue Transparenzinitiative. Sie braucht die Originale für eine konkrete Nachprüfung. Ihr Labor wartet auf einen Förderentscheid. Im Beirat sitzen die früheren Verbündeten, deren Prüfsiegel sie anzweifelt.
-
-## Transformation im Konzern
-
-Ein Netzwerk aus Fachleuten zeigt, warum Zukunftsprojekte auf Personal und Freigaben warten. Am nächsten Morgen steht seine Sprache im LinkedIn-Post des Vorstands. Im Organigramm stehen dieselben Namen. Hinter der alten, weiß und männlich geprägten Führung steht ein System gegenseitiger Berufungen. Dieselben Leute holen sich seit Jahren in die Ämter, die über Stellen, Geld und Mandate entscheiden. Auf der Konferenz klingt der Konzern schon wie die Initiative, auf der nächsten Budgetliste hat er noch dieselben Unterschriften.
-
-Der Vorstand bietet einen Sitz im Transformationsrat an. Die Initiative bekommt damit Aussicht auf Ressourcen, der Vorstand eine vorzeigbare Geschichte von Erneuerung. Später zählt die neue Kennzahl der Reformer unbearbeitete Anträge als erledigt. Ein Standort legt die Originale vor. In der nächsten Budgetrunde müssen die Reformer erklären, ob sie den Einwand mit demselben Maßstab prüfen, den sie vom alten Kreis verlangt haben.
-
-[Erste Partie](gameplay.md) · [Quellen und offene Fragen](audit.md)
+Reale Ereignisse liegen in der Indiziensammlung. Der Wissenschaftsartikel war der Anstoß für die Frage, was mit Autorität passiert, wenn Überprüfung billiger wird. Die Welt startet inzwischen aus laufenden Beziehungen. Konkrete Fälle können sie später stören. [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)

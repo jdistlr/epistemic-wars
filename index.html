@@ -3,108 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#141713">
-  <meta name="description" content="Epistemic Wars. Eine Strategiesimulation über Prüfung, Deutung und Macht.">
+  <meta name="theme-color" content="#161815">
+  <meta name="description" content="Epistemic Wars. Vier Tribes ringen um Regeln, Ressourcen und Reichweite in einer gemeinsamen Simulation.">
   <title>Epistemic Wars</title>
-  <link rel="stylesheet" href="./src/board.css?v=0.5.0">
+  <link rel="stylesheet" href="./src/world.css?v=0.6.0">
 </head>
 <body>
-<a class="skip" href="#decision">Zum Zug</a>
+<a class="skip" href="#decision">Zur Spielsteuerung</a>
 <header class="masthead">
-  <div class="masthead-inner">
+  <div class="wrap masthead-inner">
     <a class="wordmark" href="./">Epistemic <strong>Wars</strong></a>
-    <a class="archive-link" href="./signale.html">Indiziensammlung</a>
+    <a href="./signale.html">Indiziensammlung</a>
   </div>
 </header>
-<main id="game" class="shell">
-  <section class="briefing" aria-labelledby="case-title">
+<main class="wrap">
+  <header class="intro">
     <div>
-      <h1 id="case-title">Das offene Archiv</h1>
-      <p id="premise"></p>
+      <h1>Die laufende Welt</h1>
+      <p>Wer eine Debatte gewinnt, hat noch keinen Betrieb verändert. Spiel durch, wer aus Aufmerksamkeit Geld, eine Unterschrift oder Kontrolle über die Werkzeuge macht.</p>
     </div>
-    <div class="setup">
-      <label for="scenario">Spielwelt</label>
-      <select id="scenario"></select>
-      <label for="perspective">Du spielst</label>
-      <select id="perspective" aria-describedby="aim"></select>
-      <p class="role-aim" id="aim"></p>
+    <div class="reading">
+      <strong id="round-status" aria-live="polite"></strong>
+      <span id="run-status"></span>
     </div>
-  </section>
+  </header>
 
-  <section class="stage" aria-label="Öffentliche Ansage und tatsächliche Regel">
-    <div class="stage-front">
-      <h2>Auf der Bühne</h2>
-      <blockquote id="stage-line"></blockquote>
-      <div id="counter-voice" class="counter-voice" hidden>
-        <p>Entzauberte</p>
-        <blockquote id="stage-counter"></blockquote>
-      </div>
-    </div>
-    <div class="stage-back">
-      <h2>Hinter der Bühne</h2>
-      <p id="stage-rule"></p>
-      <p id="stage-seat"></p>
-    </div>
-  </section>
-
-  <div class="table-layout">
-    <section class="field" aria-labelledby="field-title">
-      <div class="field-header">
-        <h2 id="field-title">Die sechs Machtzentren</h2>
-        <span id="round-count"></span>
-      </div>
-      <div class="case-file">
-        <div>
-          <div class="field-label" id="case-label">Die erste Akte</div>
-          <h3 id="subject"></h3>
+  <div class="layout">
+    <section class="decisions" id="decision" aria-labelledby="decision-title" tabindex="-1">
+      <div class="play">
+        <h2 id="decision-title">Dein Eingriff</h2>
+        <div class="selects">
+          <label>Spielweise
+            <select id="mode">
+              <option value="single">Einen Tribe spielen</option>
+              <option value="observer">Beobachten</option>
+              <option value="table">Alle Tribes steuern</option>
+            </select>
+          </label>
+          <label id="actor-label">Du steuerst
+            <select id="actor"></select>
+          </label>
         </div>
-        <p id="file-status"></p>
+        <p id="doctrine"></p>
+        <div id="move-area">
+          <label class="where" id="focus-label">Schauplatz
+            <select id="where"></select>
+          </label>
+          <div class="moves" id="moves" aria-labelledby="focus-label"></div>
+          <details class="more" id="more" hidden>
+            <summary>Weitere Züge</summary>
+            <div class="moves" id="more-moves"></div>
+          </details>
+        </div>
+        <p id="queued" aria-live="polite"></p>
+        <div class="controls">
+          <button type="button" class="primary" id="advance">Runde spielen</button>
+          <button type="button" id="play" hidden>Abspielen</button>
+          <button type="button" id="pause" hidden>Pause</button>
+          <button type="button" id="intervene" hidden>Eingreifen</button>
+          <button type="button" id="undo">Runde zurück</button>
+          <button type="button" id="reset">Neu starten</button>
+        </div>
       </div>
-      <dl class="axes" id="axes"></dl>
-      <div class="factions" id="factions" aria-label="Gruppen und Budgetpunkte"></div>
+      <section class="scene" id="scene" aria-labelledby="scene-title" hidden>
+        <h2 id="scene-title">Was sich verschoben hat</h2>
+        <ol id="beats" aria-live="polite"></ol>
+      </section>
+      <details class="detail" id="compare">
+        <summary>Mit und ohne deinen Eingriff</summary>
+        <p>Vergleicht vom aktuellen Stand aus zwei Enden. In einer Variante setzt du deine gewählten Züge. Danach handeln alle Tribes eigenständig.</p>
+        <button type="button" id="evaluate" disabled>Enden vergleichen</button>
+        <div id="variants"></div>
+      </details>
     </section>
 
-    <section class="moves" id="decision" aria-labelledby="phase" tabindex="-1">
-      <ol class="rounds" id="rounds" aria-label="Ablauf der Partie"></ol>
-      <h2 id="phase" tabindex="-1"></h2>
-      <p id="round-context"></p>
-      <p id="last-move" class="last-move" hidden></p>
-      <div id="actions" class="action-list"></div>
-      <details id="more" class="more">
-        <summary>Weitere Züge</summary>
-        <div id="more-actions" class="action-list"></div>
-      </details>
-      <section id="outcome" class="outcome" aria-label="Stand am Ende" hidden></section>
-      <div class="transport">
-        <button type="button" class="plain" id="watch">Zuschauen</button>
-        <button type="button" class="plain" id="pause" hidden>Pause</button>
-        <button type="button" class="plain" id="undo" disabled>Zug zurück</button>
-        <button type="button" class="plain" id="reset" disabled>Neu starten</button>
+    <section class="board" aria-labelledby="board-title">
+      <div class="board-heading">
+        <h2 id="board-title">Das Machtbrett</h2>
+        <span>Ort wählen, um dort zu handeln</span>
       </div>
+      <div class="places" id="places" aria-label="Schauplätze"></div>
+      <div id="seat" class="scoreboard" aria-label="Stand der vier Tribes"></div>
+      <details class="detail">
+        <summary>Erzählungen und Bündnisse</summary>
+        <div id="claims"></div>
+        <p id="pacts"></p>
+      </details>
+      <details class="detail">
+        <summary>Rundenprotokoll</summary>
+        <ol id="journal"></ol>
+      </details>
     </section>
   </div>
 
-  <section class="reaction" aria-labelledby="reaction-title" id="reaction" hidden>
-    <h2 id="reaction-title">Wer hat reagiert?</h2>
-    <ol id="latest" aria-live="polite"></ol>
-  </section>
-  <details class="sidecar" id="compare">
-    <summary>Folgen vergleichen</summary>
-    <p>Schau, wie die Partie nach jedem deiner möglichen Züge enden würde.</p>
-    <button type="button" id="evaluate" class="button">Mögliche Enden zeigen</button>
-    <div id="variants"></div>
-  </details>
-  <details class="sidecar">
-    <summary>Alle Züge und Quellen</summary>
-    <ol id="history"></ol>
-    <p>Die Quellen lieferten den Anstoß. Fälle und Spielwerte sind erfunden.</p>
-    <ul id="sources"></ul>
-  </details>
   <footer>
-    <span>Epistemic Wars 0.5.0</span>
-    <a href="https://github.com/jdistlr/epistemic-wars">Spielregeln und Code</a>
+    <a href="https://github.com/jdistlr/epistemic-wars/blob/main/docs/gameplay.md">Spielregeln</a>
+    <a href="https://github.com/jdistlr/epistemic-wars/blob/main/docs/model.md">Modell und Grenzen</a>
+    <a href="https://github.com/jdistlr/epistemic-wars">Repository</a>
+    <span>0.6.0 · Fiktive Simulation</span>
   </footer>
 </main>
-<script type="module" src="./src/board-ui.js?v=0.5.0"></script>
+<script type="module" src="./src/world-ui.js?v=0.6.0"></script>
 </body>
 </html>

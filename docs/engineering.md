@@ -1,27 +1,15 @@
 # Engineering
 
-## Run the game
-
-Use Node.js with its built-in test runner and Python 3 for the local server. The game has no build step or runtime dependencies.
-
 ```sh
 npm test
 npm run serve
 ```
 
-Open [localhost:8080](http://localhost:8080). The default case is the science audit. Use `?case=company` for the company case. GitHub Pages serves the repository root.
+Open [localhost:8080](http://localhost:8080). GitHub Pages serves the same static entry point. The game has no build step or runtime dependencies.
 
-## Read the code
+- `src/world.js` owns the connected world, move validation, actor policies and transitions. Explicit orders and autonomous decisions use the same turn function.
+- `src/world-ui.js` holds the selected perspective, prepared moves and snapshot history. It renders events for the board, the scene log and the projected comparison.
+- `tests/world.test.js` verifies cross-arena propagation, access constraints, counter-mobilization, a change of perspective and the numeric state bounds.
+- `signale.html` holds real observations. The separate revenue example uses `src/economics.js`.
 
-| File | Responsibility |
-| --- | --- |
-| `src/board.js` | Case settings, legal moves, faction policies, state transitions and outcomes. |
-| `src/board-ui.js` | Board, turn controls, autoplay, undo and comparison. |
-| `src/board.css` | Layout, focus and motion. |
-| `tests/board.test.js` | Replayable paths through review, access, public correction and the seat offer. |
-| `signale.html` | Published register of observations and open questions. |
-| `src/economics.js` | Separate worked example for the revenue signal page. |
-
-`boardTurn` checks the move against the current board. For a legal turn it clones the state, applies the scheduled event, plays the player move, applies the other faction moves in order and resolves alliance offers. Undo restores a prior snapshot. `finishBoard` uses that same transition for every comparison. The view renders results from the engine.
-
-When changing a rule, replay an example in both cases. Check that the observed result matches the player guide and that the [model description](model.md) distinguishes actual behavior from the [source notes](audit.md).
+Ordering is deterministic. Actor priority rotates by round. A planned move is validated again after earlier actors move. A stale action emits a blocked event. Projects resolve at the end of the following round under the destination's current rules. Event records contain actor, round, relevant sites and before/after details where available. Keeping presentation downstream of those records allows later animation and branching without changing the model.

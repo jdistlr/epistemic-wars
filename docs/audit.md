@@ -1,15 +1,14 @@
-# Quellen und offene Fragen
+# Forschungsgrundlagen und Szenarien
 
-## Der Anstoß
-
-In *Das akademische Massaker kommt* stellt Hadmut Danisch zwei Fragen, die das Spiel aufgreift. Wie lässt sich ein großer Bestand alter Arbeiten prüfen, wenn der Aufwand bislang den Nutzen für einzelne Prüfer übersteigt? Was passiert mit Titeln und Institutionen, wenn die nachträgliche Prüfung etwas anderes ergibt als die ursprüngliche Begutachtung? Der Essay verbindet diese Fragen mit pauschalen Urteilen über die Universität. Für die Spielfiktion zählt die überprüfbare Spannung zwischen Prüfkapazität, Zugang und institutionellen Folgekosten. [Hadmut Danisch, 20. Dezember 2026](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/)
-
-## Von der Beobachtung zur Spielregel
-
-| Beobachtung | Offene Frage | Im Spiel |
+| Mechanismus | Was die Quelle stützt | Welche Spielannahme daraus folgt |
 | --- | --- | --- |
-| Blacklight meldete 500 Publikationen mit Zahlenmustern, die auf die Ausgaben von Zufallszahlengeneratoren passen. Die Suche stützte sich auf zugängliche Originaldaten. [Primärbericht](https://blacklight.science/posts/papers-report-rng-data/) | Wie stark bestimmt Datenzugang, wer überhaupt auffällig werden kann? Über Häufigkeit und Absicht in der gesamten Wissenschaft sagt die Auswahl allein nichts aus. | Der erste Fall beginnt beim offenen Archiv. Das geschlossene Nachbararchiv bleibt für den Vergleich eine Leerstelle. |
-| Das Institute for Protein Design berichtete über Nachmessungen an 67 Elektronenmikroskopie-Aufnahmen, stellte annotierte Aufnahmen bereit und kündigte weitere Untersuchungen an. [Stellungnahme und Updates](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/) | Was kann eine Nachmessung klären, während Herkunft und Folgen der auffälligen Werte weiter untersucht werden? | Erstmeldung, Gegenprüfung, offizielle Korrektur und die öffentliche Rücknahme einer Anklage sind getrennte Ereignisse. |
-| Robert Burgelmans Intel-Fallstudie untersucht, wie interne Experimente und Auswahlprozesse einer strategischen Neuausrichtung vorausgehen können. [Stanford GSB](https://www.gsb.stanford.edu/faculty-research/working-papers/intraorganizational-ecology-strategy-making-organizational) | Wer kann eine Initiative in Gang setzen, und wer kann ihr Stellen, Budget und ein Mandat geben? | Im Konzern kann das interne Netzwerk einen Befund durchsetzen, während die alte Führung weiter über Freigaben entscheidet. |
+| **Soziale Verstärkung** | Brady und Kollegen untersuchten, wie Rückmeldungen und Gruppennormen öffentliche Empörung auf Twitter verstärken können. [Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC8363141/) | Reichweite kann weitere Reichweite schaffen. Der Schwellenwert im Spiel ist gesetzt. |
+| **Gegenmobilisierung** | Bail und Kollegen fanden in einem Twitter-Feldexperiment Hinweise auf stärkere Polarisierung unter bestimmten Bedingungen. Die Effekte unterschieden sich je nach Gruppe. [Feldexperiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140520/) | Ein Widerspruch kann die Verbreitung des angegriffenen Narrativs erhöhen. Die Engine berechnet Reichweite, keine politischen Einstellungen. |
+| **Kumulative Vorteile** | Merton beschreibt, wie bereits anerkannte Wissenschaftler weitere Anerkennung erhalten können. [Aufsatz](https://pubmed.ncbi.nlm.nih.gov/5634379/) | Wer am Geld sitzt, hat leichter Mittel für den nächsten Zug. Die Zuteilung ist eine Szenarioregel, keine Messung. |
+| **Übernommene Verfahren** | DiMaggio und Powell unterscheiden mehrere Gründe, warum Organisationen einander ähnlicher werden. [Aufsatz](https://www.jstor.org/stable/2095101) | Ein Bündnis kann eine funktionierende Regel über einen Schauplatz hinaus tragen. Eine Kopie kann auch den bisherigen Betreiber mitnehmen. |
 
-Die Doktorandin, der Prüfbeirat und der Vorstandspost sind Teil der Spielfiktion. Weitere Einzelindizien, darunter der Accenture-Fall, liegen in der Indiziensammlung. Sie können neue Szenen oder Regeln anregen. [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
+Die Zuordnungen sind Designhypothesen. Keine dieser Arbeiten validiert die Engine oder ihre Parameter. Vergleichsläufe prüfen Folgen im Modell und Tests prüfen den Code. Empirische Kalibrierung und externe Validierung sind eigene, ausstehende Arbeiten.
+
+## Reale Indizien
+
+Danischs Essay über KI-gestützte Nachprüfung war der ursprüngliche Anstoß. Bei Blacklight und den Nachmessungen des Institute for Protein Design lassen sich Treffer, Datenzugang und Gegenprüfung getrennt betrachten. Weitere Fälle wie Accenture bleiben einzelne Beobachtungen. Die erste Partie beginnt mit einer synthetischen Ausgangslage. [Essay](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) · [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
