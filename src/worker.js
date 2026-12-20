@@ -1,2 +1,2 @@
-import {runTrial,summarize} from './engine.js';
+import {runTrial,summarize} from './engine.js?v=0.1.1';
 self.onmessage=({data})=>{try{const {count,options,comparisons}=data;const groups=[{name:'Gewähltes Szenario',options},...comparisons];let done=0;const all=groups.map(group=>{let trials=[];for(let i=0;i<count;i++){trials.push(runTrial({...group.options,seed:(Number(options.seed)+i*104729)>>>0}));done++;if(done%20===0)self.postMessage({type:'progress',done,total:count*groups.length});}return {name:group.name,scenario:group.options.scenario,...summarize(trials)};}); self.postMessage({type:'result',all});}catch(e){self.postMessage({type:'error',message:e.message})}};

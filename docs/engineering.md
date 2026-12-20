@@ -23,3 +23,5 @@ No dependency installation or bundling is required. GitHub Pages serves the repo
 | `tests/engine.test.js` | Conservation, determinism, scenario effects and input validation |
 
 See the [model reference](model.md), [game design](gameplay.md) and [design specification](design.md) for the corresponding contracts. The engine is exploratory rather than empirically calibrated; the impulse interface permits structured external observations, but no live ingestion is currently configured.
+
+For static Pages deployments, bump the asset version query strings in HTML and ES module imports together with the application version. Engine save-schema versions are independent of asset versions.

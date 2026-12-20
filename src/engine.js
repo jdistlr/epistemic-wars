@@ -1,4 +1,4 @@
-import {TRIBES,ARENAS,REGIONS,SCENARIOS,EVENTS,ACTIONS} from '../data/world.js';
+import {TRIBES,ARENAS,REGIONS,SCENARIOS,EVENTS,ACTIONS} from '../data/world.js?v=0.1.1';
 export const VERSION='0.1.0';
 const clamp=(x,min=0,max=100)=>Math.max(min,Math.min(max,x));
 const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
