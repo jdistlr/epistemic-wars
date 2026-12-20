@@ -6,7 +6,7 @@ import {
   archiveTurn,
   beginArchive,
   stages
-} from './archive.js?v=0.3.0';
+} from './archive.js?v=0.3.1';
 
 const byId = id => document.getElementById(id);
 let history = [beginArchive()];

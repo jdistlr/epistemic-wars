@@ -2,7 +2,7 @@ export const stages = ['Fund', 'Prüfung', 'Infrastruktur', 'Abkommen', 'Gegenpr
 
 const scenes = [
   {
-    title: 'Das offene Archiv',
+    title: 'Die erste Meldung',
     description: 'Die Messwerte in einer veröffentlichten Studie fallen einem Prüfkollektiv auf. Am Abend tagt die Redaktion. Ein anderes Journal hat seine Originaldaten geschlossen. In dessen Akte ist nichts Auffälliges vermerkt.',
     question: 'Wie bringst du den Fund zur Prüfung?',
     actions: [
