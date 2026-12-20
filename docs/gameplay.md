@@ -1,14 +1,19 @@
-# Einen Abend im offenen Archiv
+# Erste Partie
 
-Du startest bei den **Reformern**. Sichere die Originaldaten. Die Entzauberten können den Verdacht sofort zum Urteil machen. Das Spiel hält ihre Aussage auf der öffentlichen Bühne fest, während die Nachprüfung den ersten Fehler bestätigt und den zweiten Verdacht entkräftet.
+In **Das offene Archiv** spielst du zunächst die Reformer. Die anderen Tribes ziehen nach ihren eigenen Interessen. Eine Partie hat sechs Runden. Sie endet mit einer Anfrage nach den Regeln, die ihr vorher ausgehandelt habt. [Spiel öffnen](https://jdistlr.github.io/epistemic-wars/)
 
-In der Geldrunde kannst du eine gemeinsame Prüfung bezahlen. Wer den Prüfweg offenlässt, kann später mit einem Bündnis und einer offiziellen Korrektur freien Datenzugang durchsetzen. Wartest du ab, können die Institutionellen dir einen Sitz anbieten. Lies die Bedingung hinter der öffentlichen Einladung. Der Sitz bringt Budget und lässt die Freigabe bei der alten Stelle.
+## Spiel den Gegenbefund
 
-| Tribe | Woran er glaubt | Was ihn verwundbar macht |
-| --- | --- | --- |
-| **Entzauberte** | Die Autorität fällt, sobald ihre Widersprüche öffentlich sind. | Wer vom Verdacht lebt, verliert bei der eigenen Korrektur Reichweite. |
-| **Reformer** | Ein Befund hält, wenn ihn Gegner wiederholen können. | Zeit und Geld fehlen. Der Sitz im Rat wäre eine schnelle Lösung. |
-| **Institutionelle** | Verfahren und Verantwortung halten Wissen verlässlich. | Wer jede Prüfung selbst freigibt, schützt auch den eigenen Kreis. |
-| **Disruptoren** | Automatisierung bringt mehr Fälle vor die Prüfung. | Die neue Prüfung kann am Zugang eines einzigen Anbieters hängen. |
+1. **Der Fund.** Wähle **Originaldaten sichern**. Die Entzauberten können schon eine Anklage veröffentlichen, während die anderen erst zu prüfen beginnen.
+2. **Der Gegenbefund.** Wähle **Daten nachprüfen**. Auf dem Brett steht nun, was sich bestätigt und was sich entkräftet hat. Schau danach wieder auf die öffentliche Bühne.
+3. **Das Angebot.** Wähle **Weitere Züge** und dann **Meldung veröffentlichen**. Auf diesem Weg bieten die Institutionellen dir einen Sitz im Prüfbeirat an.
+4. **Die Unterschrift.** Wähle **Sitz und Budget annehmen** oder **Die Klausel offenlegen**. Bei Annahme verfügst du über mehr Geld und die Redaktion behält das Freigaberecht. Bei Ablehnung bleibt der Sitz leer und die Klausel wird öffentlich.
+5. **Die eigene Akte und die Gegenprobe.** Jetzt kommt die Anfrage nach den Rohdaten zum Prüfsiegel der Reformer. Sieh nach, wer unter der geltenden Regel prüfen kann und ob jemand eine Sonderprüfung bezahlt.
 
-In der letzten Szene trifft die Anfrage die Reformer selbst. Wer erhält die Daten rechtzeitig? Wer muss um Erlaubnis bitten oder eine Sonderprüfung aus eigener Tasche bezahlen? **Folgen vergleichen** spielt diese Frage vom selben Ausgangspunkt mit unterschiedlichen nächsten Zügen durch.
+Mit **Zug zurück** kommst du zum Angebot zurück und kannst die andere Entscheidung ausprobieren. **Folgen vergleichen** rechnet die möglichen Enden vom aktuellen Stand aus durch. **Zuschauen** lässt alle vier Tribes automatisch spielen.
+
+### Was du am Ende vergleichen kannst
+
+Wer hat die größte Reichweite? Welche Auffälligkeit blieb nach der Nachmessung übrig? Wer entscheidet nach der Unterschrift über die nächste Akte? Reichweite, amtliche Korrektur und Freigabe können am Ende auseinanderliegen.
+
+[Die sechs Machtzentren](model.md)

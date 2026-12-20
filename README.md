@@ -1,22 +1,22 @@
 # Epistemic Wars
 
-*Der Kampf um die Deutungshoheit.*
+*Ein Strategiespiel über den Kampf um die Deutungshoheit.*
 
-Das KI-Audit markiert zwei Messreihen einer begutachteten Studie. Die Entzauberten erklären das Fach für erledigt. Das Journal erklärt sich für offen. Im selben Raum wird verhandelt, wer die nächsten Originaldaten sehen darf.
+Das KI-Audit findet zwei Auffälligkeiten in einer begutachteten Studie. Das Journal hat seine Rohdaten veröffentlicht. Das Nachbarjournal hält seine unter Verschluss und taucht im Skandal gar nicht erst auf.
 
 **[Das offene Archiv spielen](https://jdistlr.github.io/epistemic-wars/)**
 
-Vier Tribes spielen um sechs Machtzentren. Wer einen Fehler nachweist, kann auf dem Podium verlieren. Wer einen Sitz gewinnt, kann sich damit die nächste Gegenprüfung verbauen. Am Ende verlangt eine Doktorandin die Rohdaten der Leute, die das neue Prüfverfahren durchgesetzt haben.
+Vier Tribes kämpfen um sechs Machtzentren. Ein Gegenbefund kann ein Urteil kippen, während die Schlagzeile weiterläuft. Die Redaktion kann ihre Kritiker in den Prüfbeirat berufen und zugleich die nächste Datenfreigabe behalten.
 
-## Derselbe Streit im Konzern
+Dann verlangt eine Doktorandin die Rohdaten zu einem Prüfsiegel der Reformer. Ihr Labor wartet auf Förderung. Die Leute, mit denen sie für offene Akten gestritten hat, sitzen inzwischen im Beirat.
 
-Ein Netzwerk legt offen, warum die Zukunftsprojekte auf Personal und Freigaben warten. Der Vorstand feiert die Initiative auf LinkedIn. Gleichzeitig bietet er ihr zwei Budgetpunkte und einen Sitz an. Wer unterschreibt, sitzt mit am Tisch. Die nächste Freigabe erteilt der alte Kreis.
+Im zweiten Fall verschiebt sich der Streit in einen Konzern. Der Vorstand feiert auf LinkedIn eine Transformation von unten. Über Stellen, Geld und Freigaben entscheidet derselbe Kreis, gegen den die Initiative angetreten ist.
 
-[Ein erster Spielzug](docs/gameplay.md) · [Die sechs Machtzentren](docs/model.md) · [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
+[Spielwelt](docs/spielwelt.md) · [Erste Partie](docs/gameplay.md) · [Die sechs Machtzentren](docs/model.md) · [Quellen und offene Fragen](docs/audit.md)
 
 <details>
 <summary>Entwicklung</summary>
 
-[Code und Tests](docs/engineering.md) · [Oberfläche](docs/design.md) · [Änderungen](docs/audit.md)
+[Oberfläche](docs/design.md) · [Code und Tests](docs/engineering.md)
 
 </details>

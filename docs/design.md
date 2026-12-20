@@ -1,10 +1,15 @@
 # Oberfläche
 
-Oben steht, was auf der Bühne gesagt wird. Daneben oder direkt darunter steht, wer hinter der Bühne tatsächlich den Zugang freigibt. Beide Texte bleiben lesbar, wenn sie sich widersprechen.
+Die erste Ansicht zeigt die öffentliche Aussage und die tatsächlich geltende Freigabe auf derselben Spielfläche. Der Leser soll einen Widerspruch erkennen können, bevor er auf den nächsten Zug klickt.
 
-- Auf dem Handy kommt die Zugwahl direkt nach der Fallbeschreibung. Auf breiten Bildschirmen steht das Brett daneben.
-- Die Züge nennen Folgen und Kosten vor dem Klick. Die sechs Machtzentren zeigen, wo sich nach dem Zug etwas geändert hat.
-- Das Protokoll und der Vergleich lassen sich bei Bedarf aufklappen. Die aktuelle Runde und der Fokus sind auch ohne Farberkennung sichtbar.
-- Die Oberfläche verwendet Systemschriften, native Steuerelemente und mindestens 44 Pixel hohe Zugknöpfe. Wer weniger Bewegung eingestellt hat, sieht die geänderten Felder ohne Animation.
+| Bereich | Funktion |
+| --- | --- |
+| **Auf der Bühne** | Zeigt die Aussage der zuständigen Stelle und eine mögliche Gegenstimme. Ein Gegenbefund erscheint zunächst bei Peer Review. |
+| **Hinter der Bühne** | Zeigt, wer die Daten freigibt und was aus dem Sitzangebot geworden ist. |
+| **Die sechs Machtzentren** | Markieren, was sich seit dem vorherigen Zug verändert hat. |
+| **Zugwahl** | Nennt Handlung, unmittelbare Folge und Kosten. |
+| **Protokoll und Vergleich** | Zeigen Reaktionen oder mögliche Enden, wenn der Spieler sie öffnet. |
+
+Auf schmalen Bildschirmen stehen die beiden Bühnen untereinander. Die Zugwahl folgt vor dem Machtbrett. Native Steuerelemente, sichtbare Fokusmarkierungen und Zustandswörter machen die Partie per Tastatur lesbar. Die Hervorhebung geänderter Felder respektiert reduzierte Bewegung.
 
 [Code und Tests](engineering.md)

@@ -1,7 +1,7 @@
 # Repository guidance
 
 - Use `epistemic-wars` for repository paths and **Epistemic Wars** as the visible name.
-- Keep the engine deterministic and runnable in Node. Keep rule changes separate from UI changes and run `npm test` before publishing.
-- Write the UI and player guides in plain German. Use English for implementation identifiers and engineering docs. Keep future expert controls out of the first-time path.
-- Keep sources, observations and game assumptions distinct. Label simulated values as such.
-- Follow the layout in [Oberfläche](docs/design.md). Check touch, keyboard and desktop behavior. Give each control a real action.
+- Use German for the game, player guides and setting. Use English for implementation identifiers and engineering documentation.
+- Treat [Spielwelt](docs/spielwelt.md) as the story reference, [Erste Partie](docs/gameplay.md) as the player guide and [Die sechs Machtzentren](docs/model.md) as the rules reference. Keep evidence and interpretation in [Quellen und offene Fragen](docs/audit.md).
+- Preserve the four Tribes and distinguish evidence, public claims, resources and formal rights. Use fictional cases and label numeric assumptions as game values.
+- Keep the engine deterministic and independent of the interface. Run `npm test` before publishing. Follow [Oberfläche](docs/design.md) for UI changes and check keyboard, touch and desktop layouts.
