@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#141713">
   <meta name="description" content="Epistemic Wars. Eine Strategiesimulation über Prüfung, Deutung und Macht.">
   <title>Epistemic Wars</title>
-  <link rel="stylesheet" href="./src/board.css?v=0.4.1">
+  <link rel="stylesheet" href="./src/board.css?v=0.5.0">
 </head>
 <body>
 <a class="skip" href="#decision">Zum Zug</a>
@@ -31,10 +31,26 @@
     </div>
   </section>
 
+  <section class="stage" aria-label="Öffentliche Ansage und tatsächliche Regel">
+    <div class="stage-front">
+      <h2>Auf der Bühne</h2>
+      <blockquote id="stage-line"></blockquote>
+      <div id="counter-voice" class="counter-voice" hidden>
+        <p>Entzauberte</p>
+        <blockquote id="stage-counter"></blockquote>
+      </div>
+    </div>
+    <div class="stage-back">
+      <h2>Hinter der Bühne</h2>
+      <p id="stage-rule"></p>
+      <p id="stage-seat"></p>
+    </div>
+  </section>
+
   <div class="table-layout">
     <section class="field" aria-labelledby="field-title">
       <div class="field-header">
-        <h2 id="field-title">Spielbrett</h2>
+        <h2 id="field-title">Die sechs Machtzentren</h2>
         <span id="round-count"></span>
       </div>
       <div class="case-file">
@@ -69,7 +85,7 @@
   </div>
 
   <section class="reaction" aria-labelledby="reaction-title" id="reaction" hidden>
-    <h2 id="reaction-title">Was ist passiert?</h2>
+    <h2 id="reaction-title">Wer hat reagiert?</h2>
     <ol id="latest" aria-live="polite"></ol>
   </section>
   <details class="sidecar" id="compare">
@@ -85,10 +101,10 @@
     <ul id="sources"></ul>
   </details>
   <footer>
-    <span>Epistemic Wars 0.4.1</span>
+    <span>Epistemic Wars 0.5.0</span>
     <a href="https://github.com/jdistlr/epistemic-wars">Spielregeln und Code</a>
   </footer>
 </main>
-<script type="module" src="./src/board-ui.js?v=0.4.1"></script>
+<script type="module" src="./src/board-ui.js?v=0.5.0"></script>
 </body>
 </html>

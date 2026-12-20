@@ -68,3 +68,30 @@ test('all perspectives finish and each available branch from a snapshot is repea
     }
   }
 });
+
+test('a disproved claim can keep its audience until the tribe corrects it in public', () => {
+  const announced = replay(beginBoard('science', 'dissent'), ['indict', 'wait']);
+  assert.deepEqual(announced.checks, ['bestätigt', 'entkräftet']);
+  const before = boardOutcome(announced);
+  assert.match(before.counterStage, /das ganze Fach/);
+  const corrected = boardTurn(announced, 'retract');
+  assert.match(boardOutcome(corrected).counterStage, /ziehen wir zurück/);
+  assert.equal(corrected.actors.dissent.reach, announced.actors.dissent.reach - 2);
+  assert.deepEqual(corrected.checks, announced.checks);
+});
+
+test('one offer gives reformers real budget if accepted and leaves them outside if refused', () => {
+  for (const setting of Object.keys(settings)) {
+    const offer = replay(beginBoard(setting), ['secure', 'review', 'spread']);
+    assert.equal(offer.seat, 'offered');
+    const accepted = boardTurn(offer, 'takeSeat');
+    const refused = boardTurn(offer, 'refuseSeat');
+    assert.equal(accepted.seat, 'accepted');
+    assert.equal(accepted.right, 'editor');
+    assert.equal(accepted.signed, true);
+    assert.equal(refused.seat, 'refused');
+    assert.ok(accepted.actors.reform.funds > refused.actors.reform.funds);
+    assert.ok(accepted.actors.order.funds < refused.actors.order.funds);
+    assert.notEqual(boardOutcome(accepted).status, boardOutcome(refused).status);
+  }
+});

@@ -1,12 +1,10 @@
-# Was sich am Spiel geändert hat
+# Was dem Spiel gefehlt hat
 
-Der Wissenschaftsfall und die Weltkampagne liefen früher getrennt. Heute zeigen dieselben sechs Fragen im Archiv und im Konzern, wie ein Zug die Lage verändert.
+Die letzte Fassung hat die vier Tribes wie Dienstleister einer gemeinsamen Prüfung behandelt. Dabei ging der Streit darüber verloren, wer die eigenen Interessen als allgemeine Regeln durchsetzen kann.
 
-| Früher | Heute |
-| --- | --- |
-| Die Kampagne zeigte Einfluss, der Fall zeigte einzelne Entscheidungen. | Auf dem Brett ist nach jedem Zug sichtbar, wer Reichweite, Verbündete oder Zugang gewonnen hat. |
-| Korrektur und Gegenprobe gehörten zur Fallansicht, die Weltkampagne lief nach eigenen Regeln. | Nach der Korrektur gerät das Prüfkollektiv selbst in die Akte. |
-| Bezeichnungen wie „Mandat“ und „Disruptoren“ brauchten Erklärungen. | Das Brett fragt „Wer darf an die Daten?“. Der Akteur, der sich um die Prüfaufträge bewirbt, heißt „Prüffirma“. |
-| Ein einzelner Geschäftsbericht stand neben den Spielwelten. | Er ist eines von mehreren Indizien. Die spielbaren Fälle sind Wissenschaft und Konzerntransformation. |
+- Die ursprünglichen Tribes und Machtzentren stehen wieder auf dem Brett. Peer Review, Titel und öffentlicher Erfolg können auseinanderlaufen.
+- Die Anklage bleibt nach dem Gegenbefund sichtbar. Wer sie auf derselben Bühne zurücknimmt, gibt zwei Reichweitenpunkte ab.
+- Die Institutionellen können die Reformer an den Tisch holen. Der Zug verschiebt Budget, verschafft einen Titel und hält die Freigabe beim alten Kreis. Ablehnung hat einen eigenen Verlauf.
+- Das Wissenschaftsaudit ist der Einstieg. Im Konzern läuft derselbe Konflikt über eine strategische Zukunftstransformation. Geschäftsberichte wie der von Accenture bleiben einzelne Indizien.
 
-Die simulierten Parteien ziehen nach festen Regeln. Der Vergleich untersucht mögliche Züge dieser Partie. [Die Regeln hinter dem Brett](model.md)
+Die Parteien reagieren nach festen Regeln. Im Spiel kann man die Folgen dieser Regeln prüfen. [Die sechs Machtzentren](model.md)

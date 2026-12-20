@@ -1,16 +1,18 @@
 # Epistemic Wars
 
-Die Redaktion hat Platz für eine Korrektur. Um den Schlüssel zum Archiv wird noch verhandelt.
+*Der Kampf um die Deutungshoheit.*
+
+Das KI-Audit markiert zwei Messreihen einer begutachteten Studie. Die Entzauberten erklären das Fach für erledigt. Das Journal erklärt sich für offen. Im selben Raum wird verhandelt, wer die nächsten Originaldaten sehen darf.
 
 **[Das offene Archiv spielen](https://jdistlr.github.io/epistemic-wars/)**
 
-Zwei Messreihen einer Studie sehen verdächtig aus. Das **Magazin** will heute berichten. Das **Prüfkollektiv** will die Rohdaten. Die **Hausleitung** entscheidet über die Freigabe. Die **Prüffirma** verspricht, den Rückstand abzubauen.
+Vier Tribes spielen um sechs Machtzentren. Wer einen Fehler nachweist, kann auf dem Podium verlieren. Wer einen Sitz gewinnt, kann sich damit die nächste Gegenprüfung verbauen. Am Ende verlangt eine Doktorandin die Rohdaten der Leute, die das neue Prüfverfahren durchgesetzt haben.
 
-Du spielst eine dieser vier Seiten. Nach sechs Zügen siehst du, wer Gehör gefunden hat, was geprüft wurde und wer beim nächsten Verdacht an die Daten darf.
+## Derselbe Streit im Konzern
 
-Im zweiten Fall geht es um die Zukunft eines Konzerns. Ein internes Netzwerk bringt die grünen Fortschrittsberichte der Führung ins Wanken. Beim nächsten Bericht zeigt sich, wer den neuen Zahlen widersprechen darf.
+Ein Netzwerk legt offen, warum die Zukunftsprojekte auf Personal und Freigaben warten. Der Vorstand feiert die Initiative auf LinkedIn. Gleichzeitig bietet er ihr zwei Budgetpunkte und einen Sitz an. Wer unterschreibt, sitzt mit am Tisch. Die nächste Freigabe erteilt der alte Kreis.
 
-[Die ersten zwei Züge](docs/gameplay.md) · [Die Regeln hinter dem Brett](docs/model.md) · [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
+[Ein erster Spielzug](docs/gameplay.md) · [Die sechs Machtzentren](docs/model.md) · [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
 
 <details>
 <summary>Entwicklung</summary>

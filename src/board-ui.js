@@ -1,4 +1,4 @@
-import { beginBoard, boardChoices, boardOutcome, boardTurn, finishBoard, roles, rounds, settings } from './board.js?v=0.4.1';
+import { beginBoard, boardChoices, boardOutcome, boardTurn, finishBoard, roles, rounds, settings } from './board.js?v=0.5.0';
 
 const byId = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
@@ -42,12 +42,12 @@ function axisData(state) {
   const mostFunds = Math.max(...Object.values(state.actors).map(actor => actor.funds));
   const funded = Object.entries(state.actors).filter(([, actor]) => actor.funds === mostFunds);
   return [
-    ['Wer bekommt Gehör?', outcome.attention],
-    ['Was ist geprüft?', evidenceStatus(state, outcome)],
-    ['Wer darf an die Daten?', outcome.mandate],
-    ['Wer arbeitet die Fälle ab?', outcome.infrastructure + ' · ' + state.queue + ' offen'],
-    ['Wer hält zusammen?', outcome.alliance],
-    ['Wer hat das meiste Geld?', funded.map(([id]) => name(id)).join(' und ') + ' · ' + budgetText(mostFunds)]
+    ['Daten & Archive', outcome.mandate],
+    ['Peer Review', evidenceStatus(state, outcome)],
+    ['Fördermittel', funded.map(([id]) => name(id)).join(' und ') + ' · ' + budgetText(mostFunds)],
+    ['Öffentliche Bühne', outcome.attention],
+    ['Titel & Mandate', outcome.status],
+    ['KI-Infrastruktur', outcome.infrastructure + ' · ' + state.queue + ' Prüfungen offen']
   ];
 }
 
@@ -68,12 +68,12 @@ function optionButton(move) {
 }
 
 const phaseInfo = [
-  'Veröffentliche den Verdacht oder sichere zuerst die Originaldaten.',
-  'Eine Nachprüfung kostet einen Budgetpunkt.',
-  'Mit einem Bündnis kannst du die Prüfung gemeinsam bezahlen. Eine Firma arbeitet mehr Aufträge ab und kostet weniger.',
-  'Jetzt wird entschieden, wer beim nächsten Verdacht an die Daten kommt.',
+  'Ein Fund aus offenen Daten kann die ganze Bühne besetzen. Über geschlossene Archive sagt er nichts.',
+  'Zwei Verdachtsmomente, zwei Prüfungen. Die Nachprüfung kann auch der eigenen Anklage widersprechen.',
+  'Wer die Prüfung finanziert, bekommt Gelegenheit, ihre Bedingungen zu schreiben.',
+  'Jetzt zählt die Freigabeklausel. Wer darf beim nächsten Verdacht ohne Erlaubnis nachsehen?',
   '',
-  'Jetzt zeigt sich, wer den neuen Hinweis prüfen kann.'
+  'Der neue Hinweis betrifft die Leute, die das Verfahren mitgestaltet haben.'
 ];
 
 function render(focus = false) {
@@ -86,6 +86,11 @@ function render(focus = false) {
   const choices = boardChoices(state);
   byId('case-title').textContent = scenario.label;
   byId('premise').textContent = scenario.premise;
+  byId('stage-line').textContent = relay.stage;
+  byId('stage-counter').textContent = relay.counterStage;
+  byId('counter-voice').hidden = !relay.counterStage;
+  byId('stage-rule').textContent = relay.mandate;
+  byId('stage-seat').textContent = state.seat === 'none' ? '' : relay.status;
   byId('aim').textContent = roles[state.player].aim;
   byId('round-count').textContent = finished ? '6 von 6 Zügen' : 'Zug ' + (state.turn + 1) + ' von 6';
   byId('subject').textContent = waiting ? scenario.subject : 'Ein neuer Hinweis';
@@ -124,7 +129,7 @@ function render(focus = false) {
   byId('more-actions').replaceChildren(...secondary.map(optionButton));
   byId('outcome').hidden = !finished;
   byId('outcome').replaceChildren(
-    item('p', relay.mandate)
+    item('p', relay.status)
   );
   byId('watch').hidden = finished || timer !== null;
   byId('pause').hidden = timer === null;
@@ -153,12 +158,12 @@ function render(focus = false) {
 
 function moveRank(state, id) {
   const order = [
-    ['secure', 'spread', 'offer:order', 'offer:reform'],
-    ['review', 'offer:reform', 'offer:order', 'spread'],
-    ['shared', 'license', 'publish', 'review'],
-    ['charter', 'gate', 'publish', 'shared'],
-    ['review', 'appeal', 'spread', 'wait'],
-    ['review', 'appeal', 'spread', 'wait']
+    ['indict', 'secure', 'spread', 'offer:order'],
+    ['indict', 'review', 'offer:reform', 'spread'],
+    ['takeSeat', 'invite', 'refuseSeat', 'retract', 'shared', 'license', 'publish', 'review'],
+    ['takeSeat', 'refuseSeat', 'charter', 'gate', 'publish', 'shared'],
+    ['retract', 'review', 'appeal', 'spread', 'wait'],
+    ['retract', 'review', 'appeal', 'spread', 'wait']
   ][state.turn] ?? [];
   const index = order.indexOf(id);
   return index < 0 ? order.length : index;
@@ -206,7 +211,9 @@ byId('evaluate').onclick = () => {
     const end = boardOutcome(finishBoard(state, move.id));
     const card = document.createElement('article');
     card.className = 'variant';
-    card.append(item('h3', move.label), item('p', end.mandate), item('p', end.second), item('p', 'Meistes Gehör: ' + end.attention));
+    card.append(item('h3', move.label), item('blockquote', end.stage));
+    if (end.counterStage) card.append(item('blockquote', end.counterStage));
+    card.append(item('p', end.mandate), item('p', end.status), item('p', end.second));
     return card;
   }));
 };

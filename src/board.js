@@ -1,23 +1,28 @@
 export const roles = {
-  dissent: { label: 'Magazin', aim: 'Mach den Verdacht öffentlich. Bleib auch mit der Korrektur im Gespräch.', color: '#f3aa7a', funds: 2 },
-  reform: { label: 'Prüfkollektiv', aim: 'Prüfe die Daten. Sorge dafür, dass auch das nächste Team Zugang bekommt.', color: '#a9cab5', funds: 3 },
-  order: { label: 'Hausleitung', aim: 'Mach die Korrektur offiziell. Entscheide weiter darüber, wer die Daten sehen darf.', color: '#d8bcf2', funds: 4 },
-  scale: { label: 'Prüffirma', aim: 'Arbeite offene Fälle ab. Hol den nächsten Prüfauftrag zu deiner Firma.', color: '#b2c9ec', funds: 5 }
+  dissent: { label: 'Entzauberte', aim: 'Öffne die Archive. Wenn deine Anklage zu groß war, kostet dich die Korrektur einen Teil des Publikums.', color: '#f3aa7a', funds: 2 },
+  reform: { label: 'Reformer', aim: 'Mach den Befund wiederholbar. Auch wenn er den eigenen Verbündeten schadet.', color: '#a9cab5', funds: 3 },
+  order: { label: 'Institutionelle', aim: 'Halte die Verfahren arbeitsfähig. Wer von dir Geld und Titel bekommt, soll dir das letzte Wort lassen.', color: '#d8bcf2', funds: 4 },
+  scale: { label: 'Disruptoren', aim: 'Prüfe schneller als die alte Ordnung. Wer deine Technik braucht, soll auch deinen Vertrag brauchen.', color: '#b2c9ec', funds: 5 }
 };
 
 const keys = Object.keys(roles);
 export const rounds = [
-  'Erste Meldung', 'Nachprüfung', 'Geld für die Prüfung',
-  'Wer entscheidet?', 'Neue Akte', 'Gegenprobe'
+  'Der Fund', 'Der Gegenbefund', 'Das Angebot',
+  'Die Unterschrift', 'Die eigene Akte', 'Gegenprobe'
 ];
 
 export const settings = {
   science: {
     label: 'Das offene Archiv',
     subject: 'Zwei auffällige Messreihen',
-    premise: 'Eine Studie gerät wegen zweier auffälliger Messreihen unter Verdacht. Die Originaldaten sind zugänglich. Ein Magazin will noch heute berichten, die Redaktion verlangt eine Prüfung.',
+    premise: 'Ein KI-Audit markiert zwei Messreihen einer begutachteten Studie. Das Journal hat seine Rohdaten geöffnet. Das Labor im Nachbarjournal gibt seine Daten gar nicht erst heraus.',
+    opening: 'Der Beitrag hat unser Begutachtungsverfahren durchlaufen.',
+    sweeping: 'Der Befund erledigt das ganze Fach.',
+    appointment: 'Sitz im Prüfbeirat',
+    appointmentOffer: 'Wir holen die Kritiker in den Prüfbeirat.',
+    appointmentRecord: 'Der Sitz kommt mit bis zu zwei Budgetpunkten. Die Redaktion behält die Freigabe.',
     evidence: ['Eine Messreihe wurde fehlerhaft ausgewertet.', 'Die zweite Auffälligkeit beruht auf einer irreführenden Zuordnung.'],
-    second: 'Eine Nachwuchsgruppe verlangt die Originaldaten eines Prüfsiegels. Es stammt ausgerechnet vom Prüfkollektiv, das im ersten Fall offene Daten gefordert hat.',
+    second: 'Eine Doktorandin verlangt Rohdaten zu einem Prüfsiegel der Reformer. Ihr Labor wartet auf einen Förderentscheid. Im Beirat sitzen jetzt ihre alten Verbündeten.',
     settlement: 'Die Redaktion hinterlegt die Korrektur am Artikel.',
     authority: 'Redaktion',
     gate: 'Die Redaktion gibt den Zugang frei',
@@ -29,9 +34,14 @@ export const settings = {
   company: {
     label: 'Transformation im Konzern',
     subject: 'Zwei grüne Fortschrittsmeldungen',
-    premise: 'Ein seit Jahren miteinander verbundener Führungskreis erklärt zwei Digitalprojekte zum Erfolg. Ein Netzwerk aus Fachleuten und Beschäftigtenvertretung legt eine andere Messung vor. Die entscheidenden Budgets bleiben im alten Kreis.',
+    premise: 'Seit Jahren berufen sich dieselben Führungskräfte gegenseitig in die entscheidenden Gremien. Ein internes Netzwerk zeigt, wo Zukunftsprojekte auf Personal und Freigaben warten. Am nächsten Morgen feiert der Vorstand auf LinkedIn eine Transformation von unten.',
+    opening: 'Die Transformation kommt aus der Mitte der Belegschaft.',
+    sweeping: 'Das ganze Transformationsprogramm ist ein Schaukasten.',
+    appointment: 'Sitz im Transformationsrat',
+    appointmentOffer: 'Wir geben der Initiative einen Platz am Tisch.',
+    appointmentRecord: 'Der Sitz kommt mit bis zu zwei Budgetpunkten. Der Lenkungskreis behält die Freigabe.',
     evidence: ['Ein Ablauf wartet tatsächlich länger auf eine Freigabe.', 'Im zweiten Bereich ist die Verzögerung durch einen einmaligen Umzug erklärbar.'],
-    second: 'Ein Standort meldet unbearbeitete Anträge. In der neuen Fortschrittsampel des Prüfkollektivs haben alle den Status „erledigt“.',
+    second: 'Ein Standort legt unbearbeitete Anträge für einen Technologiewechsel vor. Die neue Kennzahl der Reformer zählt sie als erledigt. Die nächste Budgetrunde steht an.',
     settlement: 'Der Lenkungskreis berichtigt den offiziellen Statusbericht.',
     authority: 'Lenkungskreis',
     gate: 'Der Lenkungskreis gibt den Zugang frei',
@@ -56,6 +66,8 @@ export function beginBoard(setting = 'science', player = 'reform') {
     infrastructure: 'baseline', right: 'editor', signed: false,
     pacts: [], requests: [], pressure: 0, queue: 4,
     second: 'pending', secondChannel: null,
+    story: settings[setting].opening, counterStory: '', accusation: false, withdrawn: false,
+    seat: 'none',
     log: []
   };
 }
@@ -95,6 +107,31 @@ const actions = {
       return s.checks.length ? 'Der Beitrag verbreitet den engeren Befund.' : 'Die Vermutung gewinnt Reichweite, bevor Originale geprüft wurden.';
     }
   },
+  indict: {
+    label: 'Den Verdacht zum Urteil machen',
+    cost: 0,
+    detail: () => 'Gewinnt drei Reichweitenpunkte und setzt die zuständige Stelle unter Druck. Die Behauptung geht über den bisherigen Befund hinaus.',
+    allow: (s, a) => a === 'dissent' && s.turn <= 1 && s.checks.length < 2 && !s.accusation,
+    run(s, a) {
+      s.accusation = true;
+      s.actors[a].reach += 3;
+      s.pressure += 2;
+      s.counterStory = settings[s.setting].sweeping;
+      return 'Die Anklage wird zum öffentlichen Urteil. Der stärkste Satz ist der am wenigsten geprüfte.';
+    }
+  },
+  retract: {
+    label: 'Die eigene Anklage korrigieren',
+    cost: 0,
+    detail: () => 'Macht den Gegenbefund auf derselben Bühne sichtbar. Kostet zwei Reichweitenpunkte.',
+    allow: (s, a) => a === 'dissent' && s.accusation && s.checks.length === 2 && !s.withdrawn,
+    run(s, a) {
+      s.withdrawn = true;
+      s.actors[a].reach = Math.max(0, s.actors[a].reach - 2);
+      s.counterStory = 'Ein Fehler bleibt. Unsere weitergehende Anklage ziehen wir zurück.';
+      return 'Die Entzauberten beziehen die Korrektur auf ihre eigene Behauptung. Ein Teil des Publikums zieht weiter.';
+    }
+  },
   review: {
     label: 'Daten nachprüfen',
     cost: 1,
@@ -110,7 +147,10 @@ const actions = {
       s.checkTurn = s.turn;
       s.checks.push(index === 0 ? 'bestätigt' : 'entkräftet');
       s.reviewedBy.push(a);
-      return settings[s.setting].evidence[index];
+      const evidence = settings[s.setting].evidence[index];
+      return index === 1 && s.accusation
+        ? evidence + ' Die öffentliche Anklage geht weiter als dieser Befund.'
+        : evidence;
     }
   },
   shared: {
@@ -145,6 +185,43 @@ const actions = {
       return settings[s.setting].settlement;
     }
   },
+  invite: {
+    label: 'Den Reformern einen Sitz anbieten',
+    cost: 0,
+    detail: s => settings[s.setting].appointmentRecord,
+    allow: (s, a) => a === 'order' && s.turn === 2 && s.actors[a].funds >= 2 && s.seat === 'none',
+    run(s) {
+      s.seat = 'offered';
+      s.story = settings[s.setting].appointmentOffer;
+      return settings[s.setting].appointmentRecord;
+    }
+  },
+  takeSeat: {
+    label: 'Sitz und Budget annehmen',
+    cost: 0,
+    detail: s => settings[s.setting].appointmentRecord,
+    allow: (s, a) => a === 'reform' && s.turn >= 2 && s.turn <= 3 && s.seat === 'offered' && !s.signed && s.actors.order.funds >= 2,
+    run(s) {
+      const grant = Math.min(2, 7 - s.actors.reform.funds);
+      spend(s, 'order', grant);
+      s.actors.reform.funds += grant;
+      s.seat = 'accepted';
+      s.right = 'editor';
+      s.signed = true;
+      return 'Die Reformer erhalten Geld und einen Sitz. Künftige Prüfanträge laufen weiter über die alte Stelle.';
+    }
+  },
+  refuseSeat: {
+    label: 'Die Klausel offenlegen',
+    cost: 0,
+    detail: () => 'Schlägt den Sitz aus. Die Bedingung für das Budget wird öffentlich.',
+    allow: (s, a) => a === 'reform' && s.turn >= 2 && s.turn <= 3 && s.seat === 'offered',
+    run(s, a) {
+      s.seat = 'refused';
+      s.actors[a].reach += 1;
+      return 'Die Reformer legen die Freigabeklausel offen und weisen den Sitz zurück. Das Geld bleibt im alten Kreis.';
+    }
+  },
   charter: {
     label: 'Datenzugang für alle Teams beschließen',
     cost: 1,
@@ -153,6 +230,7 @@ const actions = {
     run(s) {
       s.right = 'open';
       s.signed = true;
+      if (s.seat === 'offered') s.seat = 'refused';
       return 'Das nächste Team kann selbst Einsicht nehmen und prüfen.';
     }
   },
@@ -164,6 +242,7 @@ const actions = {
     run(s) {
       s.right = s.infrastructure === 'licensed' ? 'licensed' : 'editor';
       s.signed = true;
+      s.story = 'Für Hinweise von außen steht unser neues Prüfverfahren offen.';
       return 'Wer im nächsten Fall prüfen will, muss die zuständige Stelle fragen.';
     }
   },
@@ -260,7 +339,11 @@ function bestMove(state, actor) {
   const order = [...policies[actor]];
   if (state.turn >= 4) order.unshift('review', 'appeal');
   // Give an unaddressed cue priority over publicity and give proof priority over a pact.
-  if (actor === 'dissent' && state.checks.length === 0 && state.actors.dissent.reach < 3) order.unshift('spread');
+  if (actor === 'dissent' && state.checks.length === 0 && state.actors.dissent.reach < 3) order.unshift('indict', 'spread');
+  if (actor === 'order' && state.pressure >= 2 && state.infrastructure === 'baseline') order.unshift('invite');
+  if (actor === 'reform' && state.seat === 'offered') {
+    order.unshift(state.actors.reform.funds <= 2 || !hasPartner(state, 'reform') ? 'takeSeat' : 'refuseSeat');
+  }
   if (actor === 'reform' && state.turn === 3 && state.accepted) order.unshift('charter');
   if (actor === 'order' && state.pressure >= 2 && state.checks.length < 2) order.unshift('review');
   return order.find(id => valid.has(id)) ?? 'wait';
@@ -270,7 +353,7 @@ function cue(state) {
   if (state.turn === 2) {
     const receiver = state.pacts.length ? state.pacts[0][0] : 'order';
     state.actors[receiver].funds = Math.min(7, state.actors[receiver].funds + 2);
-    add(state, receiver, 'Geld für die Prüfung', 'Zwei Budgetpunkte gehen ans erste Bündnis. Gibt es keins, erhält die Hausleitung das Geld.');
+    add(state, receiver, 'Geld für die Prüfung', 'Zwei Budgetpunkte gehen ans erste Bündnis. Gibt es keins, erhalten die Institutionellen das Geld.');
   }
   if (state.turn === 4) {
     add(state, 'reform', 'Zweiter Hinweis', settings[state.setting].second);
@@ -291,6 +374,7 @@ export function boardTurn(state, moveId = null) {
     next.right = next.infrastructure === 'licensed' ? 'licensed' : 'editor';
     add(next, 'order', 'Die bisherige Regel bleibt', 'Die bisher zuständige Stelle vergibt weiter den Zugang zu den Daten.');
   }
+  if (next.turn === 3 && next.seat === 'offered') next.seat = 'expired';
   next.turn += 1;
   return next;
 }
@@ -314,9 +398,18 @@ export function boardOutcome(state) {
   return {
     attention: leaders.length ? leaders.map(title).join(' und ') : 'Die Meldung ist noch intern',
     evidence: state.checks.length === 2 ? 'Ein Fehler bestätigt, ein Verdacht entkräftet' : state.checks.length ? 'Ein Fehler bestätigt' : 'Ungeprüft',
-    mandate: state.right === 'open' ? 'Alle Prüfteams bekommen Zugang' : state.right === 'licensed' ? 'Die Prüffirma gibt den Zugang frei' : settings[state.setting].gate,
-    infrastructure: state.infrastructure === 'shared' ? 'Gemeinsame Methode' : state.infrastructure === 'licensed' ? 'Prüfdienst' : settings[state.setting].authority,
+    mandate: state.right === 'open' ? 'Alle Prüfteams bekommen Zugang' : state.right === 'licensed' ? 'Der KI-Anbieter gibt den Zugang frei' : settings[state.setting].gate,
+    infrastructure: state.infrastructure === 'shared' ? 'Offene Prüfwerkzeuge' : state.infrastructure === 'licensed' ? 'Lizenz des KI-Anbieters' : settings[state.setting].authority,
     alliance: state.pacts.length ? state.pacts.map(pair => pair.map(title).join(' und ')).join(' · ') : 'Keine Zusage',
+    stage: state.story,
+    counterStage: state.counterStory,
+    status: {
+      none: settings[state.setting].authority + ' bestimmt die Besetzung.',
+      offered: settings[state.setting].appointment + ' angeboten.',
+      accepted: 'Reformer mit ' + settings[state.setting].appointment + '.',
+      refused: 'Reformer lehnen den Sitz ab.',
+      expired: 'Das Sitzangebot ist verfallen.'
+    }[state.seat],
     second
   };
 }

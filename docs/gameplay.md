@@ -1,21 +1,14 @@
-# Die ersten zwei Züge
+# Einen Abend im offenen Archiv
 
-Öffne **[Das offene Archiv](https://jdistlr.github.io/epistemic-wars/)**. Du startest als Prüfkollektiv.
+Du startest bei den **Reformern**. Sichere die Originaldaten. Die Entzauberten können den Verdacht sofort zum Urteil machen. Das Spiel hält ihre Aussage auf der öffentlichen Bühne fest, während die Nachprüfung den ersten Fehler bestätigt und den zweiten Verdacht entkräftet.
 
-1. Wähle **Originaldaten sichern**. Damit können die Prüfteams dieselben Dateien verwenden. Ob die Studie korrigiert wird, entscheidet sich später. Die anderen Seiten ziehen ebenfalls. Lies unter **Was ist passiert?**, wer den Hinweis prüft und wer schon darüber berichtet.
-2. Wähle **Daten nachprüfen**. Im Startspiel hat eine andere Gruppe bereits einen Fehler bestätigt. Jetzt kannst du den zweiten Verdacht entkräften. Im Feld **Was ist geprüft?** stehen beide Ergebnisse nebeneinander.
+In der Geldrunde kannst du eine gemeinsame Prüfung bezahlen. Wer den Prüfweg offenlässt, kann später mit einem Bündnis und einer offiziellen Korrektur freien Datenzugang durchsetzen. Wartest du ab, können die Institutionellen dir einen Sitz anbieten. Lies die Bedingung hinter der öffentlichen Einladung. Der Sitz bringt Budget und lässt die Freigabe bei der alten Stelle.
 
-## Wen willst du spielen?
+| Tribe | Woran er glaubt | Was ihn verwundbar macht |
+| --- | --- | --- |
+| **Entzauberte** | Die Autorität fällt, sobald ihre Widersprüche öffentlich sind. | Wer vom Verdacht lebt, verliert bei der eigenen Korrektur Reichweite. |
+| **Reformer** | Ein Befund hält, wenn ihn Gegner wiederholen können. | Zeit und Geld fehlen. Der Sitz im Rat wäre eine schnelle Lösung. |
+| **Institutionelle** | Verfahren und Verantwortung halten Wissen verlässlich. | Wer jede Prüfung selbst freigibt, schützt auch den eigenen Kreis. |
+| **Disruptoren** | Automatisierung bringt mehr Fälle vor die Prüfung. | Die neue Prüfung kann am Zugang eines einzigen Anbieters hängen. |
 
-| Seite | Was sie im Spiel erreichen will |
-| --- | --- |
-| **Magazin** | Den Fall öffentlich machen und auch mit der Korrektur noch Gehör finden. |
-| **Prüfkollektiv** | Nachmessen und weiteren Teams Zugang zu den Daten verschaffen. |
-| **Hausleitung** | Die Korrektur offiziell festhalten und weiter über Freigaben entscheiden. |
-| **Prüffirma** | Den Rückstand abarbeiten und zur Anlaufstelle für neue Prüfungen werden. |
-
-In Zug drei kommt Geld dazu. In Zug vier entscheidet sich, wer künftig an die Daten darf. Dann kommt ein Hinweis auf das Verfahren des Prüfkollektivs selbst. In den letzten zwei Zügen zeigt sich, ob jemand diesen Hinweis unter der neuen Regel prüfen kann.
-
-**Zuschauen** spielt die Züge ab. Mit **Zug zurück** kannst du eine Entscheidung wiederholen. **Folgen vergleichen** zeigt die Enden, die sich aus deinen derzeit möglichen Zügen ergeben.
-
-[Die Regeln hinter dem Brett](model.md)
+In der letzten Szene trifft die Anfrage die Reformer selbst. Wer erhält die Daten rechtzeitig? Wer muss um Erlaubnis bitten oder eine Sonderprüfung aus eigener Tasche bezahlen? **Folgen vergleichen** spielt diese Frage vom selben Ausgangspunkt mit unterschiedlichen nächsten Zügen durch.
