@@ -1,0 +1,25 @@
+# Engineering
+
+## Local development
+
+```sh
+npm test
+npm run serve
+# http://localhost:8080
+```
+
+No dependency installation or bundling is required. GitHub Pages serves the repository root directly from `main`. The UI uses HTML, CSS and native ES modules; Monte Carlo experiments run in a Web Worker. Campaign state is stored in the browser, with no telemetry or account requirement.
+
+## Codebase
+
+| Path | Responsibility |
+| --- | --- |
+| `data/world.js` | Scenario, tribe, arena and source definitions |
+| `data/impulses.example.json` | Valid example of a sourced hypothetical impulse |
+| `src/engine.js` | DOM-independent deterministic transition and aggregation functions |
+| `src/worker.js` | Reproducible simulation scheduler |
+| `src/app.js` | Interaction, rendering and local state |
+| `src/style.css` | Visual system and responsive layout |
+| `tests/engine.test.js` | Conservation, determinism, scenario effects and input validation |
+
+See the [model reference](model.md), [game design](gameplay.md) and [design specification](design.md) for the corresponding contracts. The engine is exploratory rather than empirically calibrated; the impulse interface permits structured external observations, but no live ingestion is currently configured.
