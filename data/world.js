@@ -4,6 +4,20 @@ export const TRIBES = [
  {id:'order',name:'Die Institutionellen',short:'Institutionelle',symbol:'▣',color:'#c3aeec',focus:[2,4],doctrine:'Legitimacy through continuity.',lore:'Sie verteidigen Verfahren, Titel und institutionelle Verantwortung. Ohne belastbare Standards droht ihnen ein Zerfall des Vertrauens. Ihr Risiko ist Erstarrung.',strength:'Verfahren, Kapital, Legitimität',risk:'Selbstschutz und Trägheit',signature:'Verfahren eröffnen',strategy:'stability'},
  {id:'scale',name:'Die Disruptoren',short:'Disruptoren',symbol:'✧',color:'#75b6e8',focus:[0,5],doctrine:'Scale the right to verify.',lore:'Sie betrachten die exklusive Überprüfung als technisches Monopol. Agenten sollen die alte Ordnung schneller zerlegen, als sie sich verteidigen kann.',strength:'Automatisierung, Reichweite',risk:'Fehlalarme im industriellen Maßstab',signature:'Agenten aktivieren',strategy:'scale'}
 ];
+export const FIELD_NOTES=[
+ {claim:'Die Autorität der Anklage',detail:'Sie öffnen Archive und machen Widersprüche sichtbar. Das entzieht anderen Fraktionen symbolisches Kapital, bevor eine Institution ihre eigenen Verfahren abgeschlossen hat. Die Schattenseite: Wenn Aufmerksamkeit an neue Skandale gebunden ist, kann der Verdacht zum Selbstzweck werden. Die Bühne zu gewinnen ist nicht dasselbe wie einen Fehler zu beweisen.'},
+ {claim:'Die unbequeme Kunst des Belegens',detail:'Sie prüfen auch die Behauptungen der eigenen Komplizen. Replikation, offene Daten und nachvollziehbare Regeln sind langsamer als ein viraler Verdacht, können aber ein dauerhaftes Fundament schaffen. Ihr Risiko ist, im falschen Takt zu spielen: öffentliche Aufmerksamkeit hält selten so lange wie ein Prüfverfahren.'},
+ {claim:'Die Macht der Unterschrift',detail:'Sie besitzen Budgets, Zugangsrechte, Verfahren und institutionelle Verantwortung. Ohne solche Strukturen wäre verlässliche Arbeit im großen Maßstab schwierig. Dieselben Regeln können Aufklärung schützen oder verzögern. Das Organigramm garantiert nicht, dass die Entscheidung richtig ist.'},
+ {claim:'Das Recht auf Skalierung',detail:'Sie verwandeln eine teure Einzelprüfung in industrielle Arbeit. Modelle und Agenten lockern alte Zugangsmonopole; ein schlecht gebautes Verfahren kann jedoch Fehler im selben Maßstab vervielfältigen. Wer alte Torwächter entmachtet, kann selbst zum neuen werden.'}
+];
+export const ARENA_NOTES=[
+ 'Wer die Originale sehen darf, bestimmt, welche Behauptungen überhaupt nachprüfbar werden.',
+ 'Hier entscheidet sich, ob ein Befund unabhängig geprüft und anerkannt wird — oder nur behauptet bleibt.',
+ 'Wer Mittel verteilt, beeinflusst, welche Ideen Zeit, Personal und Infrastruktur bekommen.',
+ 'Hier konkurrieren Geschichten um Aufmerksamkeit. Reichweite ist real, aber kein Wahrheitsbeweis.',
+ 'Qualifikationen und Zugangsrechte schaffen Vertrauen und zugleich Grenzen für Außenseiter.',
+ 'Rechenkapazität und Werkzeuge entscheiden, wer tausende Prüfungen durchführen kann — und mit welcher Fehlerquote.'
+];
 export const ARENAS=[
  {name:'Daten & Archive',en:'SOURCE ACCESS',symbol:'▤',description:'Primärdaten, Archive, Forschungsartefakte',base:[20,34,24,22]},
  {name:'Peer Review',en:'VALIDATION',symbol:'◎',description:'Prüfung, Reproduzierbarkeit, Standards',base:[10,38,43,9]},
@@ -23,11 +37,11 @@ export const REGIONS=[
  {id:'af',name:'Subsahara-Afrika',short:'AF',weight:.75,openness:.49,capacity:.33,friction:.52,trust:60,links:[2,3,4,5]}
 ];
 export const SCENARIOS=[
- {id:'baseline',name:'Kontrollierte Erosion',description:'Die alte Ordnung und neue Prüfwerkzeuge koexistieren.',open:.55,compute:.55,friction:.55,shock:.32,trust:62},
- {id:'open',name:'Open Science Renaissance',description:'Offene Primärdaten und gemeinsame Standards beschleunigen Prüfung.',open:.9,compute:.65,friction:.3,shock:.25,trust:70},
- {id:'accel',name:'Agentic Acceleration',description:'Billige Agenten erhöhen die Prüfkapazität schneller als die Validierung.',open:.69,compute:.96,friction:.4,shock:.58,trust:58},
- {id:'shock',name:'Legitimacy Crisis',description:'Vertrauenskrisen, ungeklärte Befunde und soziale Polarisierung verstärken sich.',open:.48,compute:.63,friction:.64,shock:.86,trust:43},
- {id:'winter',name:'Funding Winter',description:'Knappes Kapital und geschlossene Zugänge verstärken die institutionelle Reibung.',open:.31,compute:.45,friction:.86,shock:.47,trust:58}
+ {id:'baseline',name:'Schleichender Wandel',description:'Die alte Ordnung und neue Prüfwerkzeuge koexistieren.',open:.55,compute:.55,friction:.55,shock:.32,trust:62},
+ {id:'open',name:'Offene Wissenschaft',description:'Offene Primärdaten und gemeinsame Standards beschleunigen Prüfung.',open:.9,compute:.65,friction:.3,shock:.25,trust:70},
+ {id:'accel',name:'KI-Schub',description:'Billige Agenten erhöhen die Prüfkapazität schneller als die Validierung.',open:.69,compute:.96,friction:.4,shock:.58,trust:58},
+ {id:'shock',name:'Vertrauenskrise',description:'Vertrauenskrisen, ungeklärte Befunde und soziale Polarisierung verstärken sich.',open:.48,compute:.63,friction:.64,shock:.86,trust:43},
+ {id:'winter',name:'Knappe Mittel',description:'Knappes Kapital und geschlossene Zugänge verstärken die institutionelle Reibung.',open:.31,compute:.45,friction:.86,shock:.47,trust:58}
 ];
 export const SOURCES=[
  {id:'danisch',date:'2026-12-20',title:'Das akademische Massaker kommt',publisher:'Hadmut Danisch · Essay',url:'https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/',note:'Ausgangspunkt der fiktionalen Machtkonflikte. Polemische Thesen sind keine Messdaten.'},
@@ -50,4 +64,4 @@ export const EVENTS=[
  {id:'consensus',title:'Neue Wissensordnung',desc:'Der gesellschaftliche Umgang mit korrigierbarem Wissen wird neu verhandelt.',arena:1,trust:3,evidence:3,heat:-4,coop:5}
 ];
 export const STRATEGIES=[{id:'attack',name:'Dissens'},{id:'evidence',name:'Evidenz'},{id:'stability',name:'Stabilität'},{id:'scale',name:'Skalierung'},{id:'adaptive',name:'Adaptiv'}];
-export const ACTIONS=[{id:'audit',name:'Audit',cost:3,desc:'Evidenzgewinn, wenig sofortige Macht.'},{id:'narrative',name:'Deutung',cost:1,desc:'Günstiger Einfluss, Vertrauensrisiko.'},{id:'coalition',name:'Kooperation',cost:2,desc:'Macht teilen, Vertrauen stabilisieren.'},{id:'signature',name:'Spezialzug',cost:4,desc:'Stärken und Risiken deines Tribes.'},{id:'hold',name:'Kraft sammeln',cost:0,desc:'Kein Einflussgewinn; +1 Kapital.'}];
+export const ACTIONS=[{id:'audit',name:'Behauptung prüfen',cost:3,desc:'Evidenzgewinn, wenig sofortige Macht.'},{id:'narrative',name:'Stellung beziehen',cost:1,desc:'Günstiger Einfluss, Vertrauensrisiko.'},{id:'coalition',name:'Bündnis suchen',cost:2,desc:'Macht teilen, Vertrauen stabilisieren.'},{id:'signature',name:'Spezialzug',cost:4,desc:'Stärken und Risiken deines Tribes.'},{id:'hold',name:'Mittel sammeln',cost:0,desc:'Kein Einflussgewinn; +1 Kapital.'}];

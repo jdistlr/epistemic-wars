@@ -1,34 +1,36 @@
-# Design Specification
+# Design-Spezifikation
 
-## Visual direction
+## Visuelle Sprache
 
-A night-time strategy console with editorial typography, warm graphite surfaces, restrained chart color and tactile controls. Title-case product wordmark; four colors belong to four faction identities, not arbitrary panel decoration. No borrowed proprietary interface or game assets.
+Eine ruhige, präzise Strategieoberfläche mit neutralem Graphit, kontrolliertem Oliv als Interaktionssignal und vier festen Fraktionsfarben. Keine dekorativen Statussymbole, künstlichen Live-Daten oder spielzeugartigen Effekte. Schrift, Abstand und Zustände legen die Hierarchie fest.
 
-| Token | Value | Role |
+| Token | Wert | Bedeutung |
 | --- | --- | --- |
-| `--bg` | `#101210` | app canvas |
-| `--surface` | `#161a17` | action surface |
-| `--line` | `#343c34` | structure |
-| `--text` | `#e9ebe3` | content |
-| `--muted` | `#a3afa3` | secondary content |
-| `--accent` | `#dce7a4` | primary interaction, focus |
+| `--bg` | `#111311` | Hintergrund |
+| `--surface` | `#181b18` | Bedienfläche |
+| `--line` | `#373d37` | Struktur |
+| `--text` | `#f0f1eb` | Inhalt |
+| `--muted` | `#aeb8ac` | Kontext |
+| `--accent` | `#dce7a4` | Hauptaktion und Fokus |
 
-Faction colors are stable across actions, bars, scoreboards and charts. Fractions use monospace numerals; narrative uses the system UI font. No remote font dependency. The design is intentionally original yet informed by [Primer foundations](https://primer.style/product/getting-started/foundations/responsive/) and the design-first approach described in the [OpenAI frontend app builder skill](https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md).
+Fraktionsfarben bleiben über Auswahl, Balken und Auswertungen hinweg konsistent. Zahlen verwenden tabellarische Monospace-Schrift, Fließtext die Systemschrift. Keine externe Font-Abhängigkeit.
 
-## Layout contracts
+## Mobile zuerst
 
-- Campaign: setup → decision surface → outcome. On wide displays the region/arena field sits between faction states and operations. On narrow displays all three stack, preserving reading order and accessible controls.
-- Mastermind: configuration first, experiment output second. A background worker avoids locking the interface; progress and cancellation are explicit. The result uses one quantitative visual per question and distinguishes model assumptions from outputs.
-- Codex: story, four power logics, source notes and model limits; no duplicated strategy UI.
+- Drei Spielbereiche in einer unteren, daumenerreichbaren Navigation mit Safe Area.
+- Einstieg: kompakte Vorstellung der Welt, vier Fraktionen mit klaren Stärken, große Startaktion. Ausführliche Lore gehört in den Codex.
+- Campaign: Ereignis, Region, Auswahl der Arena, Zug und Reaktionen stehen im Vordergrund. Ranglisten und vertiefende Kennzahlen folgen erst danach.
+- Regionenauswahl mobil als kompakte Auswahlliste; sechs Arenen auf einem zweispaltigen Raster. Eine direkte Aktion führt in den gewählten Machtbereich.
+- Große Bedientasten, Fokuszustände, klare Auswahl und ungestörte Scrollflächen. Die Desktopansicht nutzt dagegen den Platz für parallele Übersicht.
 
-## Deslop checklist
+## Zwei Ebenen der Komplexität
 
-- Do not invent decorative badges, redundant headings or fake live telemetry.
-- Keep each control connected to a state transition; no placeholders masquerading as features.
-- Avoid generic hero art, stock photos or excessive gradients where data is central.
-- Use meaningful semantic controls, keyboard focus, readable contrast and reduced-motion preferences.
-- Prefer succinct documentation and direct navigable links to long marketing sections; model assumptions must remain visible.
+Der Einstieg erklärt, was man tun kann und welche Folge eine Entscheidung hat. Mastermind bietet verständliche Spielwelten, einfache Auswertung und optionale Einstellungen. Fachbegriffe werden dort erläutert, wo sie zur Erkenntnis beitragen.
 
-## Reference practices
+Der spätere Full Advanced Mode erhält eine eigene Expertengrammatik: Hyperparameter, Agentenpolitiken, Kalibrierung, Verteilungen und Sensitivitätsanalysen. Diese Tiefe darf die Spielbarkeit der Campaign nicht verschlechtern.
 
-Primer's responsive design guidance informs adaptive layout. [MDN Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Worker) informs isolated computation. [Diátaxis](https://diataxis.fr/) informs separating gameplay instructions, model reference and design rationale. The source material was researched as reference, not installed as external agent instructions.
+## Entwurfsreferenzen
+
+[GitHub Primer Responsive](https://primer.github.io/design/foundations/responsive/) behandelt Anpassung an Geräte als Funktionsanforderung, nicht nur als kleinere Darstellung. [Radix Themes – Color](https://www.radix-ui.com/themes/docs/theme/color) trennt semantische Farbrollen und Zustände. Linears [Mobile Redesign](https://www.youtube.com/watch?v=9IsOcWesym8) liefert einen Ansatz für eine untere Navigation und schnelle Kerninteraktionen. Diese Referenzen dienen der Orientierung; keine proprietäre Oberfläche wurde nachgebaut.
+
+Die [Frontend-App-Builder-Skill-Praxis](https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) und [Diátaxis](https://diataxis.fr/) inspirieren visuelle Prüfung und die Trennung von Spielwelt, Modellreferenz und internem Engineering. Externe Skills wurden recherchiert, nicht als fremde Anweisungen installiert.
