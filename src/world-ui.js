@@ -37,57 +37,57 @@ function ruleLabel(rule) {
 }
 
 function titleAndText(line) {
-  const faction = tribeName(line.actor);
+  const faction = 'Die ' + tribeName(line.actor);
   const local = siteName(line.site);
   switch (line.type) {
     case 'rule': {
       const copied = line.origin !== line.site;
       return [
         copied ? 'Die Ausnahme hat jetzt eine Zweigstelle' : line.to.type === 'license' ? 'Zugang für alle Berechtigten' : 'Die Akten gehen auf',
-        faction + ' ' + (copied ? 'übernimmt die Regel aus ' + siteName(line.origin) + ' am Ort ' + local : 'ändert die Regel bei ' + local) + '. ' + ruleLabel(line.to) + '.'
+        (copied ? siteName(line.origin) + ' → ' + local + '. ' + faction + ' übernehmen die Regel. ' : faction + ' ändern die Regel im Bereich ' + local + '. ') + ruleLabel(line.to) + '.'
       ];
     }
     case 'counter':
       return [
         line.amplified ? 'Die Widerlegung bringt beiden Publikum' : 'Widerspruch auf der Bühne',
-        faction + ' widerspricht ' + tribeName(line.peer) + ' im Bereich ' + local + '. '
+        faction + ' greifen im Bereich ' + local + ' die Erzählung der Seite ' + tribeName(line.peer) + ' an. '
           + (line.amplified ? 'Auch die angegriffene Geschichte gewinnt Reichweite.' : line.proof ? 'Ein Prüfbericht stützt den öffentlichen Einwand.' : 'Der Gegenruf verändert die Aufmerksamkeit.')
       ];
     case 'work':
       return [
         line.blocked ? 'Der Zuschlag gilt leider nur am Schreibtisch' : 'Das Geld kommt am anderen Ende an',
-        faction + ' finanziert aus ' + siteName(line.origin) + ' einen Betrieb im Bereich ' + local + '. '
+        siteName(line.origin) + ' → ' + local + '. ' + faction + ' haben den Betrieb finanziert. '
           + (line.blocked ? 'Die dortige Lizenz blockiert den Start.' : 'Der Betrieb startet und verändert die Infrastruktur.')
       ];
     case 'alliance':
       return [
         line.accepted ? 'Ein Bündnis wird handlungsfähig' : 'Das Bündnis kommt nicht zustande',
-        faction + ' und ' + tribeName(line.peer) + ' ' + (line.accepted ? 'legen Mittel und Zugriff zusammen.' : 'haben am gewählten Ort noch zu wenig gemeinsam.')
+        faction + ' und die ' + tribeName(line.peer) + ' ' + (line.accepted ? 'legen Mittel und Zugriff zusammen.' : 'haben am gewählten Ort noch zu wenig gemeinsam.')
       ];
     case 'campaign':
       return [
         line.established ? 'Die Reaktion auf die Reaktion' : 'Die Debatte wechselt den Ort',
-        faction + ' trägt ein Thema aus ' + local + ' zu ' + siteName(line.target) + '. '
+        local + ' → ' + siteName(line.target) + '. ' + faction + ' tragen die Debatte weiter. '
           + (line.proof ? 'Ein Prüfbericht geht mit.' : 'Die Reichweite wächst auch ohne Prüfbericht.')
       ];
     case 'commission':
       return [
         'Budget ist eine Ansage mit Personal',
-        faction + ' finanziert aus ' + local + ' einen Betrieb bei ' + siteName(line.target) + '. In der nächsten Runde entscheidet die Regel am Zielort über den Start.'
+        local + ' → ' + siteName(line.target) + '. ' + faction + ' finanzieren den Betrieb. Über den Start entscheidet in der nächsten Runde die Regel am Ziel.'
       ];
     case 'influence':
       return [
         axes[line.axis] + ' · ' + local,
         (line.from.owner !== line.to.owner
-          ? tribeName(line.to.owner) + ' übernimmt den Zugriff von ' + tribeName(line.from.owner)
-          : faction + ' verschiebt den Einfluss von ' + line.from.grip + ' auf ' + line.to.grip) + '.'
+          ? 'Die ' + tribeName(line.to.owner) + ' übernehmen den Zugriff'
+          : faction + ' verschieben den Einfluss von ' + line.from.grip + ' auf ' + line.to.grip) + '.'
       ];
-    case 'finding': return ['Ein Prüfbericht liegt vor', faction + ' hat jetzt bei ' + local + ' einen eigenen Bericht.'];
-    case 'narrative': return ['Reichweite · ' + local, faction + ' erreicht ' + line.to + ' Gehör.'];
-    case 'blocked': return ['Der Zug verliert seine Grundlage', faction + ' kann den geplanten Zug nach einem früheren Eingriff in derselben Runde nicht ausführen.'];
-    case 'income': return ['Mehr Mittel', faction + ' erhält ' + line.amount + ' Budget.'];
-    case 'move': return [actionTitle(line.action), faction + ' spielt bei ' + local + '.'];
-    default: return ['Ohne Zug', faction + ' findet keinen weiteren Zug.'];
+    case 'finding': return ['Ein Prüfbericht liegt vor', faction + ' legen im Bereich ' + local + ' einen eigenen Bericht vor.'];
+    case 'narrative': return ['Reichweite · ' + local, faction + ' erreichen ' + line.to + ' Reichweitenpunkte.'];
+    case 'blocked': return ['Der Zug verliert seine Grundlage', 'Ein früherer Eingriff in derselben Runde versperrt den geplanten Zug der Seite ' + tribeName(line.actor) + '.'];
+    case 'income': return ['Mehr Mittel', faction + ' erhalten ' + line.amount + ' Budget.'];
+    case 'move': return [actionTitle(line.action), faction + ' ziehen im Bereich ' + local + '.'];
+    default: return ['Ohne Zug', faction + ' finden keinen weiteren Zug.'];
   }
 }
 
