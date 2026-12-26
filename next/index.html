@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="Epistemic Wars. Zwei Entscheidungen, vier Tribes. Eine spielbare Vorschau.">
+  <title>Epistemic Wars · Entscheidungstisch</title>
+  <link rel="stylesheet" href="screen.css">
+</head>
+<body>
+  <a class="skip" href="#decision">Zur Entscheidung</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="./">Epistemic <b>Wars</b></a>
+      <span class="edition">Spielbare Vorschau</span>
+      <a class="header-link" href="#fact-sheet">Machtachsen</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="setting-title">
+      <div>
+        <p class="round" id="round-status" aria-live="polite"></p>
+        <h1 id="setting-title">Konzerntransformation</h1>
+        <p id="setting"></p>
+      </div>
+      <div class="intents">
+        <p class="intent-label" id="actor-name"></p>
+        <p id="objective"></p>
+        <button type="button" class="text-button" id="switch-mode">Zuschauen</button>
+      </div>
+    </section>
+
+    <div class="layout">
+      <section id="decision" class="play" tabindex="-1" aria-labelledby="decision-title">
+        <nav class="briefs" id="briefs" aria-label="Die beiden Entscheidungen"></nav>
+
+        <div class="docket">
+          <div class="docket-top">
+            <h2 id="decision-title"></h2>
+            <span class="deadline" id="deadline"></span>
+          </div>
+          <p id="question"></p>
+          <div class="facts" id="facts"></div>
+          <p id="explanation" class="explanation"></p>
+          <label id="table-picker" class="table-picker" hidden>Tribe für diesen Zug <select id="table-actor"></select></label>
+          <div id="actions" class="actions"></div>
+          <details id="blocked-panel" class="blocked" hidden>
+            <summary>Gesperrte Züge</summary>
+            <ul id="blocked"></ul>
+          </details>
+          <div class="controls">
+            <button type="button" id="step" class="compact" hidden>Runde ausführen</button>
+            <button type="button" id="autoplay" class="compact" hidden>Abspielen</button>
+            <button type="button" id="intervene" class="compact" hidden>Eingreifen</button>
+            <button type="button" id="pass" class="text-button">Passen</button>
+            <button type="button" id="undo" class="text-button">Runde zurück</button>
+            <button type="button" id="reset" class="text-button">Neu starten</button>
+          </div>
+          <p id="queue" class="queue" aria-live="polite" hidden></p>
+        </div>
+
+        <section class="timeline" id="timeline" aria-labelledby="timeline-title" hidden>
+          <h2 id="timeline-title">Was sich geändert hat</h2>
+          <ol id="beats" aria-live="polite"></ol>
+          <details>
+            <summary>Alle Ereignisse</summary>
+            <ol id="history"></ol>
+          </details>
+        </section>
+
+        <section class="results" id="results" aria-labelledby="result-title" hidden>
+          <h2 id="result-title">Endstand</h2>
+          <div id="scores"></div>
+        </section>
+      </section>
+
+      <aside class="ledger" aria-labelledby="ledger-title">
+        <h2 id="ledger-title">Wer kann was?</h2>
+        <dl id="axes"></dl>
+        <details id="evidence" class="panel-detail">
+          <summary>Aussage und Beleg ansehen</summary>
+          <div id="evidence-content"></div>
+        </details>
+        <details id="alternatives" class="panel-detail">
+          <summary>Verträge im Gegenlauf vergleichen</summary>
+          <div id="compare"></div>
+        </details>
+        <details id="setup" class="panel-detail">
+          <summary>Tribe, Spielweise und Schauplatz</summary>
+          <div class="setup">
+            <label>Spielweise <select id="mode">
+              <option value="single">Einen Tribe spielen</option>
+              <option value="observer">Zuschauen</option>
+              <option value="table">Alle Tribes steuern</option>
+            </select></label>
+            <label>Tribe <select id="actor"></select></label>
+            <label>Schauplatz <select id="case"></select></label>
+          </div>
+          <p class="quiet" id="setup-note"></p>
+        </details>
+      </aside>
+    </div>
+
+    <section class="reference" aria-labelledby="tribes-title">
+      <h2 id="tribes-title">Die vier Tribes</h2>
+      <div id="tribe-cards"></div>
+    </section>
+    <details class="reference" id="fact-sheet">
+      <summary>Fact Sheet der sechs Machtachsen</summary>
+      <div id="fact-cards"></div>
+    </details>
+    <footer>
+      <a href="https://github.com/jdistlr/epistemic-wars/blob/design/epistemic-dynamics/docs/epistemic-dynamics/convergence-audit.md">Spielregeln und Design</a>
+      <a href="../">Epistemic Wars 0.6.2</a>
+      <span>Fiktive Szenarien · 0.7 Vorschau</span>
+    </footer>
+  </main>
+
+  <dialog id="case-dialog" aria-labelledby="case-dialog-title">
+    <h2 id="case-dialog-title">Neue Partie beginnen?</h2>
+    <p>Der Schauplatzwechsel beginnt mit einer neuen Ausgangslage.</p>
+    <form method="dialog">
+      <button value="cancel" class="compact">In dieser Partie bleiben</button>
+      <button value="switch" class="compact">Wechseln</button>
+    </form>
+  </dialog>
+  <script type="module" src="ui.js"></script>
+</body>
+</html>
