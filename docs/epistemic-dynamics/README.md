@@ -2,6 +2,8 @@
 
 **Entwurfsstand 0.1 · 26. Dezember 2026 · Entscheidung über den Build offen**
 
+Der [Konvergenz-Audit](convergence-audit.md) fasst Spielversprechen, Machtachsen, Instruction Set und Set-Cards für die nächste Build-Entscheidung zusammen. Der folgende Modellvergleich hält die Vorarbeiten fest.
+
 In Epistemic Wars kann ein Gremium heute die Kontrolle über eine Prüfstelle übernehmen. Epistemic Dynamics untersucht, was danach mit einer konkreten Aussage passiert. Welche Version sehen die Beteiligten? Welche Prüfung ist unter der geltenden Regel möglich? Wer kann anderen eine Entscheidung aufzwingen, solange die Prüfung läuft?
 
 | Entwurf | Spieler entscheidet über | Stärke | Größtes Risiko |
