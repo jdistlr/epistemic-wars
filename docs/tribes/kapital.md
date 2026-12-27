@@ -1,4 +1,4 @@
-<img src="../visuals/kapital.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `05 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `05 / 07`
 
 # Das Kapital
 
@@ -39,4 +39,4 @@ Eine Stiftung kann eine unbequeme Replikation ermöglichen. Im Konzern kann die 
 
 ---
 
-[Alle Tribes](README.md) · [Die Betreiber](betreiber.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Die Betreiber](betreiber.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)

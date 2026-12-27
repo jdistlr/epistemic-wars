@@ -1,4 +1,4 @@
-<img src="../visuals/betreiber.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `06 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `06 / 07`
 
 # Die Betreiber
 
@@ -39,4 +39,4 @@ Ein Archivbetreiber kann seinen Datenbestand vor Überlastung schützen und dami
 
 ---
 
-[Alle Tribes](README.md) · [Die Ungefragten](ungefragte.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Die Ungefragten](ungefragte.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)

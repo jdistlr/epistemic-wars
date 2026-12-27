@@ -1,4 +1,4 @@
-<img src="../visuals/ungefragte.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `07 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `07 / 07`
 
 # Die Ungefragten
 
@@ -39,4 +39,4 @@ Eine Person hat keinen Bedarf, eine andere wartet auf eine Schulung, eine dritte
 
 ---
 
-[Alle Tribes](README.md) · [Das Establishment](establishment.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Das Establishment](establishment.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)

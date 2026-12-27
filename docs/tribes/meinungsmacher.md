@@ -1,4 +1,4 @@
-<img src="../visuals/meinungsmacher.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `04 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `04 / 07`
 
 # Die Meinungsmacher
 
@@ -39,4 +39,4 @@ Eine Parteisprecherin kann aus einem Pilotprojekt eine nationale Aufgabe machen.
 
 ---
 
-[Alle Tribes](README.md) · [Das Kapital](kapital.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Das Kapital](kapital.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)

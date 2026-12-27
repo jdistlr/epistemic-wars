@@ -1,54 +1,81 @@
-# ![Epistemic Wars · Der Kampf um die Deutungshoheit](docs/visuals/epistemic-wars.svg)
+# Epistemic Wars
 
-**[Spielen](https://jdistlr.github.io/epistemic-wars/)** · [Anleitung](docs/gameplay.md) · [Tribes](#wer-sitzt-am-tisch) · [Quellen](#quellen-und-gegenpositionen)
+*Der Kampf um die Deutungshoheit*
 
-> Der Vorstand hat die Revolution einstimmig beschlossen. Die Leitung übernimmt der Mann, gegen den sie sich gerichtet hat.
+> Die Studie ist zurückgezogen. Die Verordnung, die sich auf sie beruft, tritt am Montag in Kraft.
 
-In **Epistemic Wars** streitest du um die Deutungshoheit. Du kannst einen Irrtum aufdecken, die Öffentlichkeit gewinnen und am Montag mit ansehen, wie dein Gegner den Auftrag für die Aufklärung erhält.
+Wer kann sie noch aufhalten? Die Forscherin, der Minister oder der Sachbearbeiter, der weiß, wo man den Haken wieder herausnimmt?
 
-Die Mehrheit gehört dir, wenn die Gegenseite den Prüfer benennen darf. **Einverstanden?**
+In **Epistemic Wars** kämpfst du darum, wessen Version der Ereignisse zur Grundlage der nächsten Entscheidung wird.
 
-## Eine Partie beginnen
-
-**[Weltbrett spielen](https://jdistlr.github.io/epistemic-wars/)** · `0.6.2` · Sechs Runden  
-Beobachte zwei Runden. Wer darf jetzt noch ins Archiv? Geh eine Runde zurück. Übernimm einen der vier Tribes oder steuere alle Seiten.
-
-**[Zwei Verträge vergleichen](https://jdistlr.github.io/epistemic-wars/next/)** · `0.7` · Vier Runden  
-Der schnellste Anbieter würde gern die Beschwerden über sich selbst bearbeiten. Unterschreib einmal mit dieser Klausel und einmal ohne.
-
-**[Die zweite Unterschrift](docs/erste-partie.md)** · Tischpartie · Drei Runden  
-Sechs Kernrollen, ein siebter Platz auf Probe. Zwei Häuser lesen dasselbe Angebot. Du entscheidest mit, welche Fassung sie zur Begründung heranziehen. [Spielregeln](docs/spielregeln.md)
+[Tribes](#wer-sitzt-am-tisch) · [Machtachsen](#die-acht-machtachsen) · [Spielauswahl](docs/gameplay.md) · [Quellen](#quellen-und-gegenpositionen)
 
 ## Wer sitzt am Tisch?
 
-Ein Forscher kann morgens einen Befund prüfen, mittags eine Stelle vergeben und abends im Fernsehen erklären, was die Wissenschaft denkt. Am Spieltisch sitzt er dafür auf drei verschiedenen Stühlen.
+Ein **Tribe** ist eine Rolle im Machtkampf. Eine Professorin prüft morgens einen Befund, vergibt mittags eine Stelle und erklärt abends im Fernsehen die Welt. Drei Rollen, eine Person.
 
-<img src="docs/visuals/establishment.svg" alt="" width="28" height="28" align="middle"> **[Das Establishment](docs/tribes/establishment.md)**  
-Du setzt den Termin, lädst ein und lässt abstimmen. Wer die Reform überleben will, bietet ihr ein eigenes Referat an.
+*Am Tisch spielen sechs Kernrollen und die Ungefragten auf Probe. Im Browser spielen die [vier ursprünglichen Tribes](docs/gameplay.md#die-vier-tribes-im-browser).*
 
-<img src="docs/visuals/experten.svg" alt="" width="28" height="28" align="middle"> **[Die Experten](docs/tribes/experten.md)**  
-Du findest die Stelle, an der die schöne Kurve aufhört, etwas zu beweisen. Manchmal stammt die Kurve aus dem eigenen Haus.
+### Wer lässt den Widerspruch zu?
 
-<img src="docs/visuals/aktivisten.svg" alt="" width="28" height="28" align="middle"> **[Die Aktivisten](docs/tribes/aktivisten.md)**  
-Ihr erzwingt eine Anhörung. Dann kommt die Einladung ins Leitungsgremium. Für eine Person.
+**[Das Establishment](docs/tribes/establishment.md)** setzt den Termin, lädt die Sachverständigen ein und lässt abstimmen. Eine unbequeme Bewegung kann es jahrelang hinhalten. Oder ihr ab Montag ein eigenes Referat anbieten.
 
-<img src="docs/visuals/meinungsmacher.svg" alt="" width="28" height="28" align="middle"> **[Die Meinungsmacher](docs/tribes/meinungsmacher.md)**  
-Du gibst der Sache einen Satz, den morgen alle kennen. Die Korrektur dauert drei Absätze.
+**[Die Aktivisten](docs/tribes/aktivisten.md)** bringen Menschen zusammen, die einzeln mit ihren Beschwerden abgeblitzt sind. Endlich kommt die Einladung ins Leitungsgremium. Für eine Person.
 
-<img src="docs/visuals/kapital.svg" alt="" width="28" height="28" align="middle"> **[Das Kapital](docs/tribes/kapital.md)**  
-Du kaufst einer Idee Zeit und der Konkurrenz die besten Leute weg. Gelegentlich finanzierst du beide Seiten.
+### Welcher Satz bleibt hängen?
 
-<img src="docs/visuals/betreiber.svg" alt="" width="28" height="28" align="middle"> **[Die Betreiber](docs/tribes/betreiber.md)**  
-Du bringst das Verfahren zum Laufen. Wer dich später ersetzen darf, steht in deinen Geschäftsbedingungen.
+**[Die Experten](docs/tribes/experten.md)** finden die Stelle, an der die schöne Kurve aufhört, etwas zu beweisen. Manchmal stammt die Kurve aus dem eigenen Haus.
 
-<img src="docs/visuals/ungefragte.svg" alt="" width="28" height="28" align="middle"> **[Die Ungefragten](docs/tribes/ungefragte.md)**  
-Du erfährst aus deinem Ablehnungsbescheid, dass du an der digitalen Transformation teilgenommen hast. Du hast die Quittung noch.
+**[Die Meinungsmacher](docs/tribes/meinungsmacher.md)** entscheiden, welcher Teil des Gutachtens morgen in jeder Fraktionssitzung zitiert wird. Die Einschränkung steht auf Seite vier. Die Pressemitteilung endet auf Seite eins.
 
-[Wie die Rollen entstanden](docs/tribes/README.md) · [Die acht Machtachsen](docs/machtachsen.md) · [Die vier Tribes im Browser](docs/model.md)
+### Wer kann sich einen Ausstieg leisten?
 
-## Die Karriere eines Satzes
+**[Das Kapital](docs/tribes/kapital.md)** kauft einer Idee Zeit und der Konkurrenz die besten Leute weg. Gelegentlich finanziert es beide Seiten.
 
-*Eine Szene aus dem Konzern.*
+**[Die Betreiber](docs/tribes/betreiber.md)** bringen das Verfahren zum Laufen. Laut Vertrag kann man sie jederzeit ersetzen. Für die Übergabe braucht man ihren Schlüssel.
+
+### Wer trägt die Folgen?
+
+**[Die Ungefragten](docs/tribes/ungefragte.md)** erfahren aus ihrem Ablehnungsbescheid, dass sie an der digitalen Transformation teilgenommen haben. Sie können der Bewegung die Quittung überlassen oder damit den eigenen Fall retten.
+
+[Die sieben Rollenkarten und ihre Herkunft](docs/tribes/README.md)
+
+## Die acht Machtachsen
+
+Der Tribe verrät dir, **was du erreichen willst**. Die Machtachsen zeigen, **was du gerade durchsetzen kannst**. Ein Vorstand kann das Geld bewilligen, während die einzige Person mit Zugang zu den Daten längst für die Konkurrenz arbeitet.
+
+**Wer kann den Fehler nachweisen?**  
+[Wissen](docs/machtachsen.md#wissen) öffnet dir die Originale. [Prüfung](docs/machtachsen.md#prüfung) entscheidet, wessen Befund im Verfahren gilt.
+
+**Wer bekommt Gehör?**  
+[Aufmerksamkeit](docs/machtachsen.md#aufmerksamkeit) bringt deinen Einwand in die Abendnachrichten. [Netzwerke](docs/machtachsen.md#netzwerke) bringen dich in die Sitzung am Morgen danach.
+
+**Wer macht es verbindlich?**  
+[Mandat](docs/machtachsen.md#mandat) gibt dir das Recht, den Auftrag zu erteilen. [Kapital](docs/machtachsen.md#kapital) bindet das Geld, das der Gegenentwurf ebenfalls gebraucht hätte.
+
+**Wer schafft vor Montag Tatsachen?**  
+[Infrastruktur](docs/machtachsen.md#infrastruktur) erlaubt dir, die neue Regel in Betrieb zu nehmen. [Zeit](docs/machtachsen.md#zeit) erlaubt dir, die Anhörung auf Dienstag zu legen.
+
+[Alle acht Achsen mit Zug und Gegenzug](docs/machtachsen.md) · [Die sechs Felder im Browser](docs/model.md)
+
+---
+
+**[Zur Spielauswahl](docs/gameplay.md)**  
+Zuschauen und eingreifen, einen Tribe führen oder alle Seiten steuern. Die Spielauswahl führt zum Weltbrett, zum Vertragsvergleich und zur Tischpartie.
+
+## Multi-Perspektiven
+
+[Ein Essay über die Macht der Professoren](docs/multi-perspektiven/akademisches-massaker.md) gab den Anstoß. Heute interessiert uns auch, wem die Prüfer ihre neue Macht verdanken.
+
+- **[Wissenschaft](docs/multi-perspektiven/akademische-realitaet.md)** · [Die Bilddopplung ist echt. Die Korrektur ist neun Jahre alt.](docs/research/korrekturen.md)
+- **[Konzern](docs/multi-perspektiven/konzerntransformation.md)** · Wer bezahlt die Bewegung, die ihn ablösen will?
+- **[Politik](docs/multi-perspektiven/wissenschaft-und-politik.md)** · Wann wird aus einem Versuch ein Regierungsauftrag?
+- **[Teilhabe](docs/multi-perspektiven/teilhabe.md)** · Wie legt man Einspruch gegen ein System ein, das einen gar nicht kennt?
+
+[Alle acht Perspektiven](docs/multi-perspektiven/README.md) · [Spielwelt](docs/spielwelt.md)
+
+<details>
+<summary><strong>Die Karriere eines Satzes</strong> · Eine Szene aus dem Konzern</summary>
 
 **[Evidenz](docs/epistemic-dynamics/evidenz.md)**  
 „An drei Standorten hat es funktioniert.“
@@ -64,16 +91,7 @@ Die drei Pilotstandorte bekommen Besuch. Die anderen drei bekommen eine Rechnung
 
 [Epistemic Dynamics](docs/epistemic-dynamics/README.md) verfolgt im Entwurf, wer welchen Satz gesehen, unterschrieben und in die Tat umgesetzt hat.
 
-## Multi-Perspektiven
-
-[Ein Essay über die Macht der Professoren](docs/multi-perspektiven/akademisches-massaker.md) gab den Anstoß. Heute interessiert uns auch, wem die Prüfer ihre neue Macht verdanken.
-
-- **[Wissenschaft](docs/multi-perspektiven/akademische-realitaet.md)** · [Die Bilddopplung ist echt. Die Korrektur ist neun Jahre alt.](docs/research/korrekturen.md)
-- **[Konzern](docs/multi-perspektiven/konzerntransformation.md)** · Wer bezahlt die Bewegung, die ihn ablösen will?
-- **[Politik](docs/multi-perspektiven/wissenschaft-und-politik.md)** · Wann wird aus einem Versuch ein Regierungsauftrag?
-- **[Teilhabe](docs/multi-perspektiven/teilhabe.md)** · Wie legt man Einspruch gegen ein System ein, das einen gar nicht kennt?
-
-[Alle acht Perspektiven](docs/multi-perspektiven/README.md) · [Spielwelt](docs/spielwelt.md)
+</details>
 
 ## Quellen und Gegenpositionen
 

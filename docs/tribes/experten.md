@@ -1,4 +1,4 @@
-<img src="../visuals/experten.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `02 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `02 / 07`
 
 # Die Experten
 
@@ -39,4 +39,4 @@ Ein Gutachter kann bei korrekter Rechenweise eine unvollständige Stichprobe üb
 
 ---
 
-[Alle Tribes](README.md) · [Die Aktivisten](aktivisten.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Die Aktivisten](aktivisten.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)

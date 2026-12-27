@@ -2,31 +2,31 @@
 
 # Wer sitzt am Tisch?
 
-Ein Forscher veröffentlicht eine Messreihe. Als Gutachter prüft er die Konkurrenz. Als Institutsleiter entscheidet er über ihre nächste Stelle. In einer Talkshow vertritt er plötzlich die Wissenschaft.
+Eine Bewegung fordert unabhängige Kontrollen. Fünf Jahre später vergibt sie die Zulassungen für alle, die unabhängig kontrollieren möchten.
 
-Eine Person. Vier verschiedene Möglichkeiten, den Ausgang des Streits zu verändern.
+Wann genau hat sie die Seite gewechselt? Auf den Rollenkarten findest du für jeden Platz ein Ziel, einen ersten Zug und die Interessen deiner möglichen Verbündeten.
 
-## Die Rollenwahl
+## Was für dich als Sieg zählt
 
-<img src="../visuals/establishment.svg" alt="" width="28" height="28" align="middle"> **[Das Establishment](establishment.md)**  
+**[Das Establishment](establishment.md)**  
 Eine versprochene Leistung fristgerecht und nach den vorab genannten Bedingungen bereitstellen.
 
-<img src="../visuals/experten.svg" alt="" width="28" height="28" align="middle"> **[Die Experten](experten.md)**  
+**[Die Experten](experten.md)**  
 Eine Entscheidung durch einen nachvollziehbaren Befund verändern. Eine Entlastung zählt.
 
-<img src="../visuals/aktivisten.svg" alt="" width="28" height="28" align="middle"> **[Die Aktivisten](aktivisten.md)**  
+**[Die Aktivisten](aktivisten.md)**  
 Eine zuvor gesperrte Handlung für die Betroffenen tatsächlich nutzbar machen.
 
-<img src="../visuals/meinungsmacher.svg" alt="" width="28" height="28" align="middle"> **[Die Meinungsmacher](meinungsmacher.md)**  
+**[Die Meinungsmacher](meinungsmacher.md)**  
 Zwei voneinander unabhängige Entscheidungsstellen übernehmen deine konkrete Darstellung.
 
-<img src="../visuals/kapital.svg" alt="" width="28" height="28" align="middle"> **[Das Kapital](kapital.md)**  
+**[Das Kapital](kapital.md)**  
 Eine vorab benannte Fähigkeit unter den geänderten Bedingungen finanzierbar und nutzbar halten.
 
-<img src="../visuals/betreiber.svg" alt="" width="28" height="28" align="middle"> **[Die Betreiber](betreiber.md)**  
+**[Die Betreiber](betreiber.md)**  
 Zwei eigenständig entscheidende Stellen setzen dein Verfahren tatsächlich ein.
 
-<img src="../visuals/ungefragte.svg" alt="" width="28" height="28" align="middle"> **[Die Ungefragten](ungefragte.md)**  
+**[Die Ungefragten](ungefragte.md)**  
 Eine konkrete Leistung rechtzeitig erhalten oder eine Ablehnung auf einem erreichbaren Weg neu verhandeln lassen.
 
 Die ersten sechs sind Kernrollen. Die siebte hat einen eigenen Zug, ein überprüfbares Ziel und einen Platz in der [Entwurfspartie](../erste-partie.md). Wer aus der breiten Bevölkerung ein einziges Kollektiv macht, unterstellt ihr schon am Anfang eine gemeinsame Meinung. Deshalb führt man hier eine konkrete Gruppe mit demselben Zugangsproblem. Andere Betroffene dürfen sich anders entscheiden.
@@ -49,4 +49,4 @@ Die Unterscheidung ist eine Designentscheidung. Arbeiten zu anerkennungsbedingte
 
 ---
 
-[Spielregeln](../spielregeln.md) · [Multi-Perspektiven](../multi-perspektiven/README.md) · [Titelseite](../../README.md)
+[Spielauswahl](../gameplay.md) · [Spielregeln](../spielregeln.md) · [Multi-Perspektiven](../multi-perspektiven/README.md) · [Titelseite](../../README.md)

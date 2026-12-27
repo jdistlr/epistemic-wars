@@ -1,4 +1,4 @@
-<img src="../visuals/establishment.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `01 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `01 / 07`
 
 # Das Establishment
 
@@ -39,4 +39,4 @@ Eine Redaktion verlangt eine unabhängige Prüfung und schützt damit ein Labor 
 
 ---
 
-[Alle Tribes](README.md) · [Die Experten](experten.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Die Experten](experten.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)

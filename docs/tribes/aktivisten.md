@@ -1,4 +1,4 @@
-<img src="../visuals/aktivisten.svg" alt="" width="36" height="36" align="middle"> [Epistemic Wars](../../README.md) / [Tribes](README.md) / `03 / 07`
+[Epistemic Wars](../../README.md) / [Tribes](README.md) / `03 / 07`
 
 # Die Aktivisten
 
@@ -39,4 +39,4 @@ Im Labor kämpft ihr um die Freigabe negativer Ergebnisse. Im Unternehmen um die
 
 ---
 
-[Alle Tribes](README.md) · [Die Meinungsmacher](meinungsmacher.md) · [Machtachsen](../machtachsen.md) · [Partie](../erste-partie.md)
+[Alle Tribes](README.md) · [Die Meinungsmacher](meinungsmacher.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)
