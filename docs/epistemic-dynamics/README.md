@@ -1,6 +1,10 @@
 # Epistemic Dynamics
 
-**Entwurfsstand 0.1 · 26. Dezember 2026 · Entscheidung über den Build offen**
+**[Forschungsnotiz vom 27. Dezember 2026](auditwelle.md) · Wer prüft die Prüfer?**
+
+Die Notiz verfolgt die KI-Prüfungen im Dezember bis zu den Förder- und Industrieentscheidungen. Sie enthält eine Gegenprobe für alle 408 Solo-Zugfolgen der Vorschau.
+
+## Modellvergleich vom 26. Dezember 2026
 
 Der [Konvergenz-Audit](convergence-audit.md) fasst Spielversprechen, Machtachsen, Instruction Set und Set-Cards für die nächste Build-Entscheidung zusammen. Der folgende Modellvergleich hält die Vorarbeiten fest. [Spielbare Vorschau](playable-preview.md)
 
