@@ -1,17 +1,28 @@
+[Epistemic Wars](../README.md) / Browser
+
 # Das Weltbrett und seine Grenzen
 
 **Spielstand 0.6.2** · [Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Neue Spielordnung mit acht Achsen](machtachsen.md)
 
 In Wissenschaft, Plattformen, Konzern und Verwaltung liegt jeweils ein Brett mit sechs Feldern. Ein Feld hat einen führenden Tribe und eine Griffstärke von null bis vier. Bei null hält der bisherige Tribe das Feld noch. Der nächste ausreichend starke Angriff kann es kippen.
 
-| Feld | Woran du seine Wirkung erkennst |
-| --- | --- |
-| Daten & Archive | Die Zugangsregel entscheidet, wer die Originale für eine Prüfung verwenden darf. |
-| Prüfung | Ein Bericht hilft bei einer Kampagne und beim Griff nach einem Mandat. |
-| Geld & Personal | Führende Seiten erhalten Mittel. Ein finanzierter Betrieb erreicht den verbundenen Ort in der Folgerunde. |
-| Öffentliche Bühne | Eine Kampagne kann zwei Orte erreichen. Eine Gegenrede kann auch die gegnerische Geschichte verbreiten. |
-| Titel & Mandate | Die zuständige Seite kann mit ausreichender Unterstützung Zugangsbedingungen erlassen. |
-| Infrastruktur | Ein laufender Betrieb verändert die Kontrolle. Eine Lizenz kann konkurrierende Betreiber ausschließen. |
+`01` **Daten & Archive**  
+Die Zugangsregel entscheidet, wer die Originale für eine Prüfung verwenden darf.
+
+`02` **Prüfung**  
+Ein Bericht hilft bei einer Kampagne und beim Griff nach einem Mandat.
+
+`03` **Geld & Personal**  
+Führende Seiten erhalten Mittel. Ein finanzierter Betrieb erreicht den verbundenen Ort in der Folgerunde.
+
+`04` **Öffentliche Bühne**  
+Eine Kampagne kann zwei Orte erreichen. Eine Gegenrede kann auch die gegnerische Geschichte verbreiten.
+
+`05` **Titel & Mandate**  
+Die zuständige Seite kann mit ausreichender Unterstützung Zugangsbedingungen erlassen.
+
+`06` **Infrastruktur**  
+Ein laufender Betrieb verändert die Kontrolle. Eine Lizenz kann konkurrierende Betreiber ausschließen.
 
 ## Warum der zweite Zug scheitern kann
 
@@ -20,5 +31,7 @@ Ein Bündnis kann eine Regel samt Betreiber von einem Ort zum nächsten tragen. 
 Die Reihenfolge der Tribes rotiert. Ein geplanter Zug wird bei Ausführung erneut geprüft. Der Vergleich startet mit derselben Ausgangslage und lässt die anderen Seiten auf jede Variante reagieren.
 
 Die Griffstärken, Budgets, Reichweiten und sechs Runden sind gesetzte Größen. Die kurze Vorschau verwendet ein anderes Modell mit festen Prüfwegen und Fristen. Die [Validierung](research/validierung.md) erklärt, was man aus beiden Ansätzen lernen kann.
+
+---
 
 [Spielanleitung](gameplay.md) · [Forschungsgrundlagen](audit.md) · [Titelseite](../README.md)

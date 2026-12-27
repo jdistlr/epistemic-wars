@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Multi-Perspektiven](README.md) / `01 / 08`
+
 # Das akademische Massaker
 
 *Was bleibt von einer Autorität, wenn ihre Arbeit plötzlich jemand nachrechnet?*
@@ -10,11 +12,22 @@ Ein nachgebauter Zahlenverlauf kann eine präzise technische Frage begründen. D
 
 Gib dem Entdecker die Wahl zwischen sofortiger Veröffentlichung und einer Rückfrage vor Redaktionsschluss. Während er wartet, kann ein anderer die Geschichte veröffentlichen. Wer zuerst publiziert, erhält die erste Anhörung. Die Antwort kann die Beschuldigung später entkräften.
 
-**Gegenprobe**  
+### Gegenprobe
+
 Was ändert sich, wenn eine diskrete Korrektur genauso viel Anerkennung erhält wie eine öffentliche Enthüllung?
 
 > Der erste öffentlich bestellte Entzauberer hat inzwischen einen eigenen Newsletter.
 
-[Danisch · Das akademische Massaker kommt](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) · [Neuroskeptic · Spur auf PubPeer](https://neuroskepticbsky.substack.com/p/the-sherlock-holmes-of-science-sleuths) · [Handmer · Alzheimer-Literatur](https://science.caseyhandmer.com/alzheimers/) · [Ars Technica · Konkurrenz der Prüfer](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [Danisch · Das akademische Massaker kommt](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/)
+- [Neuroskeptic · Spur auf PubPeer](https://neuroskepticbsky.substack.com/p/the-sherlock-holmes-of-science-sleuths)
+- [Handmer · Alzheimer-Literatur](https://science.caseyhandmer.com/alzheimers/)
+- [Ars Technica · Konkurrenz der Prüfer](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
+
+</details>
+
+---
 
 [Alle Perspektiven](README.md) · [Die akademische Realität](akademische-realitaet.md) · [Quellenkritik](../research/gegenpositionen.md)

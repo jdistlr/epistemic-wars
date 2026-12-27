@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="312" viewBox="0 0 800 312" role="img">
+<title>Die Berichtigung kommt in Haus B erst nach der Bestellung an</title>
+<rect x="0" y="0" width="800" height="312" fill="#101928"/>
+<text x="199" y="46" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0" font-weight="700" fill="#A3B7FF">DI</text>
+<path d="M215 65V275" fill="none" stroke="#33415e" stroke-width="1"/>
+<text x="368" y="46" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0" font-weight="700" fill="#A3B7FF">MI</text>
+<path d="M384 65V275" fill="none" stroke="#33415e" stroke-width="1"/>
+<text x="535" y="46" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0" font-weight="700" fill="#A3B7FF">DO</text>
+<path d="M551 65V275" fill="none" stroke="#33415e" stroke-width="1"/>
+<text x="696" y="46" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0" font-weight="700" fill="#A3B7FF">FR</text>
+<path d="M712 65V275" fill="none" stroke="#33415e" stroke-width="1"/>
+<text x="24" y="128" font-family="Arial, Helvetica, sans-serif" font-size="31" letter-spacing="0" font-weight="700" fill="#F6F4EA">Haus A</text>
+<text x="24" y="243" font-family="Arial, Helvetica, sans-serif" font-size="31" letter-spacing="0" font-weight="700" fill="#F6F4EA">Haus B</text>
+<path d="M174 116H384 M174 231H712" fill="none" stroke="#F6F4EA" stroke-width="5"/>
+<path d="M384 116H765 M712 231H765" fill="none" stroke="#A3B7FF" stroke-width="6"/>
+<rect x="205" y="106" width="20" height="20" fill="#F6F4EA"/>
+<rect x="205" y="221" width="20" height="20" fill="#F6F4EA"/>
+<circle cx="384" cy="116" r="15" fill="#A3B7FF"/>
+<circle cx="384" cy="116" r="7" fill="#101928"/>
+<circle cx="712" cy="231" r="15" fill="#A3B7FF"/>
+<circle cx="712" cy="231" r="7" fill="#101928"/>
+<text x="345" y="94" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="0" font-weight="700" fill="#A3B7FF">Korrektur</text>
+<text x="647" y="203" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="0" font-weight="700" fill="#A3B7FF">Korrektur</text>
+<rect x="530" y="210" width="42" height="42" fill="#FF583D"/>
+<path d="M541 231H561 M551 221L561 231L551 241" fill="none" stroke="#101928" stroke-width="4"/>
+<text x="478" y="285" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0" font-weight="700" fill="#FF583D">Bestellung</text>
+
+</svg>

@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Epistemic Dynamics](README.md) / `03 / 04`
+
 # Resonanz
 
 *Welche Fassung wurde von wem benutzt?*
@@ -10,10 +12,22 @@ Speichere Urheber, Wortlaut, abgeleitete Fassung, Adressaten, Zustellung, Zeitpu
 
 Ein gesponserter Beitrag kann wahr sein. Zehn Meldungen aus derselben Pressemappe ergeben zehn mögliche Kontakte und eine gemeinsame Quelle.
 
+[Eine Bilddopplung auf ihrer zweiten Reise](../research/korrekturen.md)
+
 ## Gegenprobe
 
 Schicke die Korrektur an die Redaktion, dann in einem Gegenlauf direkt an das Gremium. Wechsle nur den Empfänger. Welche Fassung zitiert der Beschluss?
 
-[Brady et al. · Empörung und soziale Rückmeldung](https://pmc.ncbi.nlm.nih.gov/articles/PMC8363141/) · [Bail et al. · Gegenpositionen auf Twitter](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140520/) · [Van der Bles et al. · Unsicherheit](https://www.pnas.org/doi/10.1073/pnas.1913678117) · [Aufmerksamkeit für zurückgezogene Arbeiten](https://pmc.ncbi.nlm.nih.gov/articles/PMC9231484/)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [Brady et al. · Empörung und soziale Rückmeldung](https://pmc.ncbi.nlm.nih.gov/articles/PMC8363141/)
+- [Bail et al. · Gegenpositionen auf Twitter](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140520/)
+- [Van der Bles et al. · Unsicherheit](https://www.pnas.org/doi/10.1073/pnas.1913678117)
+- [Aufmerksamkeit für zurückgezogene Arbeiten](https://pmc.ncbi.nlm.nih.gov/articles/PMC9231484/)
+
+</details>
+
+---
 
 [Epistemic Dynamics](README.md) · [Wirkung](wirkung.md) · [Spielregeln](../spielregeln.md)

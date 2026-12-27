@@ -1,17 +1,34 @@
+[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `02 / 05`
+
 # Was muss sich ändern, wenn der Schauplatz wechselt?
 
 Im Forschungsausschuss entscheidet ein Gremium über eine Replikation. Im Konzern entscheidet ein Lenkungskreis über ein alternatives System. Beide können dieselbe Gruppe von Personen finanzieren, überprüfen und später selbst beerben. Ob beide dieselbe Dynamik entwickeln, ist eine offene Frage.
 
 ## Erst die Besetzung wechseln
 
-| Gleiche Funktion | Wissenschaft | Konzern |
-| --- | --- | --- |
-| Behauptung | Ergebnis gilt an allen Laboren | Verfahren eignet sich für alle Bereiche |
-| Ursprung | Zwei Pilotlabore | Zwei Pilotbereiche |
-| Knappe Fähigkeit | Freier Replikationstermin | Verfügbares Integrationsteam |
-| Mandat | Fördergremium | Lenkungskreis |
-| Verwertung | Zweites Institut übernimmt Methode | Zweiter Bereich übernimmt Dienst |
-| Abhängigkeit | Zugang zu Originaldaten | Zugriff auf produktive Schnittstelle |
+**Behauptung**  
+*Wissenschaft* · Ergebnis gilt an allen Laboren  
+*Konzern* · Verfahren eignet sich für alle Bereiche
+
+**Ursprung**  
+*Wissenschaft* · Zwei Pilotlabore  
+*Konzern* · Zwei Pilotbereiche
+
+**Knappe Fähigkeit**  
+*Wissenschaft* · Freier Replikationstermin  
+*Konzern* · Verfügbares Integrationsteam
+
+**Mandat**  
+*Wissenschaft* · Fördergremium  
+*Konzern* · Lenkungskreis
+
+**Verwertung**  
+*Wissenschaft* · Zweites Institut übernimmt Methode  
+*Konzern* · Zweiter Bereich übernimmt Dienst
+
+**Abhängigkeit**  
+*Wissenschaft* · Zugang zu Originaldaten  
+*Konzern* · Zugriff auf produktive Schnittstelle
 
 **Lauf A** verwendet identische Rechte, Fristen, Entscheidungen und Eingaben. Nur die Bezeichnungen wechseln. Jede Abweichung im Ereignisprotokoll nach Rückübersetzung der Namen ist ein Fehler oder eine versteckte Sonderregel.
 
@@ -23,14 +40,48 @@ Erst nach diesen Läufen wären einstellbare Parameter im Expertenmodus begründ
 
 ## Weitere Gegenläufe
 
-| Hypothese | Einziger Eingriff | Was die Vermutung schwächt |
-| --- | --- | --- |
-| Offenheit führt zu mehr sichtbarem Verdacht | Mehr Dateien desselben Bestands freigeben | Trotz höherer Abdeckung bleibt die Zahl der Treffer gleich. |
-| Die Vorauswahl verfestigt ein Monopol | Beschwerdeinstanz vom Anbieter trennen | Die zweite Stelle erhält dieselben Fälle zur selben Zeit. |
-| Eine öffentliche Widerlegung verbreitet das Original | Den strittigen Satz im Gegenbeitrag mitliefern | Kein zusätzlicher Empfänger erhält die alte Fassung. |
-| Eine digitale Umstellung schließt Gruppen aus | Die persönliche Anlaufstelle schließen | Dieselben Personen schaffen die Aufgabe ebenso oft und rechtzeitig. |
-| Die siebte Rolle verändert die Welt | Über Quittung und Kulanz entscheidet die betroffene Person selbst | Kein erreichbarer Ausgang unterscheidet sich von einer vorgegebenen Standardreaktion. |
+<details>
+<summary><strong>Offenheit führt zu mehr sichtbarem Verdacht</strong></summary>
+
+*Eingriff* · Mehr Dateien desselben Bestands freigeben  
+*Gegenbefund* · Trotz höherer Abdeckung bleibt die Zahl der Treffer gleich.
+
+</details>
+
+<details>
+<summary><strong>Die Vorauswahl verfestigt ein Monopol</strong></summary>
+
+*Eingriff* · Beschwerdeinstanz vom Anbieter trennen  
+*Gegenbefund* · Die zweite Stelle erhält dieselben Fälle zur selben Zeit.
+
+</details>
+
+<details>
+<summary><strong>Eine öffentliche Widerlegung verbreitet das Original</strong></summary>
+
+*Eingriff* · Den strittigen Satz im Gegenbeitrag mitliefern  
+*Gegenbefund* · Kein zusätzlicher Empfänger erhält die alte Fassung.
+
+</details>
+
+<details>
+<summary><strong>Eine digitale Umstellung schließt Gruppen aus</strong></summary>
+
+*Eingriff* · Die persönliche Anlaufstelle schließen  
+*Gegenbefund* · Dieselben Personen schaffen die Aufgabe ebenso oft und rechtzeitig.
+
+</details>
+
+<details>
+<summary><strong>Die siebte Rolle verändert die Welt</strong></summary>
+
+*Eingriff* · Über Quittung und Kulanz entscheidet die betroffene Person selbst  
+*Gegenbefund* · Kein erreichbarer Ausgang unterscheidet sich von einer vorgegebenen Standardreaktion.
+
+</details>
 
 Ein Ergebnis gilt zuerst für den gewählten Aufbau. Für Aussagen über Gesellschaften sind unabhängige Beobachtungen nötig.
+
+---
 
 [Simulation Lab](README.md) · [Konzern](../multi-perspektiven/konzerntransformation.md) · [Validierung](validierung.md)

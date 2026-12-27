@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Epistemic Dynamics](README.md) / `01 / 04`
+
 # Evidenz
 
 *Was trägt der Befund?*
@@ -14,6 +16,15 @@ Ein zweites Modell rechnet dieselbe Spalte nach. Das kann einen Widerspruch best
 
 Ein Prüfer meldet Zufallszahlen. Die Bildlegende weist die Reihe ausdrücklich als Simulation aus. Ziehe den Vorwurf zurück und dokumentiere die Korrektur des Prüfberichts.
 
-[National Academies · Reproduzierbarkeit](https://www.nationalacademies.org/read/25303/chapter/3) · [Metascience Observatory · Fehlalarme](https://metascienceobservatory.org/docs/rng-false-positive-control) · [Litvak · Benchmark mit eingebauten Fehlern](https://arxiv.org/abs/2611.12820)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [National Academies · Reproduzierbarkeit](https://www.nationalacademies.org/read/25303/chapter/3)
+- [Metascience Observatory · Fehlalarme](https://metascienceobservatory.org/docs/rng-false-positive-control)
+- [Litvak · Benchmark mit eingebauten Fehlern](https://arxiv.org/abs/2611.12820)
+
+</details>
+
+---
 
 [Epistemic Dynamics](README.md) · [Autorität](autoritaet.md) · [Spielregeln](../spielregeln.md)

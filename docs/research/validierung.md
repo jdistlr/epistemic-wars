@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `04 / 05`
+
 # Was wir geprüft haben
 
 **Stand 28. Dezember 2026** · [Weltbrett und Vorschau](../gameplay.md) · [Tischpartie](../erste-partie.md)
@@ -6,12 +8,16 @@
 
 In der Vorschau 0.7 gewinnt die institutionelle Seite, wenn der Betrieb startet. Die Disruptoren gewinnen, wenn der Betrieb unter ihrer Leitung startet. In beiden Fallpaketen sind sie der einzig vorgesehene Betreiber.
 
-Die Gegenprobe durchläuft pro Rolle alle jeweils zulässigen Solo-Züge und Passen. Die anderen drei Rollen folgen ihren eingebauten Strategien.
+„Firma“ steht für den Konzern, „Labor“ für die Wissenschaft. Die Gegenprobe durchläuft pro Rolle alle jeweils zulässigen Solo-Züge und Passen. Die anderen drei Rollen folgen ihren eingebauten Strategien.
 
-| Schauplatz | Zugfolgen | Beide gewinnen | Beide verlieren | Getrenntes Ergebnis |
-| --- | ---: | ---: | ---: | ---: |
-| Konzern | 161 | 57 | 104 | 0 |
-| Wissenschaft | 247 | 108 | 139 | 0 |
+| Ausgang | Firma | Labor |
+| --- | ---: | ---: |
+| Folgen | 161 | 247 |
+| Zwei Siege | 57 | 108 |
+| Kein Sieg | 104 | 139 |
+| Ein Sieg | 0 | 0 |
+
+**Kein einziger getrennter Ausgang in 408 Zugfolgen.** Wer beide Rollen getrennt spielen soll, muss in mindestens einer Lage auch getrennt gewinnen können.
 
 Die Pfade können im gleichen Zustand enden. Sie zeigen erreichbare Ergebnisse unter den festen Gegenstrategien. Die Häufigkeit menschlicher Entscheidungen bleibt offen.
 
@@ -54,13 +60,16 @@ Die sieben Tests im Hauptzweig und die 20 Tests im [Designstand](https://github.
 
 ## Drei Kontrollläufe am Tisch
 
-Für jede Zeile gelten die Standardzüge aus [Die zweite Unterschrift](../erste-partie.md), ergänzt um die angegebene Wahl. Ein Erfolg der Meinungsmacher setzt voraus, dass beide Beschlüsse ihren Wortlaut verwenden.
+Für jeden Verlauf gelten die Standardzüge aus [Die zweite Unterschrift](../erste-partie.md), ergänzt um die angegebene Wahl. Ein Erfolg der Meinungsmacher setzt voraus, dass beide Beschlüsse ihren Wortlaut verwenden.
 
-| Vertrag und Nachricht | Ziele erreicht |
-| --- | --- |
-| Getrennter Weg, Einschränkung | Establishment, Experten, Aktivisten, Meinungsmacher, Kapital, Ungefragte |
-| Paket, Einschränkung | Experten, Meinungsmacher |
-| Paket, Bekräftigung trotz Gegenbericht | Experten, Betreiber |
+**Getrennter Weg, Einschränkung**  
+Ziele erreicht · Establishment, Experten, Aktivisten, Meinungsmacher, Kapital, Ungefragte
+
+**Paket, Einschränkung**  
+Ziele erreicht · Experten, Meinungsmacher
+
+**Paket, Bekräftigung trotz Gegenbericht**  
+Ziele erreicht · Experten, Betreiber
 
 Drei weitere Versuche prüfen, ob die neue Rolle eine eigene Entscheidung hat.
 
@@ -75,5 +84,7 @@ Das sind regelgeleitete Erwartungswerte für eine Tischpartie. Die neue Besetzun
 Drei von vier projektfremden Personen sollen nach einer ungeführten Partie ihr Ziel, die Ursache eines gesperrten Zuges und einen möglichen Gegenlauf erklären können. Halte auch die erste Stelle fest, an der jemand Hilfe brauchte. Die Erhebung steht aus.
 
 Für die Engine sind zusätzlich die [Gegenläufe](hypothesen.md) und die [mobile Abnahme](../art-direction.md) vorgesehen. Erst mit Beobachtungen außerhalb der Entwicklung lässt sich untersuchen, wie gut einzelne Mechanismen reale Entscheidungen erklären.
+
+---
 
 [Simulation Lab](README.md) · [Gegenpositionen](gegenpositionen.md) · [Titelseite](../../README.md)

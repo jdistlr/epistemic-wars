@@ -1,3 +1,5 @@
+[Epistemic Wars](../README.md) / Design
+
 # Art Direction
 
 *Der Beschluss ist eine Zeile lang. Wer wissen will, wie er zustande kam, darf die ganze Akte öffnen.*
@@ -36,5 +38,7 @@ Jede Szene lässt sich pausieren, als Textfolge lesen und ab dem vorherigen Zug 
 - Touch-Ziele ab 44 CSS-Pixeln, erreichbarer Tastaturfokus, lesbare Reihenfolge und verständliche Statusmeldungen.
 - Bei vergrößerter Schrift darf der Inhalt wachsen. Keine abgeschnittenen Kosten oder verdeckten Aktionen.
 - Niemand muss ein Rollenporträt oder ein Forschungsdossier lesen, um den ersten Zug zu verstehen.
+
+---
 
 [Heutige Oberfläche](design.md) · [Erste Partie](erste-partie.md) · [Titelseite](../README.md)

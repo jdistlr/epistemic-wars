@@ -1,57 +1,86 @@
-# Epistemic Wars
+# ![Epistemic Wars · Der Kampf um die Deutungshoheit](docs/visuals/epistemic-wars.svg)
 
-*Der Kampf um die Deutungshoheit.*
+**[Spielen](https://jdistlr.github.io/epistemic-wars/)** · [Anleitung](docs/gameplay.md) · [Tribes](#wer-sitzt-am-tisch) · [Quellen](#quellen-und-gegenpositionen)
 
-Eine Studie erscheint. Ein Vorstand beruft sich darauf. Ein Ministerium fördert das Verfahren. Eine Branche beginnt, damit Geld zu verdienen.
+> Der Vorstand hat die Revolution einstimmig beschlossen. Die Leitung übernimmt der Mann, gegen den sie sich gerichtet hat.
 
-Sieben Jahre später entdeckt jemand mit einem Laptop, einem Sprachmodell und einem ausgesprochen ungesunden Verhältnis zu seiner Freizeit, dass sich ein Teil der Messwerte mit einem Zufallszahlengenerator nachbauen lässt.
+In **Epistemic Wars** streitest du um die Deutungshoheit. Du kannst einen Irrtum aufdecken, die Öffentlichkeit gewinnen und am Montag mit ansehen, wie dein Gegner den Auftrag für die Aufklärung erhält.
 
-Inzwischen hängen Karrieren, Forschungsprogramme und die nächste Investitionsrunde daran.
+Die Mehrheit gehört dir, wenn die Gegenseite den Prüfer benennen darf. **Einverstanden?**
 
-Viel Vergnügen bei der Aufarbeitung.
+## Eine Partie beginnen
 
-**[Im Browser spielen](https://jdistlr.github.io/epistemic-wars/)** · [Kurze Vorschau](https://jdistlr.github.io/epistemic-wars/next/) · [Spielanleitung](docs/gameplay.md)
+**[Weltbrett spielen](https://jdistlr.github.io/epistemic-wars/)** · `0.6.2` · Sechs Runden  
+Beobachte zwei Runden. Wer darf jetzt noch ins Archiv? Geh eine Runde zurück. Übernimm einen der vier Tribes oder steuere alle Seiten.
 
-## Wer hier gegen wen spielt
+**[Zwei Verträge vergleichen](https://jdistlr.github.io/epistemic-wars/next/)** · `0.7` · Vier Runden  
+Der schnellste Anbieter würde gern die Beschwerden über sich selbst bearbeiten. Unterschreib einmal mit dieser Klausel und einmal ohne.
 
-Du führst einen Tribe, schaust zu oder übernimmst alle Seiten. Wer recht hat, braucht immer noch jemanden, der die Konsequenzen unterschreibt.
+**[Die zweite Unterschrift](docs/erste-partie.md)** · Tischpartie · Drei Runden  
+Sechs Kernrollen, ein siebter Platz auf Probe. Zwei Häuser lesen dasselbe Angebot. Du entscheidest mit, welche Fassung sie zur Begründung heranziehen. [Spielregeln](docs/spielregeln.md)
 
-Im Browser spielen vier Tribes. Am Tisch erproben wir sechs Kernrollen und einen siebten Platz.
+## Wer sitzt am Tisch?
 
-**[Das Establishment](docs/tribes/establishment.md)** kennt die Leute, die eine Krise beenden können. Wer die Reform überleben will, bietet ihr ein eigenes Referat an.
+Ein Forscher kann morgens einen Befund prüfen, mittags eine Stelle vergeben und abends im Fernsehen erklären, was die Wissenschaft denkt. Am Spieltisch sitzt er dafür auf drei verschiedenen Stühlen.
 
-**[Die Experten](docs/tribes/experten.md)** finden die Stelle, an der die schöne Kurve aufhört, etwas zu beweisen. Manchmal stammt die Kurve aus dem eigenen Haus.
+<img src="docs/visuals/establishment.svg" alt="" width="28" height="28" align="middle"> **[Das Establishment](docs/tribes/establishment.md)**  
+Du setzt den Termin, lädst ein und lässt abstimmen. Wer die Reform überleben will, bietet ihr ein eigenes Referat an.
 
-**[Die Aktivisten](docs/tribes/aktivisten.md)** erzwingen gemeinsam eine Entscheidung. Dann kommt die Einladung ins Leitungsgremium. Für eine Person.
+<img src="docs/visuals/experten.svg" alt="" width="28" height="28" align="middle"> **[Die Experten](docs/tribes/experten.md)**  
+Du findest die Stelle, an der die schöne Kurve aufhört, etwas zu beweisen. Manchmal stammt die Kurve aus dem eigenen Haus.
 
-**[Die Meinungsmacher](docs/tribes/meinungsmacher.md)** geben der Sache einen Satz, den morgen alle kennen. Die Korrektur dauert drei Absätze.
+<img src="docs/visuals/aktivisten.svg" alt="" width="28" height="28" align="middle"> **[Die Aktivisten](docs/tribes/aktivisten.md)**  
+Ihr erzwingt eine Anhörung. Dann kommt die Einladung ins Leitungsgremium. Für eine Person.
 
-**[Das Kapital](docs/tribes/kapital.md)** kauft einer Idee Zeit und einer anderen die besten Leute weg. Gelegentlich finanziert es beide Seiten.
+<img src="docs/visuals/meinungsmacher.svg" alt="" width="28" height="28" align="middle"> **[Die Meinungsmacher](docs/tribes/meinungsmacher.md)**  
+Du gibst der Sache einen Satz, den morgen alle kennen. Die Korrektur dauert drei Absätze.
 
-**[Die Betreiber](docs/tribes/betreiber.md)** bringen das Verfahren zum Laufen. Wer es irgendwann ersetzen darf, steht im Kleingedruckten.
+<img src="docs/visuals/kapital.svg" alt="" width="28" height="28" align="middle"> **[Das Kapital](docs/tribes/kapital.md)**  
+Du kaufst einer Idee Zeit und der Konkurrenz die besten Leute weg. Gelegentlich finanzierst du beide Seiten.
 
-**[Die Ungefragten](docs/tribes/ungefragte.md)** erfahren aus ihrem Ablehnungsbescheid, dass sie an der digitalen Transformation teilgenommen haben.
+<img src="docs/visuals/betreiber.svg" alt="" width="28" height="28" align="middle"> **[Die Betreiber](docs/tribes/betreiber.md)**  
+Du bringst das Verfahren zum Laufen. Wer dich später ersetzen darf, steht in deinen Geschäftsbedingungen.
 
-## Die zweite Unterschrift
+<img src="docs/visuals/ungefragte.svg" alt="" width="28" height="28" align="middle"> **[Die Ungefragten](docs/tribes/ungefragte.md)**  
+Du erfährst aus deinem Ablehnungsbescheid, dass du an der digitalen Transformation teilgenommen hast. Du hast die Quittung noch.
 
-Der Anbieter könnte heute starten. Dafür bearbeitet er die Beschwerden über sein eigenes Verfahren. Unterschreibst du?
+[Wie die Rollen entstanden](docs/tribes/README.md) · [Die acht Machtachsen](docs/machtachsen.md) · [Die vier Tribes im Browser](docs/model.md)
 
-[Die Tischpartie ausprobieren](docs/erste-partie.md) · [Spielregeln](docs/spielregeln.md) · [Acht Machtachsen](docs/machtachsen.md) · [Herkunft der Tribes](docs/tribes/README.md)
+## Die Karriere eines Satzes
 
-## Die Spielwelt
+*Eine Szene aus dem Konzern.*
 
-Am Anfang stand [ein Essay über die Macht der Professoren](docs/multi-perspektiven/akademisches-massaker.md). Dann begannen kleine Teams, ganze Forschungsfelder nachzurechnen.
+**[Evidenz](docs/epistemic-dynamics/evidenz.md)**  
+„An drei Standorten hat es funktioniert.“
 
-Die [Multi-Perspektiven](docs/multi-perspektiven/README.md) führen von der [akademischen Realität](docs/multi-perspektiven/akademische-realitaet.md) über [Politik](docs/multi-perspektiven/wissenschaft-und-politik.md) und [Teilhabe](docs/multi-perspektiven/teilhabe.md) bis zum [Konzern](docs/multi-perspektiven/konzerntransformation.md).
+**[Resonanz](docs/epistemic-dynamics/resonanz.md)**  
+„An sämtlichen getesteten Standorten hat es funktioniert.“
 
-[Spielwelt](docs/spielwelt.md) · [Epistemic Dynamics](docs/epistemic-dynamics/README.md) · [Simulation Lab](docs/research/README.md) · [Art Direction](docs/art-direction.md) · [Engineering](docs/engineering.md)
+**[Autorität](docs/epistemic-dynamics/autoritaet.md)**  
+„Der Vorstand beschließt die Einführung an sämtlichen Standorten.“
+
+**[Wirkung](docs/epistemic-dynamics/wirkung.md)**  
+Die drei Pilotstandorte bekommen Besuch. Die anderen drei bekommen eine Rechnung.
+
+[Epistemic Dynamics](docs/epistemic-dynamics/README.md) verfolgt im Entwurf, wer welchen Satz gesehen, unterschrieben und in die Tat umgesetzt hat.
+
+## Multi-Perspektiven
+
+[Ein Essay über die Macht der Professoren](docs/multi-perspektiven/akademisches-massaker.md) gab den Anstoß. Heute interessiert uns auch, wem die Prüfer ihre neue Macht verdanken.
+
+- **[Wissenschaft](docs/multi-perspektiven/akademische-realitaet.md)** · [Die Bilddopplung ist echt. Die Korrektur ist neun Jahre alt.](docs/research/korrekturen.md)
+- **[Konzern](docs/multi-perspektiven/konzerntransformation.md)** · Wer bezahlt die Bewegung, die ihn ablösen will?
+- **[Politik](docs/multi-perspektiven/wissenschaft-und-politik.md)** · Wann wird aus einem Versuch ein Regierungsauftrag?
+- **[Teilhabe](docs/multi-perspektiven/teilhabe.md)** · Wie legt man Einspruch gegen ein System ein, das einen gar nicht kennt?
+
+[Alle acht Perspektiven](docs/multi-perspektiven/README.md) · [Spielwelt](docs/spielwelt.md)
 
 ## Quellen und Gegenpositionen
 
-Die Einstiegsszene ist fiktiv. [Quellen einordnen](docs/research/quellen.md) · [Unsere Lesart anfechten](docs/research/gegenpositionen.md)
+[Quellenregister](docs/research/quellen.md) · [Gegenpositionen](docs/research/gegenpositionen.md) · [Was die Tests zeigen](docs/research/validierung.md)
 
 <details>
-<summary>Macht und Organisation</summary>
+<summary><strong>Macht und Organisation</strong></summary>
 
 Wie gelangen Themen auf die Tagesordnung? Wer kann sie dort halten? Die sechs Rollen sind unsere eigene spielerische Verdichtung.
 
@@ -62,7 +91,7 @@ Wie gelangen Themen auf die Tagesordnung? Wer kann sie dort halten? Die sechs Ro
 </details>
 
 <details>
-<summary>Akademische Realität</summary>
+<summary><strong>Akademische Realität</strong></summary>
 
 Der Essay formuliert eine These. Prüfprojekte veröffentlichen Verdachtsmomente. Den Umfang einzelner Befunde zeigen erst die Antworten und Nachprüfungen.
 
@@ -79,7 +108,21 @@ Der Essay formuliert eine These. Prüfprojekte veröffentlichen Verdachtsmomente
 </details>
 
 <details>
-<summary>Öffentlichkeit und Ausfälle</summary>
+<summary><strong>Bildfehler, Korrekturen und die zweite Öffentlichkeit</strong></summary>
+
+[X · Ausgangsbeitrag](https://x.com/AmericanDebunk/status/2137031393876025573) · [Diskussionsverlauf im Spiegel](https://www.teapawt.net/AmericanDebunk/status/2137031393876025573)
+
+Der [Fallvergleich](docs/research/korrekturen.md) trennt den Fund, seine Vorgeschichte und die öffentliche Reaktion.
+
+- [Preprint 2015](https://arxiv.org/abs/1509.02273v2) · [Harach et al. 2017](https://doi.org/10.1038/srep41802) · [Erratum](https://doi.org/10.1038/srep46856) · [Beide Fassungen im DZNE-Archiv](https://pub.dzne.de/record/139026/files/DZNE-2020-05348.pdf?subformat=pdfa) · [Crossref](https://api.crossref.org/works/10.1038/srep41802)
+- [Bik et al. · Folgen von Bilddopplungen](https://pubmed.ncbi.nlm.nih.gov/30037982/) · [Lesné et al. · Rückzug einer anderen Arbeit](https://pubmed.ncbi.nlm.nih.gov/38914864/) · [Hepkema et al. · Sichtbarkeit von Korrekturen](https://doi.org/10.1002/leap.2103)
+- [BMJ · Textvergleich in der Krebsforschung](https://doi.org/10.1136/bmj-2025-087581) · [Methodeneinwand](https://www.bmj.com/content/392/bmj-2025-087581/rr-3) · [Reddit · Resonanz](https://www.reddit.com/r/accelerate/comments/1yrfd0c/ai_flags_more_than_250000_suspicious_cancer/)
+- [Brodeur und Valenta · Datenschutz](https://www.i4replication.org/blog/when-replication-packages-reveal-too-much-personally-identifiable-information-in-the-social-sciences) · [Organization Science · Redaktionsbericht](https://orgsci.substack.com/p/happy-holidays-from-the-bottom-of)
+
+</details>
+
+<details>
+<summary><strong>Öffentlichkeit und Ausfälle</strong></summary>
 
 Zeitlich veränderliche Seiten sind Momentaufnahmen. Diskussionsbeiträge dokumentieren, welche Deutungen kursierten.
 
@@ -92,7 +135,7 @@ Zeitlich veränderliche Seiten sind Momentaufnahmen. Diskussionsbeiträge dokume
 </details>
 
 <details>
-<summary>Klimarekonstruktion und Sprache</summary>
+<summary><strong>Klimarekonstruktion und Sprache</strong></summary>
 
 Die Fassungen, die methodischen Einwände und die institutionelle Weiterverwendung haben unterschiedliche Gegenstände.
 
@@ -107,7 +150,7 @@ Die Fassungen, die methodischen Einwände und die institutionelle Weiterverwendu
 </details>
 
 <details>
-<summary>Unternehmen, Technologie und Förderung</summary>
+<summary><strong>Unternehmen, Technologie und Förderung</strong></summary>
 
 Firmenprognose, unabhängige Messung, Pressebericht und Investitionsbeschluss beantworten unterschiedliche Fragen.
 
@@ -120,7 +163,7 @@ Firmenprognose, unabhängige Messung, Pressebericht und Investitionsbeschluss be
 </details>
 
 <details>
-<summary>Methoden der Simulation</summary>
+<summary><strong>Methoden der Simulation</strong></summary>
 
 Die Arbeiten liefern Begriffe und Prüfverfahren. Die Kalibrierung unserer Spielwerte ist offen.
 
@@ -131,4 +174,4 @@ Die Arbeiten liefern Begriffe und Prüfverfahren. Die Kalibrierung unserer Spiel
 
 ---
 
-*Epistemic Wars ist ein Spiel über die Verteilung von Macht in einer Gesellschaft, in der inzwischen jeder die Wahrheit überprüfen kann und immer weniger Menschen darüber entscheiden dürfen, was anschließend mit ihr geschieht.*
+[Simulation Lab](docs/research/README.md) · [Art Direction](docs/art-direction.md) · [Engineering](docs/engineering.md) · [Forschungsarchiv](docs/audit.md)

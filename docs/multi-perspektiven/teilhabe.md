@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Multi-Perspektiven](README.md) / `08 / 08`
+
 # Wer hat hier zugestimmt?
 
 *Wann wird aus freiwilligem Abstand ein unfreiwilliger Ausschluss?*
@@ -10,11 +12,20 @@ Ein politisches Programm kann freiwillige Nutzung versprechen, während der bish
 
 Lass eine Gruppe verzichten, eine zweite Hilfe suchen und eine dritte sofort einsteigen. Ändere danach die Verfügbarkeit des persönlichen Ansprechpartners. Prüfe an derselben Aufgabe, wer sie rechtzeitig, selbstständig und zu welchen Kosten abschließt. Auch eine erfahrene Nutzerin kann an einem fehlerhaften Bescheid scheitern.
 
-**Gegenprobe**  
+### Gegenprobe
+
 Wie viele Menschen schaffen den Vorgang, wenn der Anmeldeweg ausfällt? Zähle auch die Personen, die den ersten Bildschirm nie erreicht haben. [Die Ungefragten](../tribes/ungefragte.md)
 
 > Die Hotline wurde wegen der geringen Nutzung geschlossen. Die Wartezeit betrug zuletzt drei Stunden.
 
-[Destatis · KI-Nutzung 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html) · [Eurostat · Nutzung 2025](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/edn-20260210-1)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [Destatis · KI-Nutzung 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html)
+- [Eurostat · Nutzung 2025](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/edn-20260210-1)
+
+</details>
+
+---
 
 [Alle Perspektiven](README.md) · [Das akademische Massaker](akademisches-massaker.md) · [Quellenkritik](../research/gegenpositionen.md)

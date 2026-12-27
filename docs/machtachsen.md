@@ -1,8 +1,12 @@
+[Epistemic Wars](../README.md) / Spieltisch
+
 # Die acht Machtachsen
 
 Der Vorstand hat unterschrieben. Das Geld ist gebunden. Die einzige Person mit einem funktionsfähigen Zugang ist seit vier Wochen in einer anderen Abteilung.
 
 **Ein Tribe erklärt, was jemand erreichen will. Eine Machtachse zeigt, worüber er in diesem Augenblick verfügen kann.** Am selben Ort können drei Seiten dieselben Daten lesen und nur eine darf sie freigeben. Die folgenden Fact Sheets beschreiben die neue Spielordnung.
+
+[Wissen](#wissen) · [Prüfung](#prüfung) · [Aufmerksamkeit](#aufmerksamkeit) · [Kapital](#kapital) · [Mandat](#mandat) · [Infrastruktur](#infrastruktur) · [Netzwerke](#netzwerke) · [Zeit](#zeit)
 
 ## Wissen
 
@@ -10,10 +14,9 @@ Der Vorstand hat unterschrieben. Das Geld ist gebunden. Die einzige Person mit e
 
 Die Bibliothek öffnet den Datensatz für eine Replikation. Ein zweites Labor kann jetzt selbst rechnen.
 
-**Gegenzug**  
-Eine Lizenz verhindert den Export. Eine früher hinterlegte Kopie kann die Frist retten. Zwei Kopien haben weiterhin dieselbe Herkunft.
+**Gegenzug** · Eine Lizenz verhindert den Export. Eine früher hinterlegte Kopie kann die Frist retten. Zwei Kopien haben weiterhin dieselbe Herkunft.
 
-*Der Zugang ist offen. Die Öffnungszeiten gelten für einen anderen Kontinent.*
+> Der Zugang ist offen. Die Öffnungszeiten gelten für einen anderen Kontinent.
 
 ## Prüfung
 
@@ -21,10 +24,9 @@ Eine Lizenz verhindert den Export. Eine früher hinterlegte Kopie kann die Frist
 
 Ein Labor beauftragt eine zweite Messung. Der letzte Termin ist belegt. Ein anderer Einwand wartet.
 
-**Gegenzug**  
-Lege offen, ob beide Prüfer dieselbe Ausgangsdatei und denselben Auftraggeber haben. Verlange bei Befangenheit eine andere Instanz.
+**Gegenzug** · Lege offen, ob beide Prüfer dieselbe Ausgangsdatei und denselben Auftraggeber haben. Verlange bei Befangenheit eine andere Instanz.
 
-*Der Gutachter ist unabhängig. Sein Nachfolger wird vom Begutachteten bestellt.*
+> Der Gutachter ist unabhängig. Sein Nachfolger wird vom Begutachteten bestellt.
 
 ## Aufmerksamkeit
 
@@ -32,10 +34,9 @@ Lege offen, ob beide Prüfer dieselbe Ausgangsdatei und denselben Auftraggeber h
 
 Eine Pressestelle kürzt den Befund. Ein Wahlkampfbüro übernimmt die Kurzfassung. Eine Richtigstellung erreicht zuerst nur die Redaktion.
 
-**Gegenzug**  
-Schicke die Korrektur direkt an die Stelle, die morgen entscheidet. Eine Widerlegung, die das Original zitiert, kann es einem neuen Publikum vorstellen.
+**Gegenzug** · Schicke die Korrektur direkt an die Stelle, die morgen entscheidet. Eine Widerlegung, die das Original zitiert, kann es einem neuen Publikum vorstellen.
 
-*Der Widerruf war vollständig. Er erschien im Intranet.*
+> Der Widerruf war vollständig. Er erschien im Intranet.
 
 ## Kapital
 
@@ -43,10 +44,9 @@ Schicke die Korrektur direkt an die Stelle, die morgen entscheidet. Eine Widerle
 
 Eine Stiftung finanziert die Prüfung. Dasselbe Geld fehlt beim Aufbau einer Alternative.
 
-**Gegenzug**  
-Verhandle eine gestaffelte Freigabe mit Abbruchrecht. Bereits geleistete Arbeit bleibt bezahlt.
+**Gegenzug** · Verhandle eine gestaffelte Freigabe mit Abbruchrecht. Bereits geleistete Arbeit bleibt bezahlt.
 
-*Für den Gegenbeweis ist Geld da. Es ist an das Eintreten des Erfolgs gebunden.*
+> Für den Gegenbeweis ist Geld da. Es ist an das Eintreten des Erfolgs gebunden.
 
 ## Mandat
 
@@ -54,10 +54,9 @@ Verhandle eine gestaffelte Freigabe mit Abbruchrecht. Bereits geleistete Arbeit 
 
 Ein Ausschuss überträgt die Vorauswahl. Der Dienst legt künftig mit fest, was den Ausschuss erreicht.
 
-**Gegenzug**  
-Befriste die Delegation oder sichere eine zweite Instanz. Ein Titel allein öffnet keine Akte.
+**Gegenzug** · Befriste die Delegation oder sichere eine zweite Instanz. Ein Titel allein öffnet keine Akte.
 
-*Die vorläufige Zuständigkeit feiert ihr zwanzigjähriges Bestehen.*
+> Die vorläufige Zuständigkeit feiert ihr zwanzigjähriges Bestehen.
 
 ## Infrastruktur
 
@@ -65,10 +64,9 @@ Befriste die Delegation oder sichere eine zweite Instanz. Ein Titel allein öffn
 
 Ein Anbieter startet den Dienst. Die Verwaltung kann ihre Zusage erfüllen und wird abhängig von einem Zugangsschlüssel.
 
-**Gegenzug**  
-Teste den Wechsel mit einer echten Akte. Ein unterschriebener Exportanspruch kann technisch wertlos sein.
+**Gegenzug** · Teste den Wechsel mit einer echten Akte. Ein unterschriebener Exportanspruch kann technisch wertlos sein.
 
-*Der Anbieterwechsel war vertraglich jederzeit möglich. Der Anbieter hatte den Vertrag.*
+> Der Anbieterwechsel war vertraglich jederzeit möglich. Der Anbieter hatte den Vertrag.
 
 ## Netzwerke
 
@@ -76,10 +74,9 @@ Teste den Wechsel mit einer echten Akte. Ein unterschriebener Exportanspruch kan
 
 Zwei Fachbereiche bündeln ihr Personal. Ein informelles Team erhält damit erstmals eine eigene Vorführung vor dem Vorstand.
 
-**Gegenzug**  
-Zeige, welche scheinbar unabhängigen Initiativen dasselbe Budget verwenden. Geteilte Finanzierung allein widerlegt ihre Aussage nicht.
+**Gegenzug** · Zeige, welche scheinbar unabhängigen Initiativen dasselbe Budget verwenden. Geteilte Finanzierung allein widerlegt ihre Aussage nicht.
 
-*Die spontane Bewegung hatte eine gemeinsame Reisekostenstelle.*
+> Die spontane Bewegung hatte eine gemeinsame Reisekostenstelle.
 
 ## Zeit
 
@@ -87,15 +84,16 @@ Zeige, welche scheinbar unabhängigen Initiativen dasselbe Budget verwenden. Get
 
 Der Vorsitz verschiebt die Anhörung. Die Förderfrist läuft weiter. Die Gegenseite gewinnt den Sachstreit eine Runde zu spät.
 
-**Gegenzug**  
-Sichere eine Zwischenentscheidung oder eine automatisch eintretende Ersatzregel, bevor du der Vertagung zustimmst.
+**Gegenzug** · Sichere eine Zwischenentscheidung oder eine automatisch eintretende Ersatzregel, bevor du der Vertagung zustimmst.
 
-*Der Antrag wurde vollständig genehmigt. Die dafür vorgesehene Förderperiode endete gestern.*
+> Der Antrag wurde vollständig genehmigt. Die dafür vorgesehene Förderperiode endete gestern.
 
-## Was sich gegenüber dem Weltbrett ändert
+## Vom Feld zur Befugnis
 
 Daten und Archive gehen in Wissen auf, die öffentliche Bühne in Aufmerksamkeit. Titel und Mandate werden nach tatsächlich wirksamer Befugnis erfasst. Personal hat eine finanzierte Stelle, eine Fähigkeit und eine zeitliche Verfügbarkeit. Diese Angaben gehören zusammen. Beziehungen und Zeit erhalten eigene Einträge, damit man Abhängigkeiten und Verschleppung untersuchen kann.
 
 Für eine Übernahme muss im Protokoll stehen, welches Recht von wem an wen ging, wo es gilt und wann es erlischt. Ein pauschaler Machtwert würde verdecken, dass jemand nach einer Vertragsverlängerung mehr Geld, aber weniger Handlungsspielraum besitzen kann.
+
+---
 
 [Tribes](tribes/README.md) · [Spielregeln](spielregeln.md) · [Weltbrett 0.6.2](model.md) · [Titelseite](../README.md)

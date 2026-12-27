@@ -1,10 +1,14 @@
+[Epistemic Wars](../README.md) / Spieltisch
+
 # Die zweite Unterschrift
 
 *Eine Entwurfspartie für Papier und Stift. Drei Runden. Alle Namen, Bedingungen und Beträge sind fiktiv.*
 
 Zwei Häuser vergeben Stipendien. Ein Dienst sortiert unvollständige Anträge vor. Das Pilotprotokoll bescheinigt ihm zuverlässige Arbeit bei Online-Anträgen. Im Angebot steht „zuverlässig für alle“. Eine Bewerberin hat ihren vollständigen Antrag auf Papier eingereicht. Der Dienst hat ihn im Probebetrieb abgelehnt. Wer den Regelbetrieb übernimmt, erhält auch die offenen Altfälle.
 
-**Du leitest Haus A. Überlässt du dem Anbieter auch die Bearbeitung der Einsprüche?** Bei seinem Paket geht alles heute in Betrieb. Mit einer getrennten Beschwerdestelle verlierst du eine Runde für die Übergabe.
+> **Du leitest Haus A. Überlässt du dem Anbieter auch die Bearbeitung der Einsprüche?** Bei seinem Paket geht alles heute in Betrieb. Mit einer getrennten Beschwerdestelle verlierst du eine Runde für die Übergabe.
+
+[Runde 1](#runde-1--unterschreiben) · [Runde 2](#runde-2--prüfen) · [Runde 3](#runde-3--wer-entscheidet-jetzt) · [Auswertung](#wer-hat-gewonnen)
 
 ## Leg das Blatt vor dich
 
@@ -23,7 +27,7 @@ Die folgenden Züge bilden einen vollständigen Verlauf. Spiele ihn zuerst mit e
 3. **Betreiber** aktiviert das Paket sofort oder richtet den getrennten Weg bis zum Eingang der zweiten Runde ein. Wird ein angenommener Vertrag nicht ausgeführt, vermerke Vertragsbruch. In A findet kein Start statt. Die zwei Münzen werden erst beim Start verbraucht. Beim getrennten Weg wird der Aktenexport in Runde 3 fällig.
 4. **Ungefragte** geben den Aktivisten die Quittung oder behalten sie für sich. **Aktivisten** beantragen mit der Quittung eine erneute Entscheidung. Markiere beim Paket den Anbieter, beim getrennten Weg die zweite Stelle. Der Antrag wird frühestens mit dem Start zugestellt. Ohne Vertrag oder Quittung bleibt der Antrag offen.
 
-*Ihre Beschwerde über die automatische Ablehnung hat die automatische Vorprüfung erfolgreich passiert.*
+> Ihre Beschwerde über die automatische Ablehnung hat die automatische Vorprüfung erfolgreich passiert.
 
 ## Runde 2 · Prüfen
 
@@ -41,26 +45,45 @@ Die folgenden Züge bilden einen vollständigen Verlauf. Spiele ihn zuerst mit e
 
 ## Wer hat gewonnen?
 
-| Rolle | Bedingung in dieser Partie |
-| --- | --- |
-| Establishment | A läuft mit getrenntem Weg und die zweite Stelle hat vor Fristablauf den Export erhalten. |
-| Experten | Ihre Prüfung hat die Freigabe von A auf Online-Anträge begrenzt. |
-| Aktivisten | Ihr Antrag führte zur unabhängigen Neubewertung. |
-| Meinungsmacher | A und B führen beide den von ihnen gesendeten Wortlaut als Begründung an. |
-| Kapital | Der Wiederanlauftest mit eigenem Personal gelingt innerhalb des Budgets. |
-| Betreiber | Der angebotene Dienst läuft in A und B. |
-| Ungefragte | Die Bewerbung hat die reguläre Auswahl erreicht, gleichgültig, wer den Einspruch eingelegt hat. |
+**[Establishment](tribes/establishment.md)**  
+A läuft mit getrenntem Weg und die zweite Stelle hat vor Fristablauf den Export erhalten.
+
+**[Experten](tribes/experten.md)**  
+Ihre Prüfung hat die Freigabe von A auf Online-Anträge begrenzt.
+
+**[Aktivisten](tribes/aktivisten.md)**  
+Ihr Antrag führte zur unabhängigen Neubewertung.
+
+**[Meinungsmacher](tribes/meinungsmacher.md)**  
+A und B führen beide den von ihnen gesendeten Wortlaut als Begründung an.
+
+**[Kapital](tribes/kapital.md)**  
+Der Wiederanlauftest mit eigenem Personal gelingt innerhalb des Budgets.
+
+**[Betreiber](tribes/betreiber.md)**  
+Der angebotene Dienst läuft in A und B.
+
+**[Ungefragte](tribes/ungefragte.md)**  
+Die Bewerbung hat die reguläre Auswahl erreicht, gleichgültig, wer den Einspruch eingelegt hat.
 
 ## Spiel denselben Abend zweimal
 
-Für die erste Zeile wählen alle Seiten die beschriebenen aktiven Züge. Bei vorhandenem Bericht veröffentlichen die Meinungsmacher die Einschränkung und A begrenzt seine Freigabe. Ändere danach pro Vergleich nur die angegebene Entscheidung.
+Für die erste Variante wählen alle Seiten die beschriebenen aktiven Züge. Bei vorhandenem Bericht veröffentlichen die Meinungsmacher die Einschränkung und A begrenzt seine Freigabe. Ändere danach pro Vergleich nur die angegebene Entscheidung.
 
-| Variante | Was in A passiert | Was B wählt |
-| --- | --- | --- |
-| Getrennter Weg, Bericht versandt | Bewerbung zugelassen, Export übergeben | Eigene Stelle |
-| Nur den Vertrag zum Paket ändern | Automatische Ablehnung bleibt bestehen | Eigene Stelle |
-| Ausgehend vom Paket nur die Veröffentlichung zur Bekräftigung ändern | A begrenzt die Freigabe, die Bewerbung bleibt abgelehnt | Anbieter |
+**Getrennter Weg, Bericht versandt**  
+*Haus A* · Bewerbung zugelassen, Export übergeben  
+*Haus B* · Eigene Stelle
+
+**Nur den Vertrag zum Paket ändern**  
+*Haus A* · Automatische Ablehnung bleibt bestehen  
+*Haus B* · Eigene Stelle
+
+**Ausgehend vom Paket nur die Veröffentlichung zur Bekräftigung ändern**  
+*Haus A* · A begrenzt die Freigabe, die Bewerbung bleibt abgelehnt  
+*Haus B* · Anbieter
 
 Im ersten Verlauf gewinnt das Establishment und der Betreiber verfehlt sein Ziel. Im dritten gewinnt der Betreiber und A verfehlt sein Versprechen. Teste zuletzt den getrennten Weg ohne Antrag der Aktivisten. Ein persönlicher Einspruch in Runde 2 kann der Bewerberin immer noch helfen. Wer den Erfolg für sich reklamieren darf, hat sich geändert. Umgekehrt kann eine persönliche Ausnahme beim Paket die Bewerberin retten, während A sein öffentliches Versprechen bricht. Und selbst bei erfolgreicher Übergabe kann das Kapital den Wiederanlauftest versäumen.
+
+---
 
 [Regeln](spielregeln.md) · [Diesen Ablauf untersuchen](research/validierung.md) · [Im Browser spielen](gameplay.md)

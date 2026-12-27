@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Multi-Perspektiven](README.md) / `03 / 08`
+
 # Die Erbengemeinschaft der Zukunft
 
 *Wer finanziert die Ablösung der eigenen Zuständigkeit?*
@@ -10,11 +12,22 @@ Die oft als „alte weiße Macht“ beschriebene Konstellation zerlegen wir in b
 
 Lege drei Dinge auf den Tisch. Die Architekturgruppe besitzt einen funktionierenden Pilotbetrieb. Die Stabsstelle kontrolliert die Bühne. Die Linie verfügt über zwei knappe Stellen. Der Sponsor bietet beide Stellen gegen das Recht an, die nächste Vorführung zu terminieren. Wer annimmt, kann liefern. Wer den Termin bestimmt, kann die Budgetrunde verstreichen lassen.
 
-**Gegenprobe**  
+### Gegenprobe
+
 Spiele zuerst mit denselben Regeln wie bei einer Forschungsförderung. Tausche nur Fristen, Personal und Vetorechte. Wenn eine Führungskraft gleichzeitig die Freigabe erteilt und über die Karriere des Einwenders entscheidet, prüfe, ob eine zusätzliche Abhängigkeit nötig ist. [Vergleichsplan](../research/hypothesen.md)
 
 > Der Vorstand übernimmt den kulturellen Wandel persönlich. Die bisherigen Initiatoren wurden darüber informiert.
 
-[Burgelman · interne Strategieauswahl](https://www.gsb.stanford.edu/faculty-research/working-papers/intraorganizational-ecology-strategy-making-organizational) · [Dutton und Ashford · Issue Selling](https://journals.aom.org/doi/10.5465/AMR.1993.9309035145) · [Michigan Ross · Einordnung](https://michiganross.umich.edu/about/100-years/our-impact/1991/issue-selling) · [DiMaggio und Powell · institutionelle Angleichung](https://www.jstor.org/stable/2095101)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [Burgelman · interne Strategieauswahl](https://www.gsb.stanford.edu/faculty-research/working-papers/intraorganizational-ecology-strategy-making-organizational)
+- [Dutton und Ashford · Issue Selling](https://journals.aom.org/doi/10.5465/AMR.1993.9309035145)
+- [Michigan Ross · Einordnung](https://michiganross.umich.edu/about/100-years/our-impact/1991/issue-selling)
+- [DiMaggio und Powell · institutionelle Angleichung](https://www.jstor.org/stable/2095101)
+
+</details>
+
+---
 
 [Alle Perspektiven](README.md) · [Die Aufmerksamkeitsindustrie](aufmerksamkeitsindustrie.md) · [Quellenkritik](../research/gegenpositionen.md)

@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `03 / 05`
+
 # Die unbequemste Erklärung zuerst
 
 Eine gute Gegenposition benennt die Beobachtung, bei der wir unsere Lieblingsgeschichte aufgeben müssten.
@@ -25,5 +27,7 @@ Wer heute keine KI nutzt, kann gut informiert sein und wenig Bedarf haben. Schau
 ## Unser eigenes Modell bevorzugt die Pointe
 
 Spiele einen Lauf mit begründeter Selbstkorrektur, offenem Zugang, erfolgreichem Betreiberwechsel und widerlegtem Außenseiter. Bleibt die Erzählung auch dann bei Vertuschung und Vereinnahmung, arbeitet die Inszenierung gegen das Protokoll.
+
+---
 
 [Quellenregister](quellen.md) · [Hypothesen](hypothesen.md) · [Titelseite](../../README.md)

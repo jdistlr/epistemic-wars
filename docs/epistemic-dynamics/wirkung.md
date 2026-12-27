@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Epistemic Dynamics](README.md) / `04 / 04`
+
 # Wirkung
 
 *Was ist nach dem Beschluss tatsächlich anders?*
@@ -14,6 +16,15 @@ Eine öffentliche Entschuldigung repariert weder einen abgelaufenen Fördertermi
 
 Lass die Richtigstellung einmal vor und einmal nach der Bestellung eintreffen. Prüfe, ab welchem Zeitpunkt eine Stornogebühr anfällt und welche Leistungen bereits erbracht sind.
 
-[Zitation nach Rückzug](https://pubmed.ncbi.nlm.nih.gov/35636592/) · [Yongtai · Börsenmitteilung](https://static.cninfo.com.cn/finalpage/2026-03-14/1225007780.PDF) · [US-Justizministerium · Dana-Farber](https://www.justice.gov/usao-ma/pr/dana-farber-cancer-institute-agrees-pay-15-million-settle-fraud-allegations-related)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [Zitation nach Rückzug](https://pubmed.ncbi.nlm.nih.gov/35636592/)
+- [Yongtai · Börsenmitteilung](https://static.cninfo.com.cn/finalpage/2026-03-14/1225007780.PDF)
+- [US-Justizministerium · Dana-Farber](https://www.justice.gov/usao-ma/pr/dana-farber-cancer-institute-agrees-pay-15-million-settle-fraud-allegations-related)
+
+</details>
+
+---
 
 [Epistemic Dynamics](README.md) · [Evidenz](evidenz.md) · [Spielregeln](../spielregeln.md)

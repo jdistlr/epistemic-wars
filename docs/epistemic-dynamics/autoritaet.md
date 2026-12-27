@@ -1,3 +1,5 @@
+[Epistemic Wars](../../README.md) / [Epistemic Dynamics](README.md) / `02 / 04`
+
 # Autorität
 
 *Wer darf aus dem Befund eine verbindliche Regel machen?*
@@ -14,6 +16,15 @@ Wer ein anerkanntes Verfahren betreibt, entscheidet nur dann über die Zulassung
 
 Lass dasselbe Gutachten in einem Haus zu und im anderen wegen eines Interessenkonflikts zurückstellen. Der wissenschaftliche Inhalt muss in beiden Fassungen gleich bleiben.
 
-[Bachrach und Baratz · Two Faces of Power](https://www.columbia.edu/itc/sipa/U6800/readings-sm/bachrach.pdf) · [CRANE · Förderverfahren](https://crane.ac.uk/crane/news/phase-one-pilot-projects-call-update/) · [Science · neue Förderauswahl](https://doi.org/10.1126/science.aep2563)
+<details>
+<summary><strong>Quellen und Belege</strong></summary>
+
+- [Bachrach und Baratz · Two Faces of Power](https://www.columbia.edu/itc/sipa/U6800/readings-sm/bachrach.pdf)
+- [CRANE · Förderverfahren](https://crane.ac.uk/crane/news/phase-one-pilot-projects-call-update/)
+- [Science · neue Förderauswahl](https://doi.org/10.1126/science.aep2563)
+
+</details>
+
+---
 
 [Epistemic Dynamics](README.md) · [Resonanz](resonanz.md) · [Spielregeln](../spielregeln.md)

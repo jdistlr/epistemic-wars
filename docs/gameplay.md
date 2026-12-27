@@ -1,6 +1,10 @@
+[Epistemic Wars](../README.md) / Browser
+
 # Im Browser spielen
 
 **Zwei Minuten Zeit?** Öffne die [kurze Vorschau](https://jdistlr.github.io/epistemic-wars/next/). Du entscheidest über einen Auftrag. Mit deiner Unterschrift legst du fest, wer später die Arbeit des Anbieters prüfen darf.
+
+[Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Steuerung](#wer-steuert) · [Tischpartie](erste-partie.md)
 
 ## Vorschau 0.7 · Vier Runden
 
@@ -24,5 +28,7 @@ Am Schluss siehst du, wer Felder kontrolliert, Regeln erlassen und Betriebe gest
 - **Alle Tribes steuern** lässt dich mehrere Züge vor einer Runde festlegen. Unbeauftragte Seiten entscheiden selbst. In der Vorschau kannst du ausdrücklich passen.
 
 Beide Browserfassungen nutzen Entzauberte, Reformer, Institutionelle und Disruptoren. Die neue Besetzung kannst du bereits [am Tisch ausprobieren](erste-partie.md).
+
+---
 
 [Titelseite](../README.md) · [Technik](engineering.md)
