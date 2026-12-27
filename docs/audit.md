@@ -1,14 +1,18 @@
 # Forschungsgrundlagen und Szenarien
 
-| Mechanismus | Was die Quelle stützt | Welche Spielannahme daraus folgt |
-| --- | --- | --- |
-| **Soziale Verstärkung** | Brady und Kollegen untersuchten, wie Rückmeldungen und Gruppennormen öffentliche Empörung auf Twitter verstärken können. [Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC8363141/) | Reichweite kann weitere Reichweite schaffen. Der Schwellenwert im Spiel ist gesetzt. |
-| **Gegenmobilisierung** | Bail und Kollegen fanden in einem Twitter-Feldexperiment Hinweise auf stärkere Polarisierung unter bestimmten Bedingungen. Die Effekte unterschieden sich je nach Gruppe. [Feldexperiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140520/) | Ein Widerspruch kann die Verbreitung des angegriffenen Narrativs erhöhen. Die Engine berechnet Reichweite, keine politischen Einstellungen. |
-| **Kumulative Vorteile** | Merton beschreibt, wie bereits anerkannte Wissenschaftler weitere Anerkennung erhalten können. [Aufsatz](https://pubmed.ncbi.nlm.nih.gov/5634379/) | Wer am Geld sitzt, hat leichter Mittel für den nächsten Zug. Die Zuteilung ist eine Szenarioregel, keine Messung. |
-| **Übernommene Verfahren** | DiMaggio und Powell unterscheiden mehrere Gründe, warum Organisationen einander ähnlicher werden. [Aufsatz](https://www.jstor.org/stable/2095101) | Ein Bündnis kann eine funktionierende Regel über einen Schauplatz hinaus tragen. Eine Kopie kann auch den bisherigen Betreiber mitnehmen. |
+Der erste Essay stellte die Autorität der Wissenschaft infrage. Die Dezemberrecherche hat die Frage auf die Prüfenden selbst ausgeweitet. Wer Tausende Hinweise veröffentlichen kann, bestimmt mit, wo wenige Gutachter ihre Zeit verbringen.
 
-Die Zuordnungen sind Designhypothesen. Keine dieser Arbeiten validiert die Engine oder ihre Parameter. Vergleichsläufe prüfen Folgen im Modell und Tests prüfen den Code. Empirische Kalibrierung und externe Validierung sind eigene, ausstehende Arbeiten.
+## Was gehört wohin?
 
-## Reale Indizien
+- Die [Multi-Perspektiven](multi-perspektiven/README.md) verbinden reale Beobachtungen mit erfundenen Spielsituationen.
+- Das [Quellenregister](research/quellen.md) trennt Originalarbeiten, Stellungnahmen, Gegenprüfungen und öffentliche Reaktionen.
+- Die [Gegenpositionen](research/gegenpositionen.md) geben an, welche anderen Erklärungen infrage kommen.
+- Das [Simulation Lab](research/README.md) hält prüfbare Annahmen und die Grenzen der aktuellen Browserfassungen fest.
 
-Danischs Essay über KI-gestützte Nachprüfung war der ursprüngliche Anstoß. Bei Blacklight und den Nachmessungen des Institute for Protein Design lassen sich Treffer, Datenzugang und Gegenprüfung getrennt betrachten. Weitere Fälle wie Accenture bleiben einzelne Beobachtungen. Die erste Partie beginnt mit einer synthetischen Ausgangslage. [Essay](https://www.danisch.de/blog/2026/12/20/das-akademische-massaker-kommt/) · [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
+## Historische Arbeitsstände
+
+Die [Forschungsnotiz vom 27. Dezember](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/auditwelle.md) dokumentiert die damaligen Zähler, den Abrufstatus der Dienste und eigene Nachrechnungen. Der [Konvergenz-Audit](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/convergence-audit.md) erklärt, weshalb aus dem Weltbrett eine kurze zweite Fassung entstand. Im [Methodenreview](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/review.md) stehen Einwände gegen die Sprachdiagnostik und die erste Modellarchitektur.
+
+Spätere Quellen ergänzen den historischen Stand. Eine Korrektur erhält ihr eigenes Datum und nennt die Behauptung, die sie verändert.
+
+[Indiziensammlung der Browserfassung](https://jdistlr.github.io/epistemic-wars/signale.html) · [Titelseite](../README.md)

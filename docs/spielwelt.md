@@ -1,19 +1,51 @@
-# Spielwelt
+# Die Spielwelt
 
-Die Verwaltung führt einen Standard für unabhängige Prüfung ein. Die Wissenschaft übernimmt ihn, weil ihre Förderer Ergebnisse vergleichen wollen. Der Konzern bietet den Betrieb an. Auf der Plattform lautet die Nachricht, die alte Macht sei entzaubert. Am nächsten Morgen fragt ein kleiner Prüfverbund nach einem Zugang. Er bekommt die Nummer des Lizenzvertrags.
+> Das Unternehmen beschäftigt seit acht Jahren eine kleine Gruppe von Leuten, die vorhergesagt haben, was jetzt eingetreten ist. Zur Aufklärung der Frage, wie es dazu kommen konnte, wurde externe Unterstützung beauftragt.
 
-Solche Szenen entstehen aus Kampagnen, Bündnissen, Investitionen und den Regeln am Ziel. Die vier Tribes beginnen mit unterschiedlichen Stärken und können andere Machtmittel erwerben.
+## Wer darf aus einem Befund eine Regel machen?
 
-**Entzauberte** holen einen Streit aus dem geschlossenen Raum. Damit gewinnen sie Leute, Druck und Verhandlungspartner. Wer ihre Anklage öffentlich angreift, kann sie noch einmal verbreiten.
+Im Forschungsverbund reicht eine Nachwuchsgruppe einen Gegenbefund ein. Die Zeitschrift bittet um zusätzliche Daten. Inzwischen übernimmt ein Förderprogramm die ältere Fassung als Auswahlkriterium. Eine sachlich richtige Korrektur könnte erst eintreffen, wenn sämtliche Mittel vergeben sind.
 
-**Reformer** organisieren Nachprüfung. Sobald aus ihren Befunden ein verbindlicher Standard wird, wirkt er auch gegen Verbündete. Ein offener Prüfbericht kann eine Tür öffnen, aus der wenig später ein Kriterienkatalog wird.
+Im Parlament hat die Ministerin eine Mehrheit für einen Modellversuch. Ihre Fraktion kündigt den flächendeckenden Einsatz an. Die Opposition beantragt die Herausgabe der Gutachten und zitiert auf der Pressekonferenz ausgerechnet die Passage, die ihre eigene frühere Empfehlung entkräftet. Der Haushaltsausschuss hat noch keinen Euro bewilligt.
 
-**Institutionelle** können Geld, Personal und Zuständigkeit über die nächste Empörung hinweg zusammenhalten. Ihre Unterschrift kann Gegenprüfung absichern. Dieselbe Unterschrift kann einen neuen Betreiber zum Torwächter machen.
+Im Konzern entwickelt ein bereichsübergreifendes Team eine Alternative zum laufenden Transformationsprogramm. Die Technik funktioniert im Pilotbereich. Der Konzern macht die Initiative zum Aushängeschild. Über das Personal des Teams entscheidet künftig das Programm, das es herausgefordert hat.
 
-**Disruptoren** bringen ein Verfahren tatsächlich zum Laufen. Je mehr Orte ihre Technik übernehmen, desto leichter wird aus einer Dienstleistung eine Zugangsbedingung.
+Überall steht eine ähnliche Wahl an. Wer heute die angebotenen Mittel annimmt, überlässt womöglich einem anderen die Entscheidung über den nächsten Versuch.
 
-## Wo das Absurde herkommt
+## Was auf dem Brett liegt
 
-Ein Widerspruch vergrößert unter bestimmten Bedingungen das Publikum beider Seiten. Eine Lizenz, die an einem Ort als Ausnahme verkauft wird, kann zwei Runden später in einer anderen Institution gelten. Ein bewilligtes Vorhaben kann am Ziel an genau der Regel hängen bleiben, die sein Förderer mitgetragen hat. Die Szenen im Protokoll zeigen solche Kollisionen, sobald sie im Spiel passieren.
+An einem **Schauplatz** dürfen bestimmte Menschen über eine Sache entscheiden. Ein Labor, eine Redaktion, ein Vorstand oder eine Behörde kann jeweils mehrere Rollen beherbergen. Zwei Abteilungen mit eigenen Budgets können getrennte Schauplätze sein. Zwei Logos mit demselben Freigaberecht zählen als eine Entscheidungsstelle.
 
-Reale Ereignisse liegen in der Indiziensammlung. Der Wissenschaftsartikel war der Anstoß für die Frage, was mit Autorität passiert, wenn Überprüfung billiger wird. Die Welt startet inzwischen aus laufenden Beziehungen. Konkrete Fälle können sie später stören. [Indiziensammlung](https://jdistlr.github.io/epistemic-wars/signale.html)
+Ein **Tribe** verfolgt ein Interesse. Wer eine Plattform betreibt, kann morgen um ein Mandat kämpfen. Wer bisher eine Kampagne geführt hat, kann nach deren Erfolg Arbeitgeber seiner früheren Mitstreiter werden.
+
+Eine **Machtachse** zeigt, was eine Seite gerade tun kann. Eine Bewilligung bindet Geld. Sie verschafft der Empfängerin weder Personal, das erst angeworben werden muss, noch den Zugang zum Archiv.
+
+Ein **Befund** trägt eine Quelle und einen Geltungsbereich. Eine **Behauptung** hat einen Wortlaut und Empfänger. Ein **Beschluss** hat einen Urheber, eine Frist und ein Ziel. Erst wenn jemand die beschlossene Arbeit ausführt, verändert sich der Betrieb.
+
+## Wissenschaft und Politik am selben Tisch
+
+| Rolle | Wissenschaft | Politik |
+| --- | --- | --- |
+| Establishment | Herausgebergremium lässt eine Korrektur zu | Ausschuss setzt den Antrag zur Abstimmung an |
+| Experten | Methodenlabor prüft den Datensatz | Fachreferat benennt, wen die Regel ausschließt |
+| Aktivisten | Forschungsnetzwerk fordert offene Daten | Bürgerinitiative sammelt Einsprüche |
+| Meinungsmacher | Pressestelle wählt die Überschrift | Fraktionssprecher erklärt das Ergebnis zum Auftrag |
+| Kapital | Stiftung finanziert die Replikation | Haushaltsmehrheit gibt eine Tranche frei |
+| Betreiber | Archiv verwaltet Zugänge | IT-Dienst setzt die Regel im Portal um |
+| Ungefragte | Studienteilnehmerin verlangt Auskunft | Antragsteller möchte seinen Bescheid verstehen |
+
+Ein Forscher kann morgens einen Befund prüfen und abends für ein Gesetz werben. Beim zweiten Auftritt spricht er mit der Autorität seines Titels. Ob ihm das auch ein Mandat gibt, entscheidet die geltende Ordnung. [Die Verwaltung der Wahrheit](multi-perspektiven/wissenschaft-und-politik.md)
+
+## Wer die Folgen trägt
+
+Patientinnen, Beschäftigte, Kunden und Bürger sind benannte Betroffene. Bei der Freigabe steht vorher fest, welche Leistung ihnen zugesagt wurde, wer Einspruch erheben darf und was bei einer Fristüberschreitung ausfällt. Organisieren sie sich, können sie als Aktivisten handeln, eigene Expertise aufbauen oder einen Betreiber wechseln.
+
+Eine Mehrheit lässt sich aus einem lauten Kanal allein kaum ablesen. Ein öffentlicher Erfolg und der Zustand der versprochenen Leistung erscheinen deshalb getrennt in der Abrechnung.
+
+## Die Welt erinnert sich
+
+Ein Vorstand kann seine Empfehlung widerrufen. Der zweite Abnehmer besitzt weiterhin die alte Fassung. Der Lieferant hat Personal eingestellt. Die Betroffenen warten seit zwei Runden. Beim nächsten Zug gilt für jeden dieser Beteiligten sein eigener Stand.
+
+*Die Akte wurde berichtigt. Der Auftragnehmer bedankt sich für die historische Einordnung.*
+
+[Die Tribes](tribes/README.md) · [Machtachsen](machtachsen.md) · [Die erste Partie](erste-partie.md) · [Titelseite](../README.md)

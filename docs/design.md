@@ -1,14 +1,14 @@
-# Oberfläche
+# Oberfläche der Browserfassungen
 
-Die erste Ansicht zeigt Spielweise, Zugwahl und Machtbrett. Auf kleinen Bildschirmen lassen sich Tribe und Ort direkt an der Zugwahl einstellen. Das Brett muss für einen Zug nicht erst vollständig durchgescrollt werden.
+Im [Weltbrett](https://jdistlr.github.io/epistemic-wars/) wählst du einen Ort, verfolgst seine Felder und vergleichst den Verlauf mit und ohne Eingriff. In der [Vorschau](https://jdistlr.github.io/epistemic-wars/next/) steht eine Entscheidung vor dem vollständigen Protokoll. Ein zweiter Reiter zeigt den Vorgang, dessen Rechte dein Zug verändern kann.
 
-| Ansicht | Aufgabe |
-| --- | --- |
-| **Zugwahl** | Zeigt den Ort, die Kosten und die Folge eines Zugs, bevor er geplant wird. |
-| **Machtbrett** | Zeigt je Ort die aktuelle Regel, die führenden Tribes und geänderte Felder. |
-| **Szenenprotokoll** | Nennt Auslöser, betroffenen Ort und Folge. Die kurze Hervorhebung folgt der Einstellung für reduzierte Bewegung. |
-| **Vergleich** | Stellt zwei mögliche Endstände derselben Partie gegenüber. |
+| Aufgabe | Weltbrett | Vorschau |
+| --- | --- | --- |
+| Orientierung | Ort und führender Tribe | Ziel und fällige Entscheidung |
+| Eingriff | Zug am Ort auswählen | Vertragsweg oder Prüfung wählen |
+| Wirkung | Felder und Szenenprotokoll | Sperrgrund und verantwortlicher Zug |
+| Vergleich | Fortsetzung mit und ohne Eingriff | Beide Verträge aus derselben Lage |
 
-## Für das Animationstheater
+Für die nächste Oberfläche gilt die [Art Direction](art-direction.md). Die ausführlichen Rollenporträts und Forschungstexte sind als Lesestoff im Repository konzipiert.
 
-Budget, Übernahme, Bündnis und Widerspruch liegen als Ereignisse mit den beteiligten Orten und Akteuren vor. Eine spätere Darstellung kann sie als interaktive Szene inszenieren. Die Welt bleibt an einer Rundengrenze anhaltbar. Von diesem Stand aus kann ein anderer Zug gewählt und dieselbe Szene mit neuen Folgen gespielt werden.
+[Spielanleitung](gameplay.md) · [Titelseite](../README.md)

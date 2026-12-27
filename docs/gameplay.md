@@ -1,17 +1,28 @@
-# Erste Partie
+# Im Browser spielen
 
-Die Welt startet bereits unter Spannung. Die Wissenschaft hat eigene Prüfstellen, die Plattformen bringen Stimmen zusammen, im Konzern liegen Mittel und Personal, und die Verwaltung kann Zugänge regeln. [Spiel öffnen](https://jdistlr.github.io/epistemic-wars/)
+**Zwei Minuten Zeit?** Öffne die [kurze Vorschau](https://jdistlr.github.io/epistemic-wars/next/). Du entscheidest über einen Auftrag. Mit deiner Unterschrift legst du fest, wer später die Arbeit des Anbieters prüfen darf.
 
-| Spielweise | So greifst du ein |
-| --- | --- |
-| **Einen Tribe spielen** | Wähle einen Ort und einen Zug. Die anderen drei entscheiden eigenständig. |
-| **Beobachten** | Schau eine Runde an oder lass die Partie laufen. Pausiere und übernimm dieselbe Welt mit **Eingreifen**. |
-| **Alle Tribes steuern** | Plane pro Runde einen Zug für jede Seite, die du führen willst. Ohne Auftrag handelt der betreffende Tribe eigenständig. |
+## Vorschau 0.7 · Vier Runden
 
-Wähle am Machtbrett oder in der Zugwahl einen Schauplatz. Eine **Kampagne** erreicht auch einen zweiten Ort. Ein **finanzierter Betrieb** startet dort in der nächsten Runde, sofern die Regel am Ziel das erlaubt. Ein **Prüfbericht** hilft, ein Mandat einzufordern. Ein Mandat kann einen offenen Zugang oder eine Lizenzklausel durchsetzen.
+1. Starte als **Institutionelle**. Wähle **Schnell und exklusiv**.
+2. Öffne **Erfolgsbericht gegenprüfen**. Nur der Betreiber dürfte seine eigene Aussage prüfen. Lies die gesperrten Züge.
+3. Gehe mit **Runde zurück** zur Vergabe und wähle **Mit unabhängigem Prüfweg**. Der Start kostet eine Runde mehr. Dafür ist ein Prüftermin reserviert.
+4. Schau nach, wer den Termin genutzt hat. Erst ein eigener Beschluss berücksichtigt den Bericht. Unter **Was sich geändert hat** steht die Reihenfolge.
 
-## Schau auf die zweite Runde
+Unter **Wer kann was?** findest du die sechs Machtachsen, den Vertragsvergleich und den Wechsel zwischen Konzern und Wissenschaft. Der Wechsel des Schauplatzes beginnt eine neue Partie.
 
-Wechsle zu **Beobachten** und spiele zwei Runden. In der Startwelt beschließen die Institutionellen zuerst eine Lizenz in der Verwaltung. Dann können sie dieselbe Klausel in die Wissenschaft übernehmen. Der Betreiber bleibt auch nach dem Ortswechsel derselbe. Übernimm einen Tribe und wähle, ob du Zugang über ein Bündnis suchst oder um das Mandat für eine andere Regel kämpfst.
+## Weltbrett 0.6.2 · Sechs Runden
 
-**Runde zurück** holt den vorherigen Spielstand zurück. **Mit und ohne deinen Eingriff** vergleicht dieselbe Ausgangslage mit zwei Fortsetzungen. Die Partie umfasst sechs Runden. Der Endstand zeigt Einflussfelder, Regeln und gestartete Betriebe.
+[Öffne das Weltbrett](https://jdistlr.github.io/epistemic-wars/). Wähle **Beobachten** und lass zwei Runden laufen. Verfolge die Lizenz aus der Verwaltung in die Wissenschaft. Dann gehe eine Runde zurück, greife ein und suche ein Bündnis, das den Zugang ändert.
+
+Am Schluss siehst du, wer Felder kontrolliert, Regeln erlassen und Betriebe gestartet hat. Ein Auftrag kann trotz Bezahlung am Ziel scheitern. [So funktionieren die bisherigen sechs Felder](model.md)
+
+## Wer steuert?
+
+- **Einen Tribe spielen** gibt dir die Züge einer Seite. Die übrigen folgen ihren Strategien.
+- **Beobachten** heißt in der Vorschau **Zuschauen**. Pausiere und übernimm die laufende Partie.
+- **Alle Tribes steuern** lässt dich mehrere Züge vor einer Runde festlegen. Unbeauftragte Seiten entscheiden selbst. In der Vorschau kannst du ausdrücklich passen.
+
+Beide Browserfassungen nutzen Entzauberte, Reformer, Institutionelle und Disruptoren. Die neue Besetzung kannst du bereits [am Tisch ausprobieren](erste-partie.md).
+
+[Titelseite](../README.md) · [Technik](engineering.md)
