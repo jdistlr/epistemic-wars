@@ -1,10 +1,24 @@
-[Epistemic Wars](../README.md) / Spieltisch
+[Epistemic Wars](../README.md) / [Spielwelt](spielwelt.md) / Machtachsen
 
 # Die acht Machtachsen
 
 Der Vorstand hat unterschrieben. Das Geld ist gebunden. Die einzige Person mit einem funktionsfähigen Zugang ist seit vier Wochen in einer anderen Abteilung.
 
-**Ein Tribe erklärt, was jemand erreichen will. Eine Machtachse zeigt, worüber er in diesem Augenblick verfügen kann.** Am selben Ort können drei Seiten dieselben Daten lesen und nur eine darf sie freigeben. Die folgenden Fact Sheets beschreiben die neue Spielordnung.
+**Ein Tribe erklärt, was jemand erreichen will. Eine Machtachse zeigt, worüber er in diesem Augenblick verfügen kann.** Am selben Ort können drei Seiten dieselben Daten lesen und nur eine darf sie freigeben. Am Tisch kannst du jede dieser Befugnisse einzeln verhandeln.
+
+### Was wechselt bei einer Unterschrift?
+
+Du beauftragst einen Anbieter mit dem Betrieb eines Dienstes. Darf er auch Einsprüche gegen seine eigenen Entscheidungen prüfen?
+
+| Wer | Paket | Getrennt |
+| --- | --- | --- |
+| zahlt? | Haus A | Haus A |
+| startet? | Anbieter | Anbieter |
+| prüft? | Anbieter | Zweite Stelle |
+
+In der [Tischpartie](erste-partie.md) kostet dich die zweite Stelle eine Runde. Erst wenn die Akten übergeben sind, kann sie entscheiden.
+
+### Die acht Achsen im Detail
 
 [Wissen](#wissen) · [Prüfung](#prüfung) · [Aufmerksamkeit](#aufmerksamkeit) · [Kapital](#kapital) · [Mandat](#mandat) · [Infrastruktur](#infrastruktur) · [Netzwerke](#netzwerke) · [Zeit](#zeit)
 
@@ -96,4 +110,4 @@ Für eine Übernahme muss im Protokoll stehen, welches Recht von wem an wen ging
 
 ---
 
-[Tribes](tribes/README.md) · [Spielregeln](spielregeln.md) · [Weltbrett 0.6.2](model.md) · [Titelseite](../README.md)
+[Tribes](tribes/README.md) · [Das Spiel](gameplay.md) · [Sechs Felder im Browser](model.md)

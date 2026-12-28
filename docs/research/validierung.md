@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `04 / 05`
+[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `04 / 05`
 
 # Was wir geprüft haben
 
@@ -87,4 +87,4 @@ Für die Engine sind zusätzlich die [Gegenläufe](hypothesen.md) und die [mobil
 
 ---
 
-[Simulation Lab](README.md) · [Gegenpositionen](gegenpositionen.md) · [Titelseite](../../README.md)
+[Das Labor](README.md) · [Gegenpositionen](gegenpositionen.md) · [Titelseite](../../README.md)

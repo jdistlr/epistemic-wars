@@ -1,13 +1,15 @@
-[Epistemic Wars](../../README.md) / [Tribes](README.md) / `04 / 07`
+[Spielwelt](../spielwelt.md) / [Tribes](README.md)
 
 # Die Meinungsmacher
 
-*Die erstaunliche Karriere einer überzeugend vorgetragenen Vermutung.*
+*Eine Zeile ist noch frei. Für den Zweifel oder für den Minister.*
 
-In der ersten Fassung steht „unter den untersuchten Bedingungen“. In der zweiten steht „wirkt“. Die dritte Fassung ist ein Regierungsprogramm. Irgendwo auf diesem Weg wurde deine Arbeit sehr gut bezahlt.
+Die Forscherin sagt „bei den befragten Betrieben“. Die Redaktion hat „in der Wirtschaft“ gesetzt. Du hast vier Minuten bis zum Versand und zwei Redaktionen, die deinen Text übernehmen.
+
+Die Forscherin bietet dir die Rohdaten an. Dafür will sie vorab die Überschrift sehen. Wer hätte nach diesem Handel das letzte Wort?
 
 > **Dein Ziel**  
-> Zwei voneinander unabhängige Entscheidungsstellen übernehmen deine konkrete Darstellung.
+> Bring zwei unabhängig entscheidende Stellen dazu, deine Fassung in ihren Beschlüssen zu verwenden.
 
 ## Dein erster Zug
 
@@ -16,7 +18,8 @@ Veröffentliche eine zitierbare Fassung. Entscheide, ob die Einschränkung bis i
 **Was du in der Hand hast**  
 Ein Publikum, ein Veröffentlichungsfenster und Zugang zu mindestens einer Quelle. Deine stärksten Hebel sind Aufmerksamkeit, Netzwerke und Wissen.
 
-### Am Verhandlungstisch
+<details>
+<summary><strong>Angebot und Gegenwehr</strong></summary>
 
 **Dein Angebot**  
 Biete den Experten Reichweite an. Verhandle, ob sie den Wortlaut prüfen können und wer eine Korrektur zustellt.
@@ -24,9 +27,7 @@ Biete den Experten Reichweite an. Verhandle, ob sie den Wortlaut prüfen können
 **Gegenzug**  
 Ein Originaldokument kann deine Verkürzung offenlegen. Zwei Standorte mit demselben Freigabegremium zählen nur einmal.
 
-### Woran du den Erfolg erkennst
-
-Zwei unabhängige Beschlüsse führen dieselbe von dir verbreitete Fassung an. Bloße Aufrufe zählen separat.
+</details>
 
 <details>
 <summary><strong>Wenn die Rollen wechseln</strong></summary>
@@ -35,8 +36,9 @@ Eine Parteisprecherin kann aus einem Pilotprojekt eine nationale Aufgabe machen.
 
 </details>
 
-> Die Richtigstellung erreichte 438 Personen. Die ursprüngliche Meldung wurde soeben für einen Medienpreis nominiert.
+**Erfolg im Spiel**  
+Zwei unabhängige Beschlüsse führen dieselbe von dir verbreitete Fassung an. Bloße Aufrufe zählen separat.
 
 ---
 
-[Alle Tribes](README.md) · [Das Kapital](kapital.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

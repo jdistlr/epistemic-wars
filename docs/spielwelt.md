@@ -1,76 +1,82 @@
-[Epistemic Wars](../README.md) / Spielwelt
+[Epistemic Wars](../README.md) / Die Spielwelt
 
-# Die Spielwelt
+# Die Sitzordnung
 
-> Das Unternehmen beschäftigt seit acht Jahren eine kleine Gruppe von Leuten, die vorhergesagt haben, was jetzt eingetreten ist. Zur Aufklärung der Frage, wie es dazu kommen konnte, wurde externe Unterstützung beauftragt.
+![Sechs Personen verhandeln über den Betrieb. Unter dem Tisch hält eine siebte ihren Bescheid und den gezogenen Stecker.](visuals/sitzordnung.webp)
 
-## Wer darf aus einem Befund eine Regel machen?
+*Die Sitzung war beschlussfähig. Der Rechner lief noch zwölf Minuten auf Akku.*
 
-**Wissenschaft**  
-Im Forschungsverbund reicht eine Nachwuchsgruppe einen Gegenbefund ein. Die Zeitschrift bittet um zusätzliche Daten. Inzwischen übernimmt ein Förderprogramm die ältere Fassung als Auswahlkriterium. Eine sachlich richtige Korrektur könnte erst eintreffen, wenn sämtliche Mittel vergeben sind.
+Ein **Tribe** ist eine Rolle im Machtkampf. Dieselbe Professorin kann morgens eine Messreihe prüfen, mittags eine Stelle vergeben und abends im Fernsehen die Welt erklären. Drei Rollen, eine Person.
 
-**Politik**  
-Im Parlament hat die Ministerin eine Mehrheit für einen Modellversuch. Ihre Fraktion kündigt den flächendeckenden Einsatz an. Die Opposition beantragt die Herausgabe der Gutachten und zitiert auf der Pressekonferenz ausgerechnet die Passage, die ihre eigene frühere Empfehlung entkräftet. Der Haushaltsausschuss hat noch keinen Euro bewilligt.
+## Von links nach rechts
 
-**Konzern**  
-Im Konzern entwickelt ein bereichsübergreifendes Team eine Alternative zum laufenden Transformationsprogramm. Die Technik funktioniert im Pilotbereich. Der Konzern macht die Initiative zum Aushängeschild. Über das Personal des Teams entscheidet künftig das Programm, das es herausgefordert hat.
+**Die Aktivisten** haben fünf Beschwerden aus vier Abteilungen gesammelt. Jetzt will die Leitung mit ihnen verhandeln. Eine Person darf mitkommen.
 
-Überall steht eine ähnliche Wahl an. Wer heute die angebotenen Mittel annimmt, überlässt womöglich einem anderen die Entscheidung über den nächsten Versuch.
+**Das Establishment** hat die Einladung verschickt. Wer die Bewegung überleben will, bietet ihr ein eigenes Referat an.
 
-## Was auf dem Brett liegt
+**Die Experten** wissen, an welcher Stelle die schöne Kurve aufhört, etwas zu beweisen. Diesmal stammt die Kurve aus dem eigenen Haus.
 
-An einem **Schauplatz** dürfen bestimmte Menschen über eine Sache entscheiden. Ein Labor, eine Redaktion, ein Vorstand oder eine Behörde kann jeweils mehrere Rollen beherbergen. Zwei Abteilungen mit eigenen Budgets können getrennte Schauplätze sein. Zwei Logos mit demselben Freigaberecht zählen als eine Entscheidungsstelle.
+**Die Meinungsmacher** übertragen die Sitzung live. Der Satz, der morgen alle beschäftigt, fällt in der Pause.
 
-Ein **Tribe** verfolgt ein Interesse. Wer eine Plattform betreibt, kann morgen um ein Mandat kämpfen. Wer bisher eine Kampagne geführt hat, kann nach deren Erfolg Arbeitgeber seiner früheren Mitstreiter werden.
+**Das Kapital** bezahlt die Untersuchung und hält eine Beteiligung am einzigen Konkurrenten. Von einem ergebnisoffenen Verfahren hätte hier tatsächlich jemand etwas.
 
-Eine **Machtachse** zeigt, was eine Seite gerade tun kann. Eine Bewilligung bindet Geld. Sie verschafft der Empfängerin weder Personal, das erst angeworben werden muss, noch den Zugang zum Archiv.
+**Die Betreiber** garantieren, dass man sie jederzeit ersetzen kann. Für die Übergabe braucht man ihren Schlüssel.
 
-Ein **Befund** trägt eine Quelle und einen Geltungsbereich. Eine **Behauptung** hat einen Wortlaut und Empfänger. Ein **Beschluss** hat einen Urheber, eine Frist und ein Ziel. Erst wenn jemand die beschlossene Arbeit ausführt, verändert sich der Betrieb.
+**Die Ungefragten** sitzen eine Etage tiefer. Sie können der Bewegung die Quittung überlassen oder damit ihren eigenen Fall retten. Gerade hat jemand bemerkt, dass sie fehlen.
 
-## Wissenschaft und Politik am selben Tisch
+[Welche Rolle würdest du spielen?](tribes/README.md)
 
-**[Establishment](tribes/establishment.md)**  
-*Wissenschaft* · Herausgebergremium lässt eine Korrektur zu  
-*Politik* · Ausschuss setzt den Antrag zur Abstimmung an
+## Die acht Machtachsen
 
-**[Experten](tribes/experten.md)**  
-*Wissenschaft* · Methodenlabor prüft den Datensatz  
-*Politik* · Fachreferat benennt, wen die Regel ausschließt
+Deine Rolle gibt dir ein Ziel. Die Machtachsen verraten, **wen du für deinen nächsten Zug brauchst**.
 
-**[Aktivisten](tribes/aktivisten.md)**  
-*Wissenschaft* · Forschungsnetzwerk fordert offene Daten  
-*Politik* · Bürgerinitiative sammelt Einsprüche
+**Wissen und Prüfung**  
+Du hast die Originale. Wer darf sie begutachten, und wessen Urteil muss der Ausschuss überhaupt anhören?
 
-**[Meinungsmacher](tribes/meinungsmacher.md)**  
-*Wissenschaft* · Pressestelle wählt die Überschrift  
-*Politik* · Fraktionssprecher erklärt das Ergebnis zum Auftrag
+**Aufmerksamkeit und Netzwerke**  
+Du kommst in die Abendnachrichten. Kommst du auch in die Sitzung am Morgen danach?
 
-**[Kapital](tribes/kapital.md)**  
-*Wissenschaft* · Stiftung finanziert die Replikation  
-*Politik* · Haushaltsmehrheit gibt eine Tranche frei
+**Mandat und Kapital**  
+Du darfst unterschreiben. Wer hat das Geld gerade für drei Jahre gebunden?
 
-**[Betreiber](tribes/betreiber.md)**  
-*Wissenschaft* · Archiv verwaltet Zugänge  
-*Politik* · IT-Dienst setzt die Regel im Portal um
+**Infrastruktur und Zeit**  
+Du kannst die neue Regel am Montag in Betrieb nehmen. Jemand hat die Anhörung auf Dienstag gelegt.
 
-**[Ungefragte](tribes/ungefragte.md)**  
-*Wissenschaft* · Studienteilnehmerin verlangt Auskunft  
-*Politik* · Antragsteller möchte seinen Bescheid verstehen
+[Für jede Machtachse einen Gegenzug finden](machtachsen.md)
 
-Ein Forscher kann morgens einen Befund prüfen und abends für ein Gesetz werben. Beim zweiten Auftritt spricht er mit der Autorität seines Titels. Ob ihm das auch ein Mandat gibt, entscheidet die geltende Ordnung. [Die Verwaltung der Wahrheit](multi-perspektiven/wissenschaft-und-politik.md)
+## Wem gehört die Reform?
 
-## Wer die Folgen trägt
+In drei fiktiven Verhandlungen bekommt eine Reform endlich eine Chance. Wer entscheidet, was von der ursprünglichen Idee übrig bleibt?
 
-Patientinnen, Beschäftigte, Kunden und Bürger sind benannte Betroffene. Bei der Freigabe steht vorher fest, welche Leistung ihnen zugesagt wurde, wer Einspruch erheben darf und was bei einer Fristüberschreitung ausfällt. Organisieren sie sich, können sie als Aktivisten handeln, eigene Expertise aufbauen oder einen Betreiber wechseln.
+<details>
+<summary><strong>Forschung</strong> · Das Fachgremium öffnet sein Archiv</summary>
 
-Eine Mehrheit lässt sich aus einem lauten Kanal allein kaum ablesen. Ein öffentlicher Erfolg und der Zustand der versprochenen Leistung erscheinen deshalb getrennt in der Abrechnung.
+Eine Nachwuchsgruppe darf die Messungen wiederholen. Wer anschließend über die Veröffentlichung des Ergebnisses entscheidet, steht auf der letzten Seite der Vereinbarung. Es ist das Gremium, das die erste Studie ausgezeichnet hat.
 
-## Die Welt erinnert sich
+Eine zweite Redaktion wäre unabhängiger. Ihr nächster freier Termin liegt hinter der Förderfrist. Wartest du?
 
-Ein Vorstand kann seine Empfehlung widerrufen. Der zweite Abnehmer besitzt weiterhin die alte Fassung. Der Lieferant hat Personal eingestellt. Die Betroffenen warten seit zwei Runden. Beim nächsten Zug gilt für jeden dieser Beteiligten sein eigener Stand.
+</details>
 
-*Die Akte wurde berichtigt. Der Auftragnehmer bedankt sich für die historische Einordnung.*
+<details>
+<summary><strong>Politik</strong> · Aus dem Modellversuch wird ein Versprechen</summary>
+
+Die Ministerin hat eine Mehrheit für einen Versuch. Ihre Fraktion kündigt die Einführung im ganzen Land an. Die Opposition besitzt ein Gutachten, das diese Zusage infrage stellt. Auf Seite vier steht, wer das Verfahren in der letzten Legislaturperiode empfohlen hat.
+
+Du führst die Opposition. Veröffentlichst du das ganze Gutachten?
+
+</details>
+
+<details>
+<summary><strong>Konzern</strong> · Der Vorstand bewilligt die Revolution</summary>
+
+Ein kleines Team hat eine Alternative zum laufenden Transformationsprogramm entwickelt. Der Vorstand bietet zwölf feste Stellen an. Über die Besetzung entscheidet das Programm, das die Gruppe ablösen wollte.
+
+Lehnst du ab, gehen zwei deiner besten Leute zurück in die Linie. Wen würdest du vor der Unterschrift anrufen?
+
+</details>
+
+[Alle acht Perspektiven und ihre realen Vorbilder](multi-perspektiven/README.md)
 
 ---
 
-[Die Tribes](tribes/README.md) · [Machtachsen](machtachsen.md) · [Die erste Partie](erste-partie.md) · [Titelseite](../README.md)
+**[Zur ersten Partie](gameplay.md)** · Die vier ursprünglichen Tribes spielen im Browser. Die sechs Kernrollen und den siebten Platz auf Probe kannst du am Tisch übernehmen.

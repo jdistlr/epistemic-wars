@@ -1,12 +1,14 @@
-[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `05 / 05`
+[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `05 / 05`
 
 # Quellenregister
 
-**Redaktionsstand 28. Dezember 2026** · [Vollständige Linkliste auf der Titelseite](../../README.md#quellen-und-gegenpositionen)
+**Redaktionsstand 28. Dezember 2026**
 
 Die folgenden Einträge ordnen Originalarbeiten, Gegenprüfungen, Meldungen und Diskussionsbeiträge nach der Frage, für die sie herangezogen wurden. Mehrere Zugänge zu einem Text zählen als eine Quelle. Die Links führen teils zu laufend aktualisierten Seiten. Die Zahlen der Auditwelle gehören zum Abruf vom 27. Dezember.
 
 [Datierte Forschungsnotiz mit Berechnungen](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/auditwelle.md) · [Frühere Quellenfassungen und AKUMA-Prüfsumme](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/sources.md)
+
+[Macht](#macht-und-organisation) · [Forschung](#forschung-unter-beobachtung) · [Klima](#sprache-und-klimaforschung) · [Unternehmen](#unternehmen-und-teilhabe) · [Simulation](#simulation)
 
 ## Macht und Organisation
 
@@ -205,4 +207,4 @@ PROV-DM beschreibt Herkunft und Ableitungen. Die National Academies unterscheide
 
 ---
 
-[Simulation Lab](README.md) · [Gegenpositionen](gegenpositionen.md) · [Multi-Perspektiven](../multi-perspektiven/README.md)
+[Das Labor](README.md) · [Gegenpositionen](gegenpositionen.md) · [Multi-Perspektiven](../multi-perspektiven/README.md)

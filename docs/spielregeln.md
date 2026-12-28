@@ -1,8 +1,8 @@
-[Epistemic Wars](../README.md) / Spieltisch
+[Epistemic Wars](../README.md) / [Das Spiel](gameplay.md) / Tischregeln
 
-# Die Spielregeln
+# Freie Verhandlungen
 
-*Entwurf für den Spieltisch. Die beiden Browserfassungen haben eine [eigene Anleitung](gameplay.md).*
+Für eigene Partien am Tisch. Wenn du zum ersten Mal spielst, kannst du gleich [einen Vertrag wählen](erste-partie.md).
 
 Du gewinnst, wenn du dein angekündigtes Ziel bis zum Ende erreichst. Mehrere Seiten können gewinnen. Vor der ersten Runde muss jede Seite sagen können, an welchem sichtbaren Ereignis sich ihr Erfolg entscheidet.
 

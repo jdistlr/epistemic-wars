@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Multi-Perspektiven](README.md) / `03 / 08`
+[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `03 / 08`
 
 # Die Erbengemeinschaft der Zukunft
 

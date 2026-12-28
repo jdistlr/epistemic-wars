@@ -1,96 +1,97 @@
-[Epistemic Wars](../README.md) / Spielauswahl
+[Epistemic Wars](../README.md) / Das Spiel
 
-# Was willst du ausprobieren?
+# Dein erster Zug
 
-**[Einem Machtwechsel zusehen](https://jdistlr.github.io/epistemic-wars/)**  
-Weltbrett · Sechs Runden · [Erste Züge](#weltbrett)
+**[Weltbrett im Browser öffnen](https://jdistlr.github.io/epistemic-wars/)**
 
-**[Die Folgen einer Unterschrift vergleichen](https://jdistlr.github.io/epistemic-wars/next/)**  
-Vorschau · Vier Runden · [Vertragswahl](#entscheidungstisch)
+Wähle **Beobachten** und zweimal **Eine Runde ansehen**. Verfolge die Lizenz, die von der Verwaltung in die Wissenschaft wandert.
 
-**[Mit den sieben Rollen verhandeln](erste-partie.md)**  
-Tischpartie · Drei Runden · [Vorbereitung](#die-zweite-unterschrift)
+Übernimm jetzt die Seite, die den Beschluss gefasst hat. **Was passiert, wenn du ihn eine Runde lang aufhältst?**
 
-Wenn du zum ersten Mal hier bist, öffne das **Weltbrett**. Wähle **Beobachten** und zweimal **Eine Runde ansehen**. Die Verwaltung hat gerade der Wissenschaft eine Lizenz verpasst. Wer hat sie darum gebeten?
-
-## Wer steuert?
-
-**Beobachten und eingreifen**  
-Lass die vier Tribes mit **Abspielen** selbst ziehen oder sieh dir einzelne Runden an. Mit **Eingreifen** übernimmst du eine Seite im laufenden Spiel. In der Vorschau heißt der Einstieg **Zuschauen**.
-
-**Einen Tribe spielen**  
-Du entscheidest für deine Seite. Drei andere verfolgen ihre eigenen Interessen. Auf dem Weltbrett bestätigst du mit **Runde spielen**. In der Vorschau führt die Wahl eines Zuges die Runde sofort aus.
-
-**Alle Tribes steuern**  
-Wechsle die Rolle, während du die Runde planst. Du kannst ein Bündnis verabreden und für die Gegenseite schon die Antwort planen. Rollen ohne Auftrag entscheiden selbst. In der Vorschau kannst du eine Rolle ausdrücklich **Passen** lassen.
-
-## Weltbrett
-
-`0.6.2` · [Im Browser öffnen](https://jdistlr.github.io/epistemic-wars/)
-
-Wissenschaft, Plattformen, Konzern und Verwaltung teilen sich eine Welt. Eine Lizenz kann den Ort wechseln, ein Bündnis den Zugang zu Originalen öffnen und ein Gegenruf ausgerechnet die Geschichte des Gegners verbreiten.
-
-### Kannst du die Lizenz aufhalten?
-
-1. Schau dir die ersten beiden Runden an. Lies unter **Was sich verschoben hat**, woher die Lizenz kommt.
-2. Wähle **Runde zurück** und **Eingreifen**. Übernimm die **Institutionellen**. Wähle als Schauplatz **Wissenschaft** und dann **Thema auf die Bühne bringen**.
-3. Öffne vor dem Ausspielen **Mit und ohne deinen Eingriff** und wähle **Enden vergleichen**. Prüfe, welche Regeln nach sechs Runden gelten und wer den Betrieb führt.
-4. Spiele die Runde. Unter **Erzählungen und Bündnisse** siehst du, wer zusammenarbeitet. Das **Rundenprotokoll** zeigt, was tatsächlich ausgeführt wurde.
+1. Tippe auf **Runde zurück**, dann auf **Eingreifen**.
+2. Wähle **Institutionelle** und als Schauplatz **Wissenschaft**. Nimm **Thema auf die Bühne bringen**.
+3. Öffne vor dem Ausspielen **Mit und ohne deinen Eingriff**. Tippe auf **Enden vergleichen**.
 
 <details>
-<summary><strong>Was verändert dieser Zug?</strong></summary>
+<summary><strong>Auflösung</strong> · Wer hat durch den Aufschub gewonnen?</summary>
 
-Im Vergleich ab Runde zwei übernehmen die Institutionellen die Lizenz erst später. Am Ende gilt sie in beiden Verläufen. Trotzdem kontrollieren die Institutionellen nach deinem Eingriff acht statt sechs Felder. Die Entzauberten fallen von neun auf sechs, die Reformer steigen von drei auf vier. Die Zahl der laufenden Betriebe bleibt für jede Seite gleich.
+Die Lizenz kommt später. Am Ende gilt sie in beiden Partien. So viele Felder kontrolliert jeder Tribe nach sechs Runden ohne und mit deinem Eingriff.
 
-Das ist das Ergebnis dieser konkreten Zugfolge im Weltbrett 0.6.2. Nach deinem einen Eingriff ziehen die vier Seiten wieder selbstständig.
+| Tribe | Ohne | Mit |
+| --- | ---: | ---: |
+| Institutionelle | 6 | 8 |
+| Entzauberte | 9 | 6 |
+| Reformer | 3 | 4 |
+| Disruptoren | 6 | 6 |
+
+Die Zahl der laufenden Betriebe bleibt für jede Seite gleich. Das sind Spielwerte für diesen einen Vergleich im Weltbrett 0.6.2. Nach dem Eingriff ziehen alle vier Tribes selbstständig weiter.
 
 </details>
 
-[Die sechs Machtfelder und ihre Regeln](model.md)
+## Wer steuert?
 
-## Entscheidungstisch
+**Zuschauen und eingreifen**  
+Mit **Abspielen** läuft die Partie von selbst. Du kannst pausieren und eine Seite übernehmen.
 
-`0.7` · [Vorschau öffnen](https://jdistlr.github.io/epistemic-wars/next/)
+**Einen Tribe spielen**  
+Du triffst die Entscheidungen einer Seite. Die anderen drei verfolgen ihre eigenen Interessen.
 
-Ein Anbieter legt seine eigene Erfolgsbilanz vor. Der schnellste Vertrag macht ihn zum einzigen zugelassenen Prüfer dieser Bilanz.
+**Alle Tribes steuern**  
+Wechsle die Rolle, während du die Runde planst. Seiten, denen du keinen Zug vorgibst, entscheiden selbst.
 
-### Was kostet ein unabhängiges Urteil?
+## Was möchtest du spielen?
 
-Öffne vor der Vergabe unter **Wer kann was?** den Punkt **Verträge im Gegenlauf vergleichen**. Wähle **Zwei Varianten durchspielen**. Beide starten am selben Punkt. Achte darauf, ob der Betrieb läuft und ob ein unabhängiger Bericht in die Entscheidung eingeht.
+### Weltbrett
 
-Für die eigene Partie startest du als **Institutionelle**. Wähle **Schnell und exklusiv**. Geh mit **Runde zurück** zur Vergabe und wähle **Mit unabhängigem Prüfweg**. Lies unter **Was sich geändert hat**, wer den freien Termin genutzt hat. Ein Bericht kann vorliegen, ohne im Beschluss aufzutauchen.
+**[Macht verschieben](https://jdistlr.github.io/epistemic-wars/)** · Sechs Runden
 
-### Zwei Schauplätze
+Wissenschaft, Plattformen, Konzern und Verwaltung teilen sich eine Welt. Handle ein Bündnis aus oder sichere dir ein Mandat. Unter **Erzählungen und Bündnisse** siehst du die Partner. Bestätige mit **Runde spielen**. Das **Rundenprotokoll** zeigt, was tatsächlich geschah.
 
-**Konzerntransformation**  
-Drei Pilotwerke melden weniger Fehlalarme. Der Anbieter schreibt von sechs. Unter **Aussage und Beleg ansehen** kannst du beide Fassungen vergleichen.
+Am Ende zählt das Spiel getrennt, wer Felder kontrolliert, Regeln erlassen und Betriebe gestartet hat. [Die sechs Machtfelder](model.md)
 
-**Wissenschaft und Förderung**  
-Zwei Labore liefern Messreihen. Vier sollen umstellen. Die Gegenprüfung kostet hier mehr, die Vergabefrist ist länger.
+### Entscheidungstisch
 
-Unter **Tribe, Spielweise und Schauplatz** wechselst du zwischen den Fällen. Der Wechsel des Schauplatzes beginnt eine neue Partie.
+**[Zwei Verträge vergleichen](https://jdistlr.github.io/epistemic-wars/next/)** · Vier Runden
+
+Der schnellste Anbieter möchte seine eigene Erfolgsbilanz prüfen. Öffne unter **Wer kann was?** den Punkt **Verträge im Gegenlauf vergleichen** und wähle **Zwei Varianten durchspielen**. Läuft der Betrieb? Hat ein unabhängiger Bericht die Entscheidung erreicht?
+
+<details>
+<summary>Selbst unterschreiben oder den Schauplatz wechseln</summary>
+
+Starte als **Institutionelle**. Wähle **Schnell und exklusiv**. Geh mit **Runde zurück** zur Vergabe und wähle **Mit unabhängigem Prüfweg**. Lies unter **Was sich geändert hat**, wer den freien Termin genutzt hat.
+
+**Konzerntransformation** · Drei Pilotwerke melden weniger Fehlalarme. Der Anbieter schreibt von sechs. Unter **Aussage und Beleg ansehen** findest du beide Fassungen.
+
+**Wissenschaft und Förderung** · Zwei Labore liefern Messreihen. Vier sollen umstellen. Die Prüfung kostet mehr, die Vergabefrist ist länger.
+
+Unter **Tribe, Spielweise und Schauplatz** wechselst du zwischen den Fällen. Der Schauplatzwechsel startet eine neue Partie. Im Einzelspiel löst jeder Zug die Runde sofort aus. Wenn du alle steuerst, kannst du für einzelne Seiten **Passen** wählen.
+
+</details>
+
+### Die zweite Unterschrift
+
+**[Am Tisch verhandeln](erste-partie.md)** · Drei Runden
+
+Eine Bewerberin hat ihren vollständigen Antrag auf Papier eingereicht. Das System sortiert ihn aus. Wer bearbeitet ihre Beschwerde?
+
+Sechs Kernrollen und die Ungefragten auf Probe. Spiele allein oder verteile die Rollen. Die erste Partie führt dich durch die Entscheidung. Für eigene Verhandlungen gibt es die [Spielregeln](spielregeln.md).
 
 ## Die vier Tribes im Browser
 
-Die folgenden Ziele gelten für die Vorschau. Auf dem Weltbrett zeigen die drei getrennten Ergebnisse, wie weit jede Seite gekommen ist.
+<details>
+<summary>Was will jede Seite erreichen?</summary>
 
-- **Entzauberte** gewinnen, wenn die zuständige Stelle öffentlich auf ihren Einwand antwortet.
-- **Reformer** brauchen einen unabhängigen Bericht, auf den sich die Entscheidung tatsächlich beruft.
-- **Institutionelle** müssen den Betrieb bis zum Ende der vierten Runde in Gang bringen.
+Beide Browserfassungen nutzen die ursprünglichen vier Tribes. Diese Ziele gelten für die Vorschau 0.7.
+
+- **Entzauberte** wollen eine öffentliche Antwort auf ihren Einwand.
+- **Reformer** brauchen einen unabhängigen Bericht, auf den sich die Entscheidung beruft.
+- **Institutionelle** müssen den Betrieb bis Ende der vierten Runde in Gang bringen.
 - **Disruptoren** wollen den Betrieb unter eigener Leitung starten.
 
-In dieser Vorschau gibt es nur einen Anbieter. Deshalb gewinnen oder verlieren die letzten beiden Seiten gemeinsam. Die [Auswertung von 408 Zugfolgen](research/validierung.md) erklärt, weshalb wir am Spieltisch neue Rollen ausprobieren.
+In der Vorschau gibt es nur einen Anbieter. Deshalb gewinnen oder verlieren die letzten beiden Seiten gemeinsam. [Wie wir das entdeckt haben](research/validierung.md)
 
-## Die zweite Unterschrift
-
-*Papier und Stift · Drei Münzen · Drei Runden*
-
-Eine Bewerberin hat ihren vollständigen Antrag auf Papier eingereicht. Der neue Dienst sortiert ihn aus. Wer bearbeitet ihre Beschwerde?
-
-Du kannst die sechs Kernrollen und die Ungefragten selbst führen, einzelne Plätze besetzen oder dem vorgegebenen Verlauf folgen. Spiele denselben Abend zweimal. Ändere nur, wer über den Einspruch entscheidet. Prüfe am Ende, wer den zweiten Auftrag erhält und ob die Bewerbung noch rechtzeitig in der Auswahl landet.
-
-**[Tischpartie aufbauen](erste-partie.md)** · [Spielregeln](spielregeln.md) · [Rollenkarten](tribes/README.md) · [Acht Machtachsen](machtachsen.md)
+</details>
 
 ---
 
-[Spielwelt](spielwelt.md) · [Versuche für den Spieltisch](research/README.md) · [Technik](engineering.md)
+[Die Spielwelt](spielwelt.md) · [Das Labor](research/README.md)

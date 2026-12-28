@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `01 / 05`
+[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `01 / 05`
 
 # Die Korrektur von gestern
 

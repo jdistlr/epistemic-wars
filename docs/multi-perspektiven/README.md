@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / Multi-Perspektiven
+[Epistemic Wars](../../README.md) / [Spielwelt](../spielwelt.md) / Perspektiven
 
 # Multi-Perspektiven
 
@@ -42,4 +42,4 @@ Ein Fall darf eine Frage liefern, ohne eine eigene Regel zu bekommen. Eine neue 
 
 ---
 
-[Spielwelt](../spielwelt.md) · [Simulation Lab](../research/README.md) · [Titelseite](../../README.md)
+[Spielwelt](../spielwelt.md) · [Das Labor](../research/README.md) · [Titelseite](../../README.md)

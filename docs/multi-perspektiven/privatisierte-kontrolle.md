@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Multi-Perspektiven](README.md) / `07 / 08`
+[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `07 / 08`
 
 # Die Privatisierung der Überprüfung
 

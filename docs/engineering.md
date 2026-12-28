@@ -4,6 +4,8 @@
 
 The repository serves two static games. The six core roles and the additional participant perspective are a [design specification](spielregeln.md) with a [paper playtest](erste-partie.md).
 
+[Browser interface](design.md) · [Art direction](art-direction.md) · [Evidence model](epistemic-dynamics/README.md)
+
 ## Run locally
 
 ```sh
@@ -40,4 +42,4 @@ Model competing reviews as separate jobs. A resubmission must identify shared ev
 
 ---
 
-[Design history](https://github.com/jdistlr/epistemic-wars/tree/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics) · [Simulation Lab](research/README.md) · [Repository](../README.md)
+[Design history](https://github.com/jdistlr/epistemic-wars/tree/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics) · [Research](research/README.md) · [Repository](../README.md)

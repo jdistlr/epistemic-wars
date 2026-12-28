@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Multi-Perspektiven](README.md) / `02 / 08`
+[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `02 / 08`
 
 # Die akademische Realität
 

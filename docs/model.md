@@ -1,4 +1,4 @@
-[Epistemic Wars](../README.md) / Browser
+[Epistemic Wars](../README.md) / [Das Spiel](gameplay.md) / Weltbrett
 
 # Das Weltbrett und seine Grenzen
 

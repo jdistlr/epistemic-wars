@@ -1,13 +1,15 @@
-[Epistemic Wars](../../README.md) / [Tribes](README.md) / `06 / 07`
+[Spielwelt](../spielwelt.md) / [Tribes](README.md)
 
 # Die Betreiber
 
-*Die Macht derjenigen, die wissen, wo der Ausschalter ist.*
+*Dein Kunde kann jederzeit kündigen.*
 
-Alle sechs Ausschüsse haben die Öffnung des Archivs befürwortet. Ihr habt den Schlüssel. Seit Dienstag benötigt ihr für die Wiederherstellung allerdings die Zustimmung eines Dienstleisters, den vor drei Jahren jemand eingespart hat.
+Der Kunde hat den Vertrag beendet. Um seine Akten abzuholen, braucht er noch einmal deine Hilfe. Die letzte Kollegin, die das alte Format lesen konnte, arbeitet inzwischen beim Kunden.
+
+Du kannst ihr den Zugang zurückgeben. Damit hätte sie alles, was sie braucht, um deine anderen Kunden gleich mit umzuziehen.
 
 > **Dein Ziel**  
-> Zwei eigenständig entscheidende Stellen setzen dein Verfahren tatsächlich ein.
+> Bring zwei unabhängig entscheidende Stellen dazu, dein Verfahren tatsächlich einzusetzen.
 
 ## Dein erster Zug
 
@@ -16,7 +18,8 @@ Biete zwei unterscheidbare Verträge an. Ein schneller Start kann die Prüfung a
 **Was du in der Hand hast**  
 Ein einsatzfähiger Dienst, ein erster Zugang und eine begrenzte Zahl von Arbeitsplätzen oder Anschlüssen. Deine stärksten Hebel sind Infrastruktur, Wissen und Netzwerke.
 
-### Am Verhandlungstisch
+<details>
+<summary><strong>Angebot und Gegenwehr</strong></summary>
 
 **Dein Angebot**  
 Tausche einen günstigen Einstieg gegen die Übernahme deines Standards an einem weiteren Ort.
@@ -24,9 +27,7 @@ Tausche einen günstigen Einstieg gegen die Übernahme deines Standards an einem
 **Gegenzug**  
 Eine funktionsfähige Alternative und ein erprobter Datenexport erlauben dem ersten Kunden den Wechsel.
 
-### Woran du den Erfolg erkennst
-
-Zwei getrennte Mandate haben zu zwei aktiven Einsätzen geführt. Ein unterschriebener Vertrag allein genügt nicht.
+</details>
 
 <details>
 <summary><strong>Wenn die Rollen wechseln</strong></summary>
@@ -35,8 +36,9 @@ Ein Archivbetreiber kann seinen Datenbestand vor Überlastung schützen und dami
 
 </details>
 
-> Der freie Zugang zur Wissenschaft ist im institutionellen Tarif enthalten.
+**Erfolg im Spiel**  
+Zwei getrennte Mandate haben zu zwei aktiven Einsätzen geführt. Ein unterschriebener Vertrag allein genügt nicht.
 
 ---
 
-[Alle Tribes](README.md) · [Die Ungefragten](ungefragte.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

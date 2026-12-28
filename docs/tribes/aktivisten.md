@@ -1,32 +1,33 @@
-[Epistemic Wars](../../README.md) / [Tribes](README.md) / `03 / 07`
+[Spielwelt](../spielwelt.md) / [Tribes](README.md)
 
 # Die Aktivisten
 
-*Die gesellschaftliche Zumutung, eine Sache tatsächlich ändern zu wollen.*
+*Ihr wolltet einen Platz am Tisch. Jetzt ist einer frei.*
 
-Ihr wart fünf Leute aus vier Abteilungen, die denselben Fehler für ein lokales Versehen hielten. Dann habt ihr euch zufällig kennengelernt. Seitdem gibt es für die Leitung ein bereichsübergreifendes Problem.
+Ihr wart fünf Leute aus vier Abteilungen, die denselben Fehler für ein lokales Versehen hielten. Dann habt ihr euch kennengelernt. Seitdem nennt die Leitung euch eine Interessengruppe.
 
-> **Dein Ziel**  
-> Eine zuvor gesperrte Handlung für die Betroffenen tatsächlich nutzbar machen.
+Eurer Sprecherin wird die Leitung der Beschwerdestelle angeboten. Sie könnte morgen den ersten Fall lösen. Die Liste der übrigen Fälle darf sie ab dann mit euch nicht mehr besprechen.
 
-## Dein erster Zug
+> **Euer Ziel**  
+> Erreicht, dass Betroffene eine bislang gesperrte Möglichkeit tatsächlich nutzen können.
+
+## Euer erster Zug
 
 Sammelt zwei konkrete Fälle und benennt die Regel, an der beide scheitern. Fordert einen überprüfbaren Ersatz.
 
-**Was du in der Hand hast**  
-Ein Verteiler, eine gemeinsame Forderung und freiwillige Mitarbeit, die jederzeit enden kann. Deine stärksten Hebel sind Netzwerke, Aufmerksamkeit und Zeit.
+**Was ihr in der Hand habt**  
+Ein Verteiler, eine gemeinsame Forderung und freiwillige Mitarbeit, die jederzeit enden kann. Eure stärksten Hebel sind Netzwerke, Aufmerksamkeit und Zeit.
 
-### Am Verhandlungstisch
+<details>
+<summary><strong>Angebot und Gegenwehr</strong></summary>
 
-**Dein Angebot**  
+**Euer Angebot**  
 Tauscht die Unterstützung einer Einführung gegen ein wirksames Einspruchsrecht für alle.
 
 **Gegenzug**  
 Das Establishment kann eure Sprecherin berufen und die übrige Gruppe ausschließen. Eine Gegenprüfung kann eure Diagnose entkräften.
 
-### Woran du den Erfolg erkennst
-
-Mindestens eine bislang ausgeschlossene Person konnte das neu erstrittene Recht erfolgreich ausüben.
+</details>
 
 <details>
 <summary><strong>Wenn die Rollen wechseln</strong></summary>
@@ -35,8 +36,9 @@ Im Labor kämpft ihr um die Freigabe negativer Ergebnisse. Im Unternehmen um die
 
 </details>
 
-> Die Bewegung erhielt einen Sitz am Tisch. Der Tisch tagt während ihrer Arbeitszeit.
+**Erfolg im Spiel**  
+Mindestens eine bislang ausgeschlossene Person konnte das neu erstrittene Recht erfolgreich ausüben.
 
 ---
 
-[Alle Tribes](README.md) · [Die Meinungsmacher](meinungsmacher.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

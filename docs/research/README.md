@@ -1,27 +1,37 @@
-[Epistemic Wars](../../README.md) / Simulation Lab
+[Epistemic Wars](../../README.md) / Das Labor
 
-# Simulation Lab
+# Was hält einer Gegenprobe stand?
 
-*Ein Modell, das seinen Erfinder unter allen Umständen bestätigt, hat einen äußerst bequemen Arbeitsplatz.*
+Die unangenehmste Entdeckung im eigenen Spiel dauerte 408 Zugfolgen. Wir hatten zwei Parteien mit verschiedenen Interessen ausgestattet. In der Vorschau gewannen oder verloren sie ausnahmslos gemeinsam.
 
-**[Die Korrektur von gestern](korrekturen.md)** · Recherche vom 28. Dezember 2026  
-Eine Bilddopplung, zwei Veröffentlichungen und ein Betrugsalarm neun Jahre später.
+Der Grund war banal. Wir hatten nur einen einzigen Anbieter zugelassen.
 
-## Ein Experiment für den Tisch
+**[Die 408 Verläufe nachrechnen](validierung.md)**
 
-Spiele [Die zweite Unterschrift](../erste-partie.md) bis zum Ende. Kopiere dann die Ausgangslage und ändere nur die Zuständigkeit für Beschwerden. Notiere, wer die Bewerbung tatsächlich neu beurteilt, wer den zweiten Auftrag erhält und wer die Akte nach einem Wechsel noch öffnen kann.
+## Wer überprüft die Prüfer?
 
-Das Labor ist vorerst ein Versuchsplan. Im Browser gibt es zwei engere Vergleiche. Das [Weltbrett](https://jdistlr.github.io/epistemic-wars/) vergleicht einen eigenen Eingriff mit automatischen Entscheidungen. Die [Vorschau](https://jdistlr.github.io/epistemic-wars/next/) stellt zwei Verträge gegenüber.
+[Ein Essay über die Macht der Professoren](../multi-perspektiven/akademisches-massaker.md) gab den Anstoß. Dann begannen kleine Teams, ganze Bestände wissenschaftlicher Publikationen nach Auffälligkeiten zu durchsuchen. Wie viele davon neu, erheblich oder bereits korrigiert waren, stand selten in derselben Schlagzeile.
 
-## Vier Wege durch die Untersuchung
+**[Die Korrektur von gestern](korrekturen.md)**  
+Ein Bildfehler, ein neun Jahre altes Erratum und die Frage, was der öffentliche Vorwurf noch beweist.
 
-- [Hypothesen](hypothesen.md) legen fest, bei welchem Ergebnis eine Annahme scheitert.
-- [Gegenpositionen](gegenpositionen.md) geben einer anderen Erklärung eine faire Chance.
-- [Validierung](validierung.md) trennt einen lauffähigen Test von einer Aussage über die Gesellschaft.
-- [Quellen](quellen.md) führen zum Ausgangsmaterial und zu historischen Fassungen.
+**[Quellenregister](quellen.md)**  
+Originalarbeiten, Korrekturen, institutionelle Antworten und öffentliche Reaktionen. Jede Gruppe nennt die Frage, für die das Material relevant ist.
 
-Neue Fälle beginnen mit einer dokumentierten Beobachtung. In der [Spielwelt](../spielwelt.md) erhalten sie fiktive Akteure. Der erste Lauf braucht einen nachvollziehbaren Grund für jede Zustandsänderung. Erst danach lohnt sich die Frage nach vielen Durchläufen.
+**[Gegenpositionen](gegenpositionen.md)**  
+Wie sähe dieselbe Geschichte aus, wenn die Institution recht hätte oder der Außenseiter sich irrte?
+
+## Vom Befund zur Spielregel
+
+Eine Redaktion erhält eine Korrektur am Mittwoch. Ein Auftraggeber liest sie erst am Freitag. Am Donnerstag hat er bestellt.
+
+[Epistemic Dynamics](../epistemic-dynamics/README.md) zeichnet nach, welche Fassung wen erreicht hat. Dieser Entwurf geht über die derzeitige Vorschau hinaus.
+
+**Ein Versuch für den Spieltisch**  
+Spiele [Die zweite Unterschrift](../erste-partie.md) zweimal. Ändere nur, wer Beschwerden bearbeitet. Vergleiche, wer die Bewerbung neu beurteilt, wer den zweiten Auftrag erhält und wer die Akte nach einem Wechsel noch öffnen kann.
+
+Die [Hypothesen](hypothesen.md) legen fest, bei welchem Ergebnis wir unsere Annahmen verwerfen müssen. Für einen Vergleich zwischen Konzern und Wissenschaft wechseln zunächst nur die Namen. Fristen und Rechte folgen erst im zweiten Durchgang.
 
 ---
 
-[Titelseite](../../README.md) · [Epistemic Dynamics](../epistemic-dynamics/README.md)
+[Alle Perspektiven](../multi-perspektiven/README.md) · [Forschungsarchiv](../audit.md) · [Das Spiel](../gameplay.md)

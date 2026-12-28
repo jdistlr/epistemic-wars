@@ -1,4 +1,4 @@
-[Epistemic Wars](../README.md) / Design
+[Epistemic Wars](../README.md) / [Technik](engineering.md) / Art Direction
 
 # Art Direction
 

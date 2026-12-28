@@ -1,4 +1,4 @@
-[Epistemic Wars](../README.md) / Forschung
+[Epistemic Wars](../README.md) / [Das Labor](research/README.md) / Archiv
 
 # Forschungsgrundlagen und Szenarien
 
@@ -11,7 +11,7 @@ Der erste Essay stellte die Autorität der Wissenschaft infrage. Die Dezemberrec
 - Die [Multi-Perspektiven](multi-perspektiven/README.md) verbinden reale Beobachtungen mit erfundenen Spielsituationen.
 - Das [Quellenregister](research/quellen.md) trennt Originalarbeiten, Stellungnahmen, Gegenprüfungen und öffentliche Reaktionen.
 - Die [Gegenpositionen](research/gegenpositionen.md) geben an, welche anderen Erklärungen infrage kommen.
-- Das [Simulation Lab](research/README.md) hält prüfbare Annahmen und die Grenzen der aktuellen Browserfassungen fest.
+- Das [Das Labor](research/README.md) hält prüfbare Annahmen und die Grenzen der aktuellen Browserfassungen fest.
 
 ## Historische Arbeitsstände
 

@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Simulation Lab](README.md) / `02 / 05`
+[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `02 / 05`
 
 # Was muss sich ändern, wenn der Schauplatz wechselt?
 
@@ -84,4 +84,4 @@ Ein Ergebnis gilt zuerst für den gewählten Aufbau. Für Aussagen über Gesells
 
 ---
 
-[Simulation Lab](README.md) · [Konzern](../multi-perspektiven/konzerntransformation.md) · [Validierung](validierung.md)
+[Das Labor](README.md) · [Konzern](../multi-perspektiven/konzerntransformation.md) · [Validierung](validierung.md)

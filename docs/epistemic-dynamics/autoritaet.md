@@ -1,4 +1,4 @@
-[Epistemic Wars](../../README.md) / [Epistemic Dynamics](README.md) / `02 / 04`
+[Das Labor](../research/README.md) / [Modell](README.md) / `02 / 04`
 
 # Autorität
 

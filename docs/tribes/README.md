@@ -1,37 +1,74 @@
-[Epistemic Wars](../../README.md) / Tribes
+[Epistemic Wars](../../README.md) / [Spielwelt](../spielwelt.md) / Tribes
 
-# Wer sitzt am Tisch?
+# Wen würdest du spielen?
 
 Eine Bewegung fordert unabhängige Kontrollen. Fünf Jahre später vergibt sie die Zulassungen für alle, die unabhängig kontrollieren möchten.
 
-Wann genau hat sie die Seite gewechselt? Auf den Rollenkarten findest du für jeden Platz ein Ziel, einen ersten Zug und die Interessen deiner möglichen Verbündeten.
+**Wann genau hat sie die Seite gewechselt?**
 
-## Was für dich als Sieg zählt
+## Sechs Plätze am Tisch
 
-**[Das Establishment](establishment.md)**  
-Eine versprochene Leistung fristgerecht und nach den vorab genannten Bedingungen bereitstellen.
+[Die Aktivisten](aktivisten.md) · Ihr habt die Anhörung erzwungen. Wer von euch geht allein hinein?
 
-**[Die Experten](experten.md)**  
-Eine Entscheidung durch einen nachvollziehbaren Befund verändern. Eine Entlastung zählt.
+[Das Establishment](establishment.md) · Du musst liefern. Wie viel Mitsprache kannst du dir leisten?
 
-**[Die Aktivisten](aktivisten.md)**  
-Eine zuvor gesperrte Handlung für die Betroffenen tatsächlich nutzbar machen.
+[Die Experten](experten.md) · Der Fehler steht im Bericht, für den du befördert wurdest.
 
-**[Die Meinungsmacher](meinungsmacher.md)**  
-Zwei voneinander unabhängige Entscheidungsstellen übernehmen deine konkrete Darstellung.
+[Die Meinungsmacher](meinungsmacher.md) · Vier Minuten bis zum Versand. Rufst du noch einmal im Labor an?
 
-**[Das Kapital](kapital.md)**  
-Eine vorab benannte Fähigkeit unter den geänderten Bedingungen finanzierbar und nutzbar halten.
+[Das Kapital](kapital.md) · Du hast zweimal dieselbe Person versprochen. Wer erfährt es zuerst?
 
-**[Die Betreiber](betreiber.md)**  
-Zwei eigenständig entscheidende Stellen setzen dein Verfahren tatsächlich ein.
+[Die Betreiber](betreiber.md) · Hilfst du deinem größten Kunden, dich zu ersetzen?
 
-**[Die Ungefragten](ungefragte.md)**  
-Eine konkrete Leistung rechtzeitig erhalten oder eine Ablehnung auf einem erreichbaren Weg neu verhandeln lassen.
+## Der siebte Platz
 
-Die ersten sechs sind Kernrollen. Die siebte hat einen eigenen Zug, ein überprüfbares Ziel und einen Platz in der [Entwurfspartie](../erste-partie.md). Wer aus der breiten Bevölkerung ein einziges Kollektiv macht, unterstellt ihr schon am Anfang eine gemeinsame Meinung. Deshalb führt man hier eine konkrete Gruppe mit demselben Zugangsproblem. Andere Betroffene dürfen sich anders entscheiden.
+[Die Ungefragten](ungefragte.md) · Die Behörde macht für dich eine Ausnahme. Was wird aus den anderen?
 
-## Was aus den vier bisherigen Tribes wurde
+Diese Rolle ist auf Probe dabei. Du vertrittst eine konkrete betroffene Person oder Gruppe. Andere dürfen dieselbe Regel gut finden. Die [Tischpartie](../erste-partie.md) gibt dir einen eigenen Zug und ein eigenes Ziel.
+
+## Hinter der Besetzung
+
+<details>
+<summary><strong>Wer spielt diese Rollen in Wissenschaft und Politik?</strong></summary>
+
+**[Establishment](establishment.md)**  
+*Wissenschaft* · Herausgebergremium lässt eine Korrektur zu  
+*Politik* · Ausschuss setzt den Antrag zur Abstimmung an
+
+**[Experten](experten.md)**  
+*Wissenschaft* · Methodenlabor prüft den Datensatz  
+*Politik* · Fachreferat benennt, wen die Regel ausschließt
+
+**[Aktivisten](aktivisten.md)**  
+*Wissenschaft* · Forschungsnetzwerk fordert offene Daten  
+*Politik* · Bürgerinitiative sammelt Einsprüche
+
+**[Meinungsmacher](meinungsmacher.md)**  
+*Wissenschaft* · Pressestelle wählt die Überschrift  
+*Politik* · Fraktionssprecher erklärt das Ergebnis zum Auftrag
+
+**[Kapital](kapital.md)**  
+*Wissenschaft* · Stiftung finanziert die Replikation  
+*Politik* · Haushaltsmehrheit gibt eine Tranche frei
+
+**[Betreiber](betreiber.md)**  
+*Wissenschaft* · Archiv verwaltet Zugänge  
+*Politik* · IT-Dienst setzt die Regel im Portal um
+
+**[Ungefragte](ungefragte.md)**  
+*Wissenschaft* · Studienteilnehmerin verlangt Auskunft  
+*Politik* · Antragsteller möchte seinen Bescheid verstehen
+
+Ein Ministerium kann zugleich für eine Regel werben und das Gutachten finanzieren, das sie infrage stellt. Darum besetzen wir beide Aufgaben getrennt.
+
+Die Forschung erklärt einzelne Vorteile, etwa wer leichter gehört wird. Wie viele Rollen das Spiel braucht, bleibt eine [offene Frage](../research/hypothesen.md).
+
+[Merton · Matthäus-Effekt](https://pubmed.ncbi.nlm.nih.gov/5634379/) · [Bachrach und Baratz · Two Faces of Power](https://www.columbia.edu/itc/sipa/U6800/readings-sm/bachrach.pdf) · [Dutton und Ashford · Issue Selling](https://journals.aom.org/doi/10.5465/AMR.1993.9309035145)
+
+</details>
+
+<details>
+<summary><strong>Wie aus vier Browserrollen sechs Kernrollen wurden</strong></summary>
 
 Die Entzauberten verbanden Enthüllung und Öffentlichkeit. Die Reformer vereinten Nachprüfung und den Willen zur Veränderung. Eine unabhängige Widerlegung kann jedoch die eigene Bewegung ruinieren. Darum entscheiden Experten, Aktivisten und Meinungsmacher getrennt über Prüfung, Mobilisierung und Veröffentlichung.
 
@@ -39,14 +76,8 @@ Die Institutionellen verwalteten Mandat und Budget. Eine Mehrheit kann eine Maß
 
 In der Vorschau gewannen oder verloren Institutionelle und Disruptoren in allen 408 untersuchten Solo-Zugfolgen gemeinsam. Jetzt kann das Establishment fristgerecht mit einem alternativen Dienst liefern. Ein Betreiber kann zwei Kunden gewinnen und trotzdem die öffentliche Leistungszusage verfehlen. [Gegenprobe](../research/validierung.md)
 
-## Warum Wissenschaft und Politik an jedem Tisch vorkommen
-
-Wissenschaft umfasst Wissensproduktion, Zugang, Begutachtung, institutionelle Auswahl und Wettbewerb um Förderung. Politik umfasst Mobilisierung, öffentliche Erzählungen, Mehrheiten und Vollzug. Wer einer einzigen Spielfigur jeweils die ganze Sphäre übergibt, beseitigt ihren inneren Konflikt. In der [Spielwelt](../spielwelt.md) steht deshalb für jede Rolle eine wissenschaftliche und eine politische Besetzung.
-
-Die Unterscheidung ist eine Designentscheidung. Arbeiten zu anerkennungsbedingten Vorteilen, zur Kontrolle der Tagesordnung und zum Platzieren von Themen in Organisationen liefern Anhaltspunkte für einzelne Handlungen. Die genaue Anzahl der Rollen ist eine [prüfbare Hypothese](../research/hypothesen.md).
-
-[Merton · Matthäus-Effekt](https://pubmed.ncbi.nlm.nih.gov/5634379/) · [Bachrach und Baratz · Two Faces of Power](https://www.columbia.edu/itc/sipa/U6800/readings-sm/bachrach.pdf) · [Dutton und Ashford · Issue Selling](https://journals.aom.org/doi/10.5465/AMR.1993.9309035145)
+</details>
 
 ---
 
-[Spielauswahl](../gameplay.md) · [Spielregeln](../spielregeln.md) · [Multi-Perspektiven](../multi-perspektiven/README.md) · [Titelseite](../../README.md)
+[Die acht Machtachsen](../machtachsen.md) · [Das Spiel](../gameplay.md)

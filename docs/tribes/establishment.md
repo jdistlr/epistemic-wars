@@ -1,13 +1,15 @@
-[Epistemic Wars](../../README.md) / [Tribes](README.md) / `01 / 07`
+[Spielwelt](../spielwelt.md) / [Tribes](README.md)
 
 # Das Establishment
 
-*Die außerordentliche Beständigkeit vorläufiger Zuständigkeiten.*
+*Du musst Montag liefern.*
 
-Das Präsidium kennt den Unterschied zwischen einer Krise, die man aussitzen kann, und einer, für die man heute Abend noch jemanden mit Zeichnungsrecht braucht. Diese Fähigkeit hält Institutionen am Leben. Sie verleiht den Überlebenden ein erstaunliches Vertrauen in ihre Eignung für die nächste Krise.
+Du hast als Einziger eine Zusage gemacht, die dir morgen jemand vorlesen kann. Ohne die Betreiber bleibt die Tür zu. Ohne die Experten weißt du kaum, wen du da hereinlässt.
+
+Die Aktivisten bieten Ruhe bis zur Eröffnung. Dafür wollen sie einen eigenen Sitz mit Stimmrecht. Lässt du sie über die nächste Vergabe mitentscheiden?
 
 > **Dein Ziel**  
-> Eine versprochene Leistung fristgerecht und nach den vorab genannten Bedingungen bereitstellen.
+> Erfülle deine öffentliche Zusage fristgerecht und zu den vereinbarten Bedingungen.
 
 ## Dein erster Zug
 
@@ -16,7 +18,8 @@ Lege fest, welcher Nachweis vor der Freigabe vorliegen muss. Damit bindest du au
 **Was du in der Hand hast**  
 Ein Freigaberecht, die Tagesordnung und eine delegierbare Zuständigkeit. Deine stärksten Hebel sind Mandat, Zeit und Netzwerke.
 
-### Am Verhandlungstisch
+<details>
+<summary><strong>Angebot und Gegenwehr</strong></summary>
 
 **Dein Angebot**  
 Gib den Aktivisten ein Antragsrecht. Verlange dafür einen benannten Verantwortlichen und einen Termin.
@@ -24,9 +27,7 @@ Gib den Aktivisten ein Antragsrecht. Verlange dafür einen benannten Verantwortl
 **Gegenzug**  
 Die Experten können den Nachweis verweigern. Ein alternativer Betreiber kann dein bequemstes Bündnis überflüssig machen.
 
-### Woran du den Erfolg erkennst
-
-Vergleiche die öffentlich zugesagte Bedingung mit dem tatsächlich gestarteten Dienst am Stichtag.
+</details>
 
 <details>
 <summary><strong>Wenn die Rollen wechseln</strong></summary>
@@ -35,8 +36,9 @@ Eine Redaktion verlangt eine unabhängige Prüfung und schützt damit ein Labor 
 
 </details>
 
-> Die Opposition hat jetzt eine Kostenstelle.
+**Erfolg im Spiel**  
+Vergleiche die öffentlich zugesagte Bedingung mit dem tatsächlich gestarteten Dienst am Stichtag.
 
 ---
 
-[Alle Tribes](README.md) · [Die Experten](experten.md) · [Machtachsen](../machtachsen.md) · [Tischpartie](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
