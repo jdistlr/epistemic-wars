@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `02 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Die akademische Realität
 
@@ -10,7 +10,7 @@ Im Register von Science Audit standen am 27. Dezember 14.560 öffentlich angezwe
 
 **[Die Korrektur von gestern](../research/korrekturen.md)** · Warum ein richtiger Bildvergleich im falschen Jahr eine andere Geschichte erzählt.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Gib der Redaktion einen freien Termin. Elf Meldungen gehen auf dieselbe ausdrücklich simulierte Reihe zurück. Eine zwölfte betrifft die einzige Abbildung, die eine teure Freigabe trägt. Wer nach Meldungszahl vorsortiert, bindet den Termin anders als jemand, der zuerst die Herkunft öffnet.
 
@@ -18,7 +18,6 @@ Gib der Redaktion einen freien Termin. Elf Meldungen gehen auf dieselbe ausdrüc
 
 Werden Institute, die viele Daten offenlegen, bei gleicher tatsächlicher Fehlerzahl häufiger sanktioniert? Vergleiche je Institut überprüfte, auffällige, bestätigte und korrigierte Arbeiten.
 
-> Die Universität sucht Personal zur Bearbeitung der Ergebnisse ihrer Automatisierung.
 
 <details>
 <summary><strong>Quellen und Belege</strong></summary>

@@ -1,43 +1,38 @@
-[Epistemic Wars](../../README.md) / Das Labor
+[Epistemic Wars](../../README.md) / [Die Studie](../audit.md) / Labor
 
-# Wie belastbar ist das alles?
+# Was hält einer Gegenprobe stand?
 
-Die unangenehmste Entdeckung im eigenen Spiel dauerte 408 Zugfolgen. Wir hatten zwei Parteien mit verschiedenen Interessen ausgestattet. In der Vorschau gewannen oder verloren sie ausnahmslos gemeinsam.
+Jemand findet einen echten Fehler in einer Veröffentlichung. Ein anderer findet die neun Jahre alte Berichtigung. Beide haben recht. Wenn morgen nur eine der beiden Nachrichten im Ausschuss liegt, welche Untersuchung wird er finanzieren?
 
-Der Grund war banal. Wir hatten nur einen einzigen Anbieter zugelassen.
-
-**[Die 408 Verläufe nachrechnen](validierung.md)**
-
-## Was passiert nach der letzten Runde?
-
-Eine Gruppe hat erreicht, dass der eigene Kandidat berufen wird. Hat sie damit auch das Recht erkämpft, dessen Nachfolger auszuwählen?
-
-[Der Versuchsplan für lange Verläufe](langzeitversuche.md) trennt solche Fragen von den Ergebnissen der kurzen Partien. [Die Intakes](../intakes.md) zeigen, wie aus einem Hinweis mehrere vergleichbare Ausgangslagen werden.
-
-## Wer überprüft die Prüfer?
-
-[Ein Essay über die Macht der Professoren](../multi-perspektiven/akademisches-massaker.md) gab den Anstoß. Dann begannen kleine Teams, ganze Bestände wissenschaftlicher Publikationen nach Auffälligkeiten zu durchsuchen. Wie viele davon neu, erheblich oder bereits korrigiert waren, stand selten in derselben Schlagzeile.
+## Was draußen beobachtet wurde
 
 **[Die Korrektur von gestern](korrekturen.md)**  
-Ein Bildfehler, ein neun Jahre altes Erratum und die Frage, was der öffentliche Vorwurf noch beweist.
+Ein Bildvergleich, seine Vorgeschichte und eine zweite Frage, die auch nach der Berichtigung offenbleibt.
 
 **[Quellenregister](quellen.md)**  
-Originalarbeiten, Korrekturen, institutionelle Antworten und öffentliche Reaktionen. Jede Gruppe nennt die Frage, für die das Material relevant ist.
+Originalarbeiten, Korrekturen und öffentliche Reaktionen stehen bei der jeweiligen Streitfrage. [Dataverse](quellen.md#der-ausfall-und-die-löschthese) zeigt, wie weit eine Statusmeldung eine Vermutung trägt.
+
+## Was wir daraus machen
+
+**[Vom Hinweis zur Spielentscheidung](../intakes.md)**  
+Wie sich aus einer öffentlichen Behauptung mehrere prüfbare Situationen entwickeln lassen. Die [acht Perspektiven](../multi-perspektiven/README.md) liefern dafür das Material.
 
 **[Gegenpositionen](gegenpositionen.md)**  
-Wie sähe dieselbe Geschichte aus, wenn die Institution recht hätte oder der Außenseiter sich irrte?
+Wann schützt eine Sperre Betroffene? Wann hat sich der Außenseiter geirrt? Wann begünstigt unser eigenes Modell die bessere Pointe?
 
-## Vom Befund zur Spielregel
+## Was geprüft ist
 
-Eine Redaktion erhält eine Korrektur am Mittwoch. Ein Auftraggeber liest sie erst am Freitag. Am Donnerstag hat er bestellt.
+**[Ergebnisse der Browserprüfung](validierung.md)**  
+408 Zugfolgen decken eine eingebaute Abhängigkeit auf. Die Kontrollfälle für die Tischpartie stehen separat. Der Test mit neuen Spielern steht noch aus.
 
-[Epistemic Dynamics](../epistemic-dynamics/README.md) zeichnet nach, welche Fassung wen erreicht hat. Dieser Entwurf geht über die derzeitige Vorschau hinaus.
+## Was offen ist
 
-**Ein Versuch für den Spieltisch**  
-Spiele [Die zweite Unterschrift](../erste-partie.md) zweimal. Ändere nur, wer Beschwerden bearbeitet. Vergleiche, wer die Bewerbung neu beurteilt, wer den zweiten Auftrag erhält und wer die Akte nach einem Wechsel noch öffnen kann.
+**[Dürfen wir den Schauplatz einfach austauschen?](hypothesen.md)**  
+Versuchsaufbau für Forschung und Unternehmen. Zuerst ändern sich die Namen. Dann ändern sich Rechte, Termine und Abhängigkeiten.
 
-Die [Hypothesen](hypothesen.md) legen fest, bei welchem Ergebnis wir unsere Annahmen verwerfen müssen. Für einen Vergleich zwischen Konzern und Wissenschaft wechseln zunächst nur die Namen. Fristen und Rechte folgen erst im zweiten Durchgang.
+**[Wie lange bleibt Macht erhalten?](langzeitversuche.md)**  
+Versuchsplan für die künftige Simulation. Was wir als Spaltung, Erholung oder Verdrängung zählen würden und was leicht damit zu verwechseln wäre.
 
 ---
 
-[Alle Perspektiven](../multi-perspektiven/README.md) · [Forschungsarchiv](../audit.md) · [Das Spiel](../gameplay.md)
+[Die Studie](../audit.md) · [Spielbare Partie](../gameplay.md) · [Technik](../engineering.md)

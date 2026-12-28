@@ -2,29 +2,21 @@
 
 # Wer erbt deinen Sieg?
 
-**In Entwicklung · Entwurf für den Simulationsmodus**
+*Entwurf · Die heutigen Browserpartien enden nach vier oder sechs Runden.*
 
-Was ist aus der Bewegung geworden, die vor Jahren eine unabhängige Kontrolle durchgesetzt hat?
+Zum ersten Mal seit Jahren hat niemand Einspruch eingelegt.
 
-Ein Teil ihrer Mitglieder prüft inzwischen hauptberuflich. Andere sind gegangen. Eine kleine Gruppe fordert heute die unabhängige Kontrolle der unabhängigen Kontrolle.
+Sind alle zufrieden? Ist die Frist abgelaufen? Oder ist der letzte Mensch gegangen, der den Widerspruch hätte begründen können?
 
-Du erkennst die Formulierungen wieder. Du hast die erste Petition geschrieben.
-
-## Lass die Welt weiterlaufen
-
-In der [Partie](gameplay.md) interessiert dich, ob dein Einwand gehört wird. Hier willst du wissen, wer drei Generationen später darüber entscheidet, was überhaupt noch als Einwand gilt.
-
-Du wählst die Tribes, verteilst ihre Möglichkeiten und nimmst die Hände vom Brett. Die Figuren treffen ihre Entscheidungen selbst. Du kannst einen Machtwechsel zurückverfolgen, an der entscheidenden Stelle einen zweiten Verlauf beginnen oder ganze Serien miteinander vergleichen.
-
-*Die heutigen Browserfassungen enden nach wenigen Runden. Die folgenden Verläufe sind erfundene Beispiele.*
+In der Langzeitsimulation sollst du die Welt bis zu diesem Tag laufen lassen können. Dann gehst du zurück. Wann hätte jemand noch etwas ändern können?
 
 ## Womit beginnt eine Welt?
 
-Du kannst mit einer leeren Vorgeschichte beginnen. Verteile Ämter, Geld, Zugänge und freie Zeit. Lege fest, wer mit wem sprechen kann, wem jemand verpflichtet ist und wer sich irren darf, ohne die Stelle zu verlieren.
+**Besetze die Rollen.** Wähle, wer wen kennt, wer Daten einsehen darf und wer eine Entscheidung anfechten kann. Gib zwei Gegnern ein gemeinsames Interesse. Lass eine Seite mit Geld beginnen, die andere mit der Fähigkeit, ohne die es niemand ausgeben kann.
 
-Oder wähle einen [Intake](intakes.md). Ein Prüfdienst veröffentlicht Hunderte Verdachtsfälle. Ein Fördertopf läuft aus. Eine Plattform ändert, wer eine Korrektur zu sehen bekommt. Solche Impulse können eine Welt eröffnen oder sie später treffen.
+**Lass die Tribes handeln.** Jede Figur verfolgt ihr Ziel mit dem Wissen, das sie besitzt. Verträge laufen aus, Verbündete können die Seite wechseln, neue Menschen übernehmen alte Ämter. Ein [Impuls von außen](intakes.md) kann hinzukommen. Du brauchst keinen vorgegebenen Fall.
 
-Die **Tribes** bringen Interessen und unterschiedliche Möglichkeiten zum Handeln mit. Der gleiche Einwand kann aus dem Publikum kommen oder von der Stelle, die morgen über den Etat bestimmt. Die [acht Machtachsen](machtachsen.md) beschreiben den Unterschied.
+**Greif einmal ein.** Lege die Welt vor einer strittigen Entscheidung zweimal ab. Verändere in einer Fassung genau eine Sache. Lass danach beide weiterlaufen. Auch die Gegenseite darf dazulernen, wenn die gewählte Strategie das vorsieht.
 
 <details>
 <summary><strong>Ein Versuch zur Nachfolge</strong> · Was steht in deiner Ernennungsurkunde?</summary>
@@ -49,15 +41,15 @@ Am ersten Arbeitstag könntest du beide Verträge unterschreiben und exakt diese
 
 </details>
 
-## Eine Welt, zwei Arten von Zeit
+## Was möchtest du herausfinden?
 
 **Ein langer Verlauf**  
-Lass eine Gesellschaft über viele Amtszeiten weiterlaufen. Die Menschen wechseln. Archive, gebundene Mittel, offene Verfahren und mühsam erkämpfte Rechte können bleiben. Vielleicht verschwindet ein Tribe aus den Sitzungen und kehrt als Geldgeber zurück.
+Wer legt nach der dritten Amtsübergabe noch Einspruch ein? Verfolge, welche Zusagen, Zugänge und Fähigkeiten einen Wechsel überleben.
 
 **Viele neue Anfänge**  
-Starte immer wieder mit anderen Beziehungen, Fristen und verfügbaren Fähigkeiten. Spiele jede Ausgangslage mit beiden Verträgen durch. In welchen Welten macht die Klausel überhaupt einen Unterschied? In welchen entscheiden längst die Leute, die das Geld freigeben?
+In welchen Welten ändert ein Einspruchsrecht überhaupt etwas? Starte mit anderen Bündnissen, Fristen und verfügbaren Mitteln. Vergleiche für jeden Start dieselbe Welt einmal mit und einmal ohne das Recht. Tausend Wiederholungen eines identischen Ablaufs geben eine einzige Antwort.
 
-## Wenn es anfängt zu kippen
+## Woran erkennst du, dass die Macht kippt?
 
 **Sättigung und Entsättigung**  
 Beim ersten Aufruf melden sich zwölf Übergangene. Beim fünften antwortet nur noch die Pressestelle. Nach der nächsten Berufung liest eine neue Kollegin den alten Aufruf und verlangt die Akten. Hat sich das frühere Publikum erholt oder hat es gewechselt?
@@ -73,12 +65,9 @@ Am Ende bekommen die Kritiker recht. Inzwischen ist die einzige Kollegin gegange
 
 Und manchmal reicht eine rechtzeitige Übergabe. Die Kollegin geht, die Fähigkeit bleibt, der Streit hat sich gelohnt.
 
-## Wo würdest du anhalten?
+**Selbstkorrektur**  
+Die alte Leitung öffnet das Archiv. Die neuen Prüfer ziehen einen Vorwurf zurück. Der betroffene Mensch bekommt einen neuen Bescheid. Können alle drei Dinge ohne einen einzigen Machtwechsel geschehen?
 
-Der spannendste Moment einer langen Simulation kann eine Runde sein, in der scheinbar gar nichts passiert. Zum ersten Mal seit Jahren hat niemand Einspruch eingelegt.
+---
 
-Sind alle zufrieden? Ist die Frist abgelaufen? Oder ist der letzte Mensch gegangen, der den Widerspruch hätte begründen können?
-
-Öffne den Verlauf, suche den letzten verfügbaren Einspruch und spiele genau diese Stelle selbst. Danach übernehmen die Tribes wieder. In welcher der beiden Welten kommt der nächste Einwand früher?
-
-[Wie wir diese Effekte prüfen wollen](research/langzeitversuche.md) · [Die acht Machtachsen](machtachsen.md) · [Zur spielbaren Partie](gameplay.md)
+[Wie wir diese Effekte prüfen wollen](research/langzeitversuche.md) · [Zur spielbaren Partie](gameplay.md)

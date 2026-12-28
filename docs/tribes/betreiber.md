@@ -34,12 +34,19 @@ Du kannst ihr den Zugang zurückgeben. Damit hätte sie alles, was sie braucht, 
 > **Dein Ziel**  
 > Bring zwei unabhängig entscheidende Stellen dazu, dein Verfahren tatsächlich einzusetzen.
 
-## Dein erster Zug
+<details>
+<summary><strong>Was du als Erstes tun kannst</strong></summary>
 
+**Dein erster Zug**  
 Biete zwei unterscheidbare Verträge an. Ein schneller Start kann die Prüfung an dich binden. Eine offene Übergabe beansprucht Kapazität.
 
 **Was du in der Hand hast**  
 Ein einsatzfähiger Dienst, ein erster Zugang und eine begrenzte Zahl von Arbeitsplätzen oder Anschlüssen. Deine stärksten Hebel sind Infrastruktur, Wissen und Netzwerke.
+
+**Erfolg im Spiel**  
+Zwei getrennte Mandate haben zu zwei aktiven Einsätzen geführt. Ein unterschriebener Vertrag allein genügt nicht.
+
+</details>
 
 <details>
 <summary><strong>Angebot und Gegenwehr</strong></summary>
@@ -59,15 +66,10 @@ Ein Archivbetreiber kann seinen Datenbestand vor Überlastung schützen und dami
 
 </details>
 
-**Erfolg im Spiel**  
-Zwei getrennte Mandate haben zu zwei aktiven Einsätzen geführt. Ein unterschriebener Vertrag allein genügt nicht.
-
 ## Nach dem Sieg
 
 Dein Dienst fällt einen Vormittag aus. Letztes Jahr konnten sich alle selbst helfen. Wer hat seitdem verlernt, was du für ihn tust?
 
-[Was die Langzeitsimulation untersuchen soll](../simulation.md)
-
 ---
 
-[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md) · [Die Welt danach](../simulation.md)

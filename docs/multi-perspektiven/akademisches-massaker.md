@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `01 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Das akademische Massaker
 
@@ -8,7 +8,7 @@ Der Essay von Hadmut Danisch vom 20. Dezember 2026 war der erste Impuls für Epi
 
 Ein nachgebauter Zahlenverlauf kann eine präzise technische Frage begründen. Der Übergang von diesem Treffer zu einer Aussage über Motive, politische Lager oder ganze Fakultäten braucht weitere Belege. Ein öffentlich überzeugender Außenseiter kann im selben Beitrag einen wichtigen Fehler finden und seine Reichweite maßlos überziehen.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Gib dem Entdecker die Wahl zwischen sofortiger Veröffentlichung und einer Rückfrage vor Redaktionsschluss. Während er wartet, kann ein anderer die Geschichte veröffentlichen. Wer zuerst publiziert, erhält die erste Anhörung. Die Antwort kann die Beschuldigung später entkräften.
 
@@ -16,7 +16,6 @@ Gib dem Entdecker die Wahl zwischen sofortiger Veröffentlichung und einer Rück
 
 Was ändert sich, wenn eine diskrete Korrektur genauso viel Anerkennung erhält wie eine öffentliche Enthüllung?
 
-> Der erste öffentlich bestellte Entzauberer hat inzwischen einen eigenen Newsletter.
 
 <details>
 <summary><strong>Quellen und Belege</strong></summary>

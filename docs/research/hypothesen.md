@@ -1,10 +1,11 @@
-[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `02 / 05`
+[Die Studie](../audit.md) / [Labor](README.md) / Hypothesen
+
 
 # Was muss sich ändern, wenn der Schauplatz wechselt?
 
 Im Forschungsausschuss entscheidet ein Gremium über eine Replikation. Im Konzern entscheidet ein Lenkungskreis über ein alternatives System. Beide können dieselbe Gruppe von Personen finanzieren, überprüfen und später selbst beerben. Ob beide dieselbe Dynamik entwickeln, ist eine offene Frage.
 
-## Erst die Besetzung wechseln
+## Welche Aufgaben entsprechen einander?
 
 **Behauptung**  
 *Wissenschaft* · Ergebnis gilt an allen Laboren  
@@ -29,6 +30,8 @@ Im Forschungsausschuss entscheidet ein Gremium über eine Replikation. Im Konzer
 **Abhängigkeit**  
 *Wissenschaft* · Zugang zu Originaldaten  
 *Konzern* · Zugriff auf produktive Schnittstelle
+
+## Drei Versuche
 
 **Lauf A** verwendet identische Rechte, Fristen, Entscheidungen und Eingaben. Nur die Bezeichnungen wechseln. Jede Abweichung im Ereignisprotokoll nach Rückübersetzung der Namen ist ein Fehler oder eine versteckte Sonderregel.
 

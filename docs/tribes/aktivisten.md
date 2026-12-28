@@ -34,12 +34,19 @@ Eurer Sprecherin wird die Leitung der Beschwerdestelle angeboten. Sie könnte mo
 > **Euer Ziel**  
 > Erreicht, dass Betroffene eine bislang gesperrte Möglichkeit tatsächlich nutzen können.
 
-## Euer erster Zug
+<details>
+<summary><strong>Was ihr als Erstes tun könnt</strong></summary>
 
+**Euer erster Zug**  
 Sammelt zwei konkrete Fälle und benennt die Regel, an der beide scheitern. Fordert einen überprüfbaren Ersatz.
 
 **Was ihr in der Hand habt**  
 Ein Verteiler, eine gemeinsame Forderung und freiwillige Mitarbeit, die jederzeit enden kann. Eure stärksten Hebel sind Netzwerke, Aufmerksamkeit und Zeit.
+
+**Erfolg im Spiel**  
+Mindestens eine bislang ausgeschlossene Person konnte das neu erstrittene Recht erfolgreich ausüben.
+
+</details>
 
 <details>
 <summary><strong>Angebot und Gegenwehr</strong></summary>
@@ -59,15 +66,10 @@ Im Labor kämpft ihr um die Freigabe negativer Ergebnisse. Im Unternehmen um die
 
 </details>
 
-**Erfolg im Spiel**  
-Mindestens eine bislang ausgeschlossene Person konnte das neu erstrittene Recht erfolgreich ausüben.
-
 ## Nach dem Sieg
 
 Euer Verein entscheidet jetzt über die Förderanträge. Der erste abgelehnte Antrag kommt von einer Gruppe, die genauso angefangen hat wie ihr. Bleibt ihr einziger Weg zum Geld der Eintritt in euren Verein?
 
-[Was die Langzeitsimulation untersuchen soll](../simulation.md)
-
 ---
 
-[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md) · [Die Welt danach](../simulation.md)

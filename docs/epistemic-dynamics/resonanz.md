@@ -1,4 +1,5 @@
-[Das Labor](../research/README.md) / [Modell](README.md) / `03 / 04`
+[Die Studie](../audit.md) / [Erkenntnismodell](README.md) / Resonanz
+
 
 # Resonanz
 
@@ -6,7 +7,7 @@
 
 Ein Fachreferat schreibt „in den befragten Betrieben“. Die Pressestelle kürzt auf „in der Wirtschaft“. Die Gegenseite zitiert die Kurzfassung empört und verschafft ihr Zugang zu einem Publikum, das die ursprüngliche Mitteilung nie gelesen hätte.
 
-## Was die Partie festhält
+## Was das Modell festhalten soll
 
 Speichere Urheber, Wortlaut, abgeleitete Fassung, Adressaten, Zustellung, Zeitpunkt und benannte Übernahmen. Die Empfänger einer Nachricht können sie ablehnen. Bei einer Gegenrede erfasst das Protokoll, ob der angegriffene Wortlaut überhaupt mitgeliefert wurde.
 

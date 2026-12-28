@@ -1,4 +1,5 @@
-[Das Labor](../research/README.md) / [Modell](README.md) / `04 / 04`
+[Die Studie](../audit.md) / [Erkenntnismodell](README.md) / Wirkung
+
 
 # Wirkung
 
@@ -6,7 +7,7 @@
 
 Ein Konzern beschließt einen Anbieterwechsel und bezahlt die Übergabe. Beim ersten Neustart fehlt der Schlüssel des alten Dienstes. Das Budget ist verbraucht. Im Betrieb hat sich wenig verändert.
 
-## Was die Partie festhält
+## Was das Modell festhalten soll
 
 Dokumentiere Zusage, Bedingung, gebundene Mittel, Auftrag, Ausführung, Empfänger und messbares Ergebnis. Halte fest, wer bei einem Widerruf weiter an einen Auftrag gebunden ist. Eine Rücknahme braucht eine Entscheidung mit eigener Zuständigkeit.
 

@@ -34,12 +34,19 @@ Die Forscherin bietet dir die Rohdaten an. Dafür will sie vorab die Überschrif
 > **Dein Ziel**  
 > Bring zwei unabhängig entscheidende Stellen dazu, deine Fassung in ihren Beschlüssen zu verwenden.
 
-## Dein erster Zug
+<details>
+<summary><strong>Was du als Erstes tun kannst</strong></summary>
 
+**Dein erster Zug**  
 Veröffentliche eine zitierbare Fassung. Entscheide, ob die Einschränkung bis in die Überschrift gelangt.
 
 **Was du in der Hand hast**  
 Ein Publikum, ein Veröffentlichungsfenster und Zugang zu mindestens einer Quelle. Deine stärksten Hebel sind Aufmerksamkeit, Netzwerke und Wissen.
+
+**Erfolg im Spiel**  
+Zwei unabhängige Beschlüsse führen dieselbe von dir verbreitete Fassung an. Bloße Aufrufe zählen separat.
+
+</details>
 
 <details>
 <summary><strong>Angebot und Gegenwehr</strong></summary>
@@ -59,15 +66,10 @@ Eine Parteisprecherin kann aus einem Pilotprojekt eine nationale Aufgabe machen.
 
 </details>
 
-**Erfolg im Spiel**  
-Zwei unabhängige Beschlüsse führen dieselbe von dir verbreitete Fassung an. Bloße Aufrufe zählen separat.
-
 ## Nach dem Sieg
 
 Du schickst die Korrektur zum dritten Mal. Plötzlich antworten wieder Tausende. Hat sich das alte Publikum umstimmen lassen, oder ist es ein völlig anderes?
 
-[Was die Langzeitsimulation untersuchen soll](../simulation.md)
-
 ---
 
-[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md) · [Die Welt danach](../simulation.md)

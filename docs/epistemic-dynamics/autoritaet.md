@@ -1,4 +1,5 @@
-[Das Labor](../research/README.md) / [Modell](README.md) / `02 / 04`
+[Die Studie](../audit.md) / [Erkenntnismodell](README.md) / Autoritaet
+
 
 # Autorität
 
@@ -6,7 +7,7 @@
 
 Der Beirat empfiehlt eine Nachprüfung. Die Ministerin stellt Mittel in Aussicht. Das Parlament bewilligt sie unter einer Bedingung. Erst die zuständige Stelle darf den Auftrag vergeben. Alle vier haben im Fernsehen bereits „wir“ gesagt.
 
-## Was die Partie festhält
+## Was das Modell festhalten soll
 
 Erfasse Aussteller, Empfänger, zugelassene Handlung, Gegenstand, Geltungsbereich, Beginn, Ende und Berufungsstelle. Die Übernahme eines Gutachtens ist eine eigene Entscheidung. Bei Ablauf verliert die Stelle ihre delegierten Rechte für zukünftige Vorgänge.
 

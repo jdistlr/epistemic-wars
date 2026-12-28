@@ -1,4 +1,5 @@
-[Das Labor](../research/README.md) / [Modell](README.md) / `01 / 04`
+[Die Studie](../audit.md) / [Erkenntnismodell](README.md) / Evidenz
+
 
 # Evidenz
 
@@ -6,7 +7,7 @@
 
 Im Archiv liegt ein Protokoll aus drei Pilotstandorten. Die öffentliche Behauptung gilt für alle sechs. „In den drei Pilotstandorten sanken die Fehlalarme“ ist durch die vorliegenden Messungen gestützt. Für die übrigen drei ist die Frage offen. Ein Anstieg an einem dieser Standorte würde der Aussage „überall gesunken“ widersprechen.
 
-## Was die Partie festhält
+## Was das Modell festhalten soll
 
 Hinterlege Messgröße, Einheit, Richtung, Zeitraum, Grundgesamtheit, Methode und Unsicherheit. Verknüpfe jede Gegenprüfung mit der tatsächlich gelesenen Fassung. Kennzeichne dieselben Eingangsdaten, eine zusätzliche Auswertung und eine neue Erhebung getrennt.
 

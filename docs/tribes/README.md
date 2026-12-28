@@ -41,13 +41,17 @@ Die Stimmen sind erfunden. Such dir die aus, der du sofort widersprechen möchte
 
 Diese Rolle ist auf Probe dabei. Du vertrittst eine konkrete betroffene Person oder Gruppe. Andere dürfen dieselbe Regel gut finden. Die [Tischpartie](../erste-partie.md) gibt dir einen eigenen Zug und ein eigenes Ziel.
 
-## Wer sitzt in zehn Jahren vor der Tür?
+## Warum im Browser vier Namen stehen
 
-In der **[Partie](../gameplay.md)** übernimmst du eine Seite und entscheidest, wie weit du für dein Ziel gehst. Im Browser spielen die ursprünglichen vier Tribes. Die sechs Kernrollen und der siebte Platz sind am Tisch erprobbar.
+Das Weltbrett und die Vorschau bündeln mehrere Interessen in einer Figur. Am Tisch trennen wir sie, sobald zwei Verbündete vernünftige Gründe haben, gegeneinander zu stimmen.
 
-Für die **[Langzeitsimulation](../simulation.md)** entwerfen wir verschiedene Ausgangslagen. Dieselbe Aktivistin kann mit einer Liste von Beschwerden anfangen oder mit der Befugnis, Beschwerden zuzulassen. Ihr Anliegen bleibt gleich. Was sie sich von den anderen gefallen lassen muss, ändert sich erheblich.
+**Entzauberte und Reformer**  
+Die einen machen den Widerspruch öffentlich, die anderen wollen ihn prüfen. Aber wer druckt die Entlastung, wenn die Enthüllung falsch war? Am Tisch können Aktivisten, Experten und Meinungsmacher darüber streiten.
 
-## Hinter der Besetzung
+**Institutionelle und Disruptoren**  
+Die einen geben den Betrieb frei, die anderen wollen ihn übernehmen. Wer die Freigabe erteilt, muss das Geld dafür erst bekommen. Deshalb entscheiden Establishment, Kapital und Betreiber getrennt.
+
+**Die Ungefragten** können der Kampagne ihr bestes Beweisstück entziehen. Ob damit ein eigener Spielzug entsteht, prüfen wir in [drei Gegenproben](../research/validierung.md#drei-kontrollläufe-am-tisch).
 
 <details>
 <summary><strong>Wer braucht hier eigentlich wen?</strong></summary>
@@ -109,17 +113,6 @@ Die Forschung erklärt einzelne Vorteile, etwa wer leichter gehört wird. Wie vi
 
 </details>
 
-<details>
-<summary><strong>Wie aus vier Browserrollen sechs Kernrollen wurden</strong></summary>
-
-Die Entzauberten verbanden Enthüllung und Öffentlichkeit. Die Reformer vereinten Nachprüfung und den Willen zur Veränderung. Eine unabhängige Widerlegung kann jedoch die eigene Bewegung ruinieren. Darum entscheiden Experten, Aktivisten und Meinungsmacher getrennt über Prüfung, Mobilisierung und Veröffentlichung.
-
-Die Institutionellen verwalteten Mandat und Budget. Eine Mehrheit kann eine Maßnahme beschließen, während ihr Geldgeber die Finanzierung verweigert. Daraus entstanden Establishment und Kapital. Die Disruptoren wurden zu Betreibern. Auch ein seit dreißig Jahren laufendes System kann die entscheidende Infrastruktur besitzen.
-
-In der Vorschau gewannen oder verloren Institutionelle und Disruptoren in allen 408 untersuchten Solo-Zugfolgen gemeinsam. Jetzt kann das Establishment fristgerecht mit einem alternativen Dienst liefern. Ein Betreiber kann zwei Kunden gewinnen und trotzdem die öffentliche Leistungszusage verfehlen. [Gegenprobe](../research/validierung.md)
-
-</details>
-
 ---
 
-[Die acht Machtachsen](../machtachsen.md) · [Das Spiel](../gameplay.md)
+[Die acht Machtachsen](../machtachsen.md) · [Browserpartie](../gameplay.md) · [Tischpartie](../erste-partie.md)

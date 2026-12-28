@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `06 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Die Ökonomie der Entwertung
 
@@ -8,7 +8,7 @@ Ein Dienstleister kann bei gleichem Preis mehr liefern, weniger Stunden abrechne
 
 In einer Kundendienststudie stieg die Zahl gelöster Fälle pro Stunde im Durchschnitt. In einem Experiment mit erfahrenen Open-Source-Entwicklern verlängerte sich die Bearbeitung der untersuchten Aufgaben. Andere Tätigkeiten, Werkzeuge und Auswahlverfahren verhindern eine direkte Verrechnung. Das spätere METR-Update thematisiert die Vergleichbarkeit.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Spiele denselben Auftrag mit Festpreis und Stundenabrechnung. Halte die Zahl abgenommener Ergebnisse fest. Trenne Lieferung, Nacharbeit, Prüfkosten und die Möglichkeit, frei werdende Kapazität neu einzusetzen. Die [bestehende Umsatzsimulation](https://jdistlr.github.io/epistemic-wars/welt.html) illustriert einen Teil davon.
 
@@ -16,7 +16,6 @@ Spiele denselben Auftrag mit Festpreis und Stundenabrechnung. Halte die Zahl abg
 
 Unter welchem Vertrag profitiert der Kunde, unter welchem das Team, unter welchem verschwindet gerade die Stelle, die den Produktivitätsgewinn ermöglicht hat?
 
-> Die Effizienzinitiative war ein voller Erfolg. Über ihre Weiterfinanzierung wird wegen der gesunkenen Zahl abrechenbarer Stunden beraten.
 
 <details>
 <summary><strong>Quellen und Belege</strong></summary>

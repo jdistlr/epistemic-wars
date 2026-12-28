@@ -1,20 +1,17 @@
 [Epistemic Wars](../README.md) / [Spielwelt](spielwelt.md) / Machtachsen
 
-# Die acht Machtachsen
+# Acht Fragen an die Macht
 
-»Sie haben doch jetzt freie Hand.«
+Alle können denselben Bericht lesen. Eine Person darf ihn korrigieren, eine zweite entscheidet über das Geld und eine dritte hat den Termin schon verschoben.
 
-Das hast du schriftlich. Um die erste Stelle zu besetzen, brauchst du noch die Zustimmung des Mannes, der sie dir zugesichert hat.
+**Die schnelle Gegenprobe** · Nimm einer Seite genau ein Recht weg. Kann sie morgen noch dasselbe tun? Wenn ja, hast du den entscheidenden Hebel vielleicht noch gar nicht gefunden.
 
-Er geht ans Telefon. Er ist sogar ausgesprochen hilfsbereit. Du fragst dich, wie viele Gefallen du ihm am Ende der Woche schuldig sein wirst.
-
-Dein Tribe gibt dir ein Ziel. Eine Machtachse verrät dir, **wen du anrufen musst**. In jeder dieser acht erfundenen Szenen kannst du versuchen, die Abhängigkeit zu verändern.
-
-[Wissen](#wissen) · [Prüfung](#prüfung) · [Aufmerksamkeit](#aufmerksamkeit) · [Kapital](#kapital) · [Mandat](#mandat) · [Infrastruktur](#infrastruktur) · [Netzwerke](#netzwerke) · [Zeit](#zeit)
+Die Fragen gelten in allen Welten. Öffne eine, um eine erfundene Situation und einen möglichen Gegenzug zu sehen.
 
 ## Wissen
 
-**Wer weiß längst, dass die Geschichte nicht stimmt?**
+<details>
+<summary><strong>Wer weiß längst, dass die Geschichte nicht stimmt?</strong></summary>
 
 Die Technikerin erkennt die Nummer des Messgeräts. Im Bericht liefern zwei Standorte dasselbe Ergebnis. Laut Protokoll liefen die Messungen gleichzeitig. Sie hat das Gerät selbst von einem Standort zum anderen gefahren.
 
@@ -22,9 +19,12 @@ Das ist ein Verdacht. Die Zeitstempel im Gerätebuch können ihn erhärten oder 
 
 **Dein Gegenzug** · Sichere die damalige Fassung des Gerätebuchs und das Recht, sie mit den Messreihen abzugleichen. Zwei Kopien derselben Datei zählen als eine Quelle.
 
+</details>
+
 ## Prüfung
 
-**Wer darf offiziell feststellen, dass sie nicht stimmt?**
+<details>
+<summary><strong>Wer darf offiziell feststellen, dass sie nicht stimmt?</strong></summary>
 
 Ein KI-Werkzeug markiert zweimal dasselbe Bild. Die Zeitschrift hat die Abbildung vor Jahren berichtigt. Die Prüfplattform zeigt den alten Artikel, aber keinen Hinweis auf die Berichtigung.
 
@@ -35,17 +35,23 @@ Ein KI-Werkzeug markiert zweimal dasselbe Bild. Die Zeitschrift hat die Abbildun
 
 Der Dialog ist erfunden. [Was im dokumentierten Fall tatsächlich geschah](research/korrekturen.md)
 
+</details>
+
 ## Aufmerksamkeit
 
-**Wer entscheidet, ob es überhaupt jemanden interessiert?**
+<details>
+<summary><strong>Wer entscheidet, ob es überhaupt jemanden interessiert?</strong></summary>
 
 Die Redaktion erreicht mit der Richtigstellung eine halbe Million Menschen. Von den fünf Abgeordneten, die morgen über den Antrag abstimmen, erreicht sie keinen.
 
 **Dein Gegenzug** · Lass die Berichtigung mit dem Antrag zustellen. Halte fest, welche Fassung die Abgeordneten in ihrer Begründung zitieren. Eine zweite Schlagzeile kann dem ursprünglichen Vorwurf auch ein neues Publikum verschaffen.
 
+</details>
+
 ## Kapital
 
-**Wer kann sich die Wahrheit leisten?**
+<details>
+<summary><strong>Wer kann sich die Wahrheit leisten?</strong></summary>
 
 Ein Labor müsste ein halbes Jahr Arbeit wiederholen. Die Stiftung übernimmt die Kosten, sobald feststeht, dass sich die Wiederholung lohnt.
 
@@ -53,25 +59,34 @@ Die Doktorandin könnte heute anfangen. Ihr Vertrag endet in acht Wochen.
 
 **Dein Gegenzug** · Sichere die Stelle vor der ersten Messung. Vereinbare, dass die letzte Rate auch dann fließt, wenn der aufregende Befund verschwindet. Das Geld fehlt dir jetzt für ein anderes Projekt.
 
+</details>
+
 ## Mandat
 
-**Wer darf Konsequenzen ziehen?**
+<details>
+<summary><strong>Wer darf Konsequenzen ziehen?</strong></summary>
 
 Das Ministerium hat den Fehler schriftlich eingeräumt. Die Sachbearbeiterin muss den nächsten Antrag trotzdem ablehnen. Die Verordnung gilt bis zu ihrer Änderung.
 
 **Dein Gegenzug** · Finde heraus, wer die Anwendung aussetzen darf und wie lange. Lass im Beschluss festhalten, ob die Aussetzung auch für bereits abgelehnte Anträge gilt. Sonst hilft die Reform allen außer denen, die sie erstritten haben.
 
+</details>
+
 ## Infrastruktur
 
-**Wem gehört das System, durch das alle müssen?**
+<details>
+<summary><strong>Wem gehört das System, durch das alle müssen?</strong></summary>
 
 Der Konzern besitzt die Daten, die Software und sämtliche Nutzungsrechte. Die einzige Person, die eine alte Akte wieder einspielen kann, arbeitet seit April beim Anbieter.
 
 **Dein Gegenzug** · Lass vor der Vertragsverlängerung eine zweite Stelle eine Akte übernehmen und bearbeiten. Protokolliere, wessen Schlüssel, Personal und Zeit sie dafür braucht. Ein erfolgreicher Download ist erst der halbe Versuch.
 
+</details>
+
 ## Netzwerke
 
-**Wer ruft wen an, bevor die Sitzung beginnt?**
+<details>
+<summary><strong>Wer ruft wen an, bevor die Sitzung beginnt?</strong></summary>
 
 Um 8.40 Uhr erfährt die Sprecherin der Initiative, dass ihr Antrag in der Sitzung scheitern wird. Um 8.47 Uhr ruft sie den früheren Doktorvater des Vorsitzenden an. Um neun bittet der Vorsitzende sie, den Antrag als gemeinsamen Vorschlag einzubringen.
 
@@ -79,17 +94,22 @@ Wer hat hier wen vereinnahmt?
 
 **Dein Gegenzug** · Kläre vor der Zusage, wer den Wortlaut ändern darf und wer das Personal stellt. Ein gemeinsames Foto verpflichtet niemanden, am Montag noch mitzumachen.
 
+</details>
+
 ## Zeit
 
-**Wer kann warten, bis sein Gegner verschwunden ist?**
+<details>
+<summary><strong>Wer kann warten, bis sein Gegner verschwunden ist?</strong></summary>
 
 Der Ausschuss gibt der Beschwerdeführerin recht. Der Beschluss ist einstimmig. Ihre befristete Stelle ist vor sechs Wochen ausgelaufen.
 
 **Dein Gegenzug** · Verlange vor der Vertagung eine Zwischenentscheidung oder eine verbindliche Verlängerung. Ein freier Prüftermin hilft dir nur, wenn du dann noch Zugang zum Labor hast.
 
+</details>
+
 ## Was wechselt bei einer Unterschrift?
 
-Du beauftragst einen Anbieter mit dem Betrieb eines Dienstes. Darf er auch Einsprüche gegen seine eigenen Entscheidungen prüfen?
+Du entscheidest über einen Dienst, der Anträge bearbeitet. Der Anbieter bietet zwei Verträge an. Nur eine Zeile ändert sich.
 
 | Wer | Paket | Getrennt |
 | --- | --- | --- |
@@ -106,8 +126,6 @@ Du handelst aus, die erste Stelle selbst zu besetzen. Ein Sieg für diese Runde.
 Im Kleingedruckten stehen drei mögliche Fassungen. Die Ausnahme kann für diese eine Stelle gelten, für deine gesamte Amtszeit oder für jeden, der das Amt nach dir übernimmt.
 
 [In einer Partie](gameplay.md) führen alle drei Fassungen heute zum selben Namen auf dem Türschild. Die [geplante Langzeitsimulation](simulation.md) verfolgt, wer beim nächsten Wechsel tatsächlich wieder um Erlaubnis bitten muss.
-
-## Vom Feld zur Befugnis
 
 <details>
 <summary>Was hältst du auf jeder Achse im Spielprotokoll fest?</summary>
@@ -130,10 +148,8 @@ Im Kleingedruckten stehen drei mögliche Fassungen. Die Ausnahme kann für diese
 
 </details>
 
-Daten und Archive gehen in Wissen auf, die öffentliche Bühne in Aufmerksamkeit. Titel und Mandate werden nach tatsächlich wirksamer Befugnis erfasst. Personal hat eine finanzierte Stelle, eine Fähigkeit und eine zeitliche Verfügbarkeit. Diese Angaben gehören zusammen. Beziehungen und Zeit erhalten eigene Einträge, damit man Abhängigkeiten und Verschleppung untersuchen kann.
-
-Für eine Übernahme muss im Protokoll stehen, welches Recht von wem an wen ging, wo es gilt und wann es erlischt. Ein pauschaler Machtwert würde verdecken, dass jemand nach einer Vertragsverlängerung mehr Geld, aber weniger Handlungsspielraum besitzen kann.
+Die [sechs Felder im Weltbrett](model.md) gehören zur spielbaren Fassung. Der Tischentwurf verfolgt zusätzlich, welche Zusage im Netzwerk noch gilt und wem die Zeit davonläuft.
 
 ---
 
-[Tribes](tribes/README.md) · [Das Spiel](gameplay.md) · [Sechs Felder im Browser](model.md)
+[Am Tisch einen Vertrag wählen](erste-partie.md) · [Den Einfluss der Zeit untersuchen](simulation.md)

@@ -1,12 +1,13 @@
-[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `03 / 05`
+[Die Studie](../audit.md) / [Labor](README.md) / Gegenpositionen
+
 
 # Die unbequemste Erklärung zuerst
 
 Eine gute Gegenposition benennt die Beobachtung, bei der wir unsere Lieblingsgeschichte aufgeben müssten.
 
-## Das Archiv ist offline
+## Jemand hat die Daten absichtlich gesperrt
 
-Die Vermutung lautet, jemand wolle die Nachprüfung erschweren. Eine technische Störung oder eine vorsorgliche Abschaltung kann denselben Bildschirm erzeugen. Zeitstempel einzelner Anfragen, Betreibererklärungen, unabhängige Kopien und dokumentierte Änderungen einzelner Bestände beantworten verschiedene Fragen. Ein Fehlercode belegt, dass ein Abruf scheiterte. Ein Motiv braucht zusätzliche Belege.
+Die Vermutung lautet, jemand wolle die Nachprüfung erschweren. Eine technische Störung oder eine vorsorgliche Abschaltung kann denselben Bildschirm erzeugen. Zeitstempel einzelner Anfragen, Betreibererklärungen, unabhängige Kopien und dokumentierte Änderungen einzelner Bestände beantworten verschiedene Fragen. Ein Fehlercode belegt, dass ein Abruf scheiterte. Ein Motiv braucht zusätzliche Belege. [Die Statusmeldung im Wortlaut prüfen](quellen.md#der-ausfall-und-die-löschthese)
 
 ## Die Außenseiter haben recht
 
@@ -20,7 +21,7 @@ Eine vertagte Einführung kann den Amtsinhaber schützen. Sie kann auch eine rea
 
 Ein Sponsor erklärt, wer die Bühne bezahlt hat. Ob er einen Beitrag steuern konnte, erschließt sich aus Freigaberechten, redaktionellen Eingriffen und der Möglichkeit, Kritik ohne Verlust des Mandats zu äußern. Eine Gruppe kann gefördert werden und trotzdem widersprechen.
 
-## Die Mehrheit verschläft die Zukunft
+## Wer die Technik nicht nutzt, hat sie verschlafen
 
 Wer heute keine KI nutzt, kann gut informiert sein und wenig Bedarf haben. Schaue zuerst auf eine konkrete Aufgabe. Kann dieselbe Person nach dem Umbau noch einen Antrag stellen, eine fehlerhafte Einstufung verstehen oder einen Menschen erreichen? Ein fehlender Login beantwortet keine dieser Fragen.
 

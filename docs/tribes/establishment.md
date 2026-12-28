@@ -34,12 +34,19 @@ Die Aktivisten bieten Ruhe bis zur Eröffnung. Dafür wollen sie einen eigenen S
 > **Dein Ziel**  
 > Erfülle deine öffentliche Zusage fristgerecht und zu den vereinbarten Bedingungen.
 
-## Dein erster Zug
+<details>
+<summary><strong>Was du als Erstes tun kannst</strong></summary>
 
+**Dein erster Zug**  
 Lege fest, welcher Nachweis vor der Freigabe vorliegen muss. Damit bindest du auch dich selbst.
 
 **Was du in der Hand hast**  
 Ein Freigaberecht, die Tagesordnung und eine delegierbare Zuständigkeit. Deine stärksten Hebel sind Mandat, Zeit und Netzwerke.
+
+**Erfolg im Spiel**  
+Vergleiche die öffentlich zugesagte Bedingung mit dem tatsächlich gestarteten Dienst am Stichtag.
+
+</details>
 
 <details>
 <summary><strong>Angebot und Gegenwehr</strong></summary>
@@ -59,15 +66,10 @@ Eine Redaktion verlangt eine unabhängige Prüfung und schützt damit ein Labor 
 
 </details>
 
-**Erfolg im Spiel**  
-Vergleiche die öffentlich zugesagte Bedingung mit dem tatsächlich gestarteten Dienst am Stichtag.
-
 ## Nach dem Sieg
 
 Das Gremium hat deine Ausnahmeregelung verlängert. Diesmal hat niemand gefragt, wessen Ausnahme das einmal war. Wer könnte sie morgen noch zurücknehmen?
 
-[Was die Langzeitsimulation untersuchen soll](../simulation.md)
-
 ---
 
-[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md) · [Die Welt danach](../simulation.md)

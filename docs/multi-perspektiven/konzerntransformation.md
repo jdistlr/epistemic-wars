@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `03 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Die Erbengemeinschaft der Zukunft
 
@@ -29,7 +29,7 @@ Wen lädst du zum ersten Gespräch ein?
 
 </details>
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Lege drei Dinge auf den Tisch. Die Architekturgruppe besitzt einen funktionierenden Pilotbetrieb. Die Stabsstelle kontrolliert die Bühne. Die Linie verfügt über zwei knappe Stellen. Der Sponsor bietet beide Stellen gegen das Recht an, die nächste Vorführung zu terminieren. Wer annimmt, kann liefern. Wer den Termin bestimmt, kann die Budgetrunde verstreichen lassen.
 
@@ -37,7 +37,6 @@ Lege drei Dinge auf den Tisch. Die Architekturgruppe besitzt einen funktionieren
 
 Spiele zuerst mit denselben Regeln wie bei einer Forschungsförderung. Tausche nur Fristen, Personal und Vetorechte. Wenn eine Führungskraft gleichzeitig die Freigabe erteilt und über die Karriere des Einwenders entscheidet, prüfe, ob eine zusätzliche Abhängigkeit nötig ist. [Vergleichsplan](../research/hypothesen.md)
 
-> Der Vorstand übernimmt den kulturellen Wandel persönlich. Die bisherigen Initiatoren wurden darüber informiert.
 
 <details>
 <summary><strong>Quellen und Belege</strong></summary>

@@ -1,26 +1,26 @@
-[Epistemic Wars](../README.md) / Intakes
+[Epistemic Wars](../README.md) / [Die Studie](audit.md) / Intakes
 
 # Wie kommt die Welt ins Spiel?
 
-**Vorschlag für die gemeinsame Engine · Noch kein automatischer Import**
+Ein Archiv öffnet hundert Akten. Acht davon werfen Fragen auf. Das Haus nebenan meldet keinen einzigen Verdachtsfall. Es hat zehn seiner hundert Akten geöffnet.
 
-Acht Hinweise in einem Archiv. Im Nachbarhaus kein einziger.
+**Welchem Haus würdest du die nächste Untersuchung anvertrauen?**
 
-Wem würdest du die nächste Untersuchung anvertrauen?
+Die Antwort hängt auch davon ab, ob du vor der Vergabe noch einmal nachsehen darfst. Darin steckt schon die erste Entscheidung.
 
-Das erste Haus hat alle hundert Akten geöffnet. Das zweite zehn von hundert.
+## Was wir übernehmen
 
-Der frühe Entwurf dazu hieß **Ohne Befund**.
+Ein *Intake* ist ein Vorschlag, eine Beobachtung in eine spielbare Frage zu übersetzen. Die heutigen Browserpartien haben feste Ausgangslagen. Später soll ein solcher Impuls auch eine laufende Welt treffen können.
 
-## Was ein Intake verändert
+1. **Den Wortlaut sichern.** Wer hat wann was gesagt? Was war damals bekannt? Welche Berichtigung kam später?
+2. **Den Konflikt finden.** Wer braucht etwas von wem? Wer kann ablehnen? Welche Möglichkeit verfällt zuerst?
+3. **Zwei Verläufe ermöglichen.** Verändere eine Bedingung. Kann dabei auch die Seite recht behalten, die du ursprünglich verdächtigt hast?
+4. **Den Schauplatz wechseln.** Gleiche Rechte und Fristen müssen dieselben Möglichkeiten ergeben, auch wenn aus dem Institut ein Unternehmen wird.
 
-Ein Intake ist ein Anlass, aus dem wir eine spielbare Frage entwickeln. Das kann ein Fachartikel sein, ein Widerspruch zwischen zwei Akten oder die Erfahrung einer Person, die an einer angeblich offenen Tür gescheitert ist.
+Fehlt die Entscheidung, bleibt der Hinweis im [Quellenregister](research/quellen.md). Ein ungeklärter Vorwurf kann als öffentliche Äußerung Folgen haben. Ob er zutrifft, bleibt gesondert zu prüfen.
 
-Die Spielwelt soll auch ohne einen solchen Anlass starten können. Ein Intake kann die Ausgangslage prägen, eine laufende Partie treffen oder dieselbe Welt unter veränderten Bedingungen ein zweites Mal in Gang setzen.
-
-Ein öffentlicher Vorwurf kann bereits eine Sitzung platzen lassen, während über seine Richtigkeit noch überhaupt nichts feststeht.
-
-## Fünf Wege ins Spiel
+<details>
+<summary><strong>Was können wir als Ausgangspunkt nehmen?</strong></summary>
 
 **Eine Behauptung macht Karriere**  
 Ein Essay, eine Substack-Notiz oder ein Post liefert zunächst einen Wortlaut mit Absender und Datum. Wir verfolgen, wer ihn aufgreift, kürzt oder bestreitet. Zehn Wiederholungen derselben Quelle können zehn Empfänger erreichen. Es bleibt eine Quelle.
@@ -37,9 +37,9 @@ Ein Benchmark steigt, die Zahl der Fehler sinkt, die Produktivität legt zu. Was
 **Jemand kommt in der Statistik gar nicht mehr vor**  
 Ein Dienst meldet kürzere Wartezeiten. Die frühere Anlaufstelle ist geschlossen. Wer das neue Konto nicht anlegen konnte, hat auch keine Wartezeit. Im Gegenversuch bleibt ein zweiter Zugang offen.
 
-[Die acht gesellschaftlichen Perspektiven](multi-perspektiven/README.md) liefern Material für alle fünf Wege. Eine Geschichte kann mehrere davon gleichzeitig nehmen.
+</details>
 
-## Drei frühe Entwürfe
+## Drei Versuche für verschiedene Spielwelten
 
 Alle Zahlen hier sind erfundene Spielwerte. Du kannst dieselben Entscheidungen an einem Forschungsarchiv, einem KI-Test oder einer internen Revision ausprobieren.
 
@@ -76,24 +76,36 @@ Der Prüfdienst hat einen folgenreichen Fehler entdeckt. Künftig soll jede Unte
 
 </details>
 
-## Was passiert, wenn mehrere Hinweise gleichzeitig eintreffen?
+## Die vorläufige Vollmacht
 
-Am Morgen meldet ein Prüfdienst eine Auffälligkeit. Mittags verbreiten fünf Redaktionen seinen Bericht. Am Abend trifft eine ältere Berichtigung ein. Inzwischen hat ein Geldgeber die nächste Auszahlung gestoppt.
+Ein Archiv fällt aus. Öffentlich wird gefragt, ob gerade Daten verschwinden. [Der reale Anlass und die Grenzen des Verdachts](research/quellen.md#der-ausfall-und-die-löschthese)
 
-Drei verschiedene Dinge haben sich bewegt. Mehr Leute kennen den Vorwurf. Der Befund muss anhand der Berichtigung neu geprüft werden. Und das Geld fehlt weiterhin.
+**Ab hier ist die Geschichte erfunden.** Eine unabhängige Prüferin hat eine vollständige Kopie. Bis morgen müssen drei Teams ihre Förderung verlängern lassen. Alle drei brauchen Einsicht. Der Ausschuss kann heute nur noch eine Frage entscheiden. Wer darf über den Zugang zum Bestand verfügen, auch nach der Wiedereröffnung?
 
-Für die Simulation bewahren wir den ursprünglichen Bericht und die Berichtigung mit ihren jeweiligen Empfängern auf. Der Beschluss des Geldgebers verweist auf die Fassung, die ihm damals vorlag. Im zweiten Durchlauf bekommt er die Berichtigung vor seiner Entscheidung. Würde er jetzt anders handeln?
+»Ich kann allen drei helfen«, sagt die Prüferin. »Wer von uns entscheidet eigentlich, wer an die Kopie darf?«
 
-[Wie wir Evidenz, Autorität, Resonanz und Wirkung trennen](epistemic-dynamics/README.md)
+<details>
+<summary><strong>Du behältst die Entscheidung.</strong> Die Prüferin stellt die Kopie bereit.</summary>
 
-## Wann wird aus einem Hinweis eine Regel?
+Der Ausschuss muss die Anträge selbst freigeben. Seine nächste Sitzung liegt hinter der Frist. Die drei Teams beantragen eine Verlängerung. Ob sie sie bekommen, entscheidet der Geldgeber.
 
-Ein Hinweis bekommt eine Quelle und einen Prüfstand. Wir halten die stärkste Gegenlesart daneben und bauen einen fiktiven Konflikt, in dem beide Ausgänge möglich bleiben. Erst dann verteilen wir Rollen, Rechte, knappe Fähigkeiten und Fristen.
+</details>
 
-Die Gegenprobe wechselt den Schauplatz. Wird aus dem Fachgremium ein Förderausschuss und aus dem Labor ein Konzernteam, muss bei identischen Rechten dasselbe möglich bleiben. Fehlt im zweiten Fall etwa eine Berufungsinstanz, ändern wir genau diese Bedingung.
+<details>
+<summary><strong>Du überträgst die Entscheidung.</strong> Die Prüferin darf selbst freigeben.</summary>
 
-**Wer sendet, wer prüft, wer entscheidet, wer trägt die Folgen?** Bleibt nach dem Austausch der Namen keine Entscheidung übrig, bleibt der Fund im [Quellenregister](research/quellen.md).
+Die Prüferin lässt alle drei Teams rechtzeitig an die Daten. Ein viertes Team beantragt Einsicht, um ihr Prüfverfahren zu untersuchen.
+
+Sein Antrag landet bei ihr.
+
+</details>
+
+In beiden Verläufen kommt das Archiv mit unverändertem Bestand zurück. Eine erteilte Vollmacht gilt bis auf Widerruf. Wer hat nach der Wiedereröffnung einen Grund, sie auf die Tagesordnung zu setzen?
+
+**Für die Langzeitsimulation** wiederholen wir den Ausfall mit derselben Kopie, denselben Fristen und denselben Beteiligten. Diesmal endet die übertragene Vollmacht automatisch mit der Wiedereröffnung. Vergleiche, wer die nächsten Anträge tatsächlich freigibt, wie lange sie warten und ob jemand die Prüferin unabhängig überprüfen kann.
+
+Die vierte Anfrage kann auch sofort bewilligt werden. Dass jemand Kritik verhindern könnte, lässt offen, wie er mit ihr umgeht.
 
 ---
 
-[Eine Partie spielen](gameplay.md) · [Eine Welt weiterlaufen lassen](simulation.md) · [Versuchsplan](research/langzeitversuche.md)
+[Alle acht Perspektiven](multi-perspektiven/README.md) · [Wie eine Behauptung wandert](epistemic-dynamics/README.md) · [Langzeitsimulation](simulation.md)

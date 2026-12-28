@@ -1,20 +1,15 @@
-[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `05 / 05`
+[Die Studie](../audit.md) / [Labor](README.md) / Quellen
+
 
 # Quellenregister
 
 **Redaktionsstand 28. Dezember 2026**
 
-Die folgenden Einträge ordnen Originalarbeiten, Gegenprüfungen, Meldungen und Diskussionsbeiträge nach der Frage, für die sie herangezogen wurden. Mehrere Zugänge zu einem Text zählen als eine Quelle. Die Links führen teils zu laufend aktualisierten Seiten. Die Zahlen der Auditwelle gehören zum Abruf vom 27. Dezember.
+Ein Original belegt, was veröffentlicht wurde. Eine Berichtigung zeigt, was sich geändert hat. Ein öffentlicher Beitrag zeigt, welche Fassung jemand verbreitet hat. Mehrere Zugänge zu einem Text zählen als eine Quelle. Die Links führen teils zu laufend aktualisierten Seiten. Die Zahlen der Auditwelle gehören zum Abruf vom 27. Dezember.
 
 [Datierte Forschungsnotiz mit Berechnungen](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/auditwelle.md) · [Frühere Quellenfassungen und AKUMA-Prüfsumme](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/docs/epistemic-dynamics/sources.md)
 
-[Macht](#macht-und-organisation) · [Forschung](#forschung-unter-beobachtung) · [Klima](#sprache-und-klimaforschung) · [Unternehmen](#unternehmen-und-teilhabe) · [Simulation](#simulation)
-
-## Zur Prüfung vorgemerkt
-
-[Substack · @controlstudies · Notiz 422961490](https://substack.com/@controlstudies/note/c-422961490) · Eingang am 28. Dezember 2026. Der Wortlaut ließ sich beim Abruf nicht verifizieren. Bis der Text und seine Verweise vorliegen, bleiben Inhalt und Zuordnung offen. Die Notiz begründet keine Spielannahme.
-
-[Wie wir mit solchen Hinweisen umgehen](../intakes.md)
+[Macht](#macht-und-organisation) · [Forschung](#forschung-unter-beobachtung) · [Dataverse](#der-ausfall-und-die-löschthese) · [Klima](#sprache-und-klimaforschung) · [Unternehmen](#unternehmen-und-teilhabe) · [Simulation](#simulation)
 
 ## Macht und Organisation
 
@@ -89,9 +84,9 @@ Die Rechnung für die Geschwindigkeit ist direkt aus dem Artikel überprüfbar. 
 </details>
 
 <details>
-<summary><strong>Ausfall und Verdacht</strong></summary>
+<summary><strong>Weitere Ausfälle und öffentliche Reaktionen</strong></summary>
 
-Harvard meldete eine Unterbrechung über die Winterpause. Springer Nature erklärte, Systeme wegen eines Sicherheitsvorfalls angehalten zu haben. Der Unternehmenskanal ist veränderlich. Die getrennten Meldungen belegen keine gemeinsame Ursache. Die folgenden Posts zeigen, wie aus zeitlicher Nähe eine Geschichte entsteht.
+Springer Nature erklärte, Systeme wegen eines Sicherheitsvorfalls angehalten zu haben. Der Unternehmenskanal ist veränderlich. Die getrennten Meldungen belegen keine gemeinsame Ursache. Die folgenden Posts zeigen, wie aus zeitlicher Nähe eine Geschichte entsteht.
 
 [Harvard Dataverse · Status](https://support.dataverse.harvard.edu/status) · [Springer Nature · Unternehmenskanal](https://de.linkedin.com/company/springernature) · [Fediwire · dokumentierte Abrufe](https://fediwire.org/articles/springer-nature-journal-access-outage-december-20261226) · [X · Ausfallmeldung](https://x.com/MetascienceObs/status/2136211645970239811) · [X · Verdacht](https://x.com/RolandBakerIII/status/2136850853072093335) · [Inshorts · Schlagzeile](https://inshorts.com/en/amp_news/harvard-takes-down-site-after-ai-exposes-fake-data-in-nobel-winner-s-research-1798384543278)
 
@@ -123,6 +118,21 @@ Die gemessene Konzentration hängt vom verwendeten Index ab. Der Geschäftsberic
 [Verlagskonzentration im Datenbankvergleich](https://doi.org/10.1371/journal.pone.0327015) · [Wiley · Geschäftsbericht](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm) · [STM Integrity Hub](https://stm-assoc.org/what-we-do/strategic-areas/research-integrity/integrity-hub/) · [US-Justizministerium · Dana-Farber](https://www.justice.gov/usao-ma/pr/dana-farber-cancer-institute-agrees-pay-15-million-settle-fraud-allegations-related) · [Retraction Watch · historische Dokumente](https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/)
 
 </details>
+
+## Der Ausfall und die Löschthese
+
+**Was Harvard meldet**  
+Die [Statusmeldung vom 24. Dezember 2026](https://support.dataverse.harvard.edu/status) nennt eine Unterbrechung über die Winterpause. Harvard erwartet eine schrittweise Wiederaufnahme in der Woche ab dem 4. Januar 2027. Die Meldung betrifft [Harvard Dataverse](https://library.harvard.edu/services-tools/harvard-dataverse), ein Forschungsdatenrepositorium. Sie nennt weder die Ursache noch einen verbindlichen Termin für den vollständigen Betrieb.
+
+**Was der Beitrag daraus macht**  
+[Jamie Andrews · Substack-Notiz 422961490](https://substack.com/@controlstudies/note/c-422961490) spricht allgemeiner vom Datenportal der Universität. Andrews fragt, ob angesichts der KI-gestützten Fehlersuche Daten gelöscht würden. Die eingebettete Statusmeldung belegt den Ausfall. Sie liefert keinen Beleg für eine Löschung oder deren Motiv.
+
+Den sichtbaren Beitrag haben wir am 28. Dezember 2026 anhand eines Screenshots ausgewertet und die Statusmeldung separat geprüft. Der direkte Abruf der Notiz war gesperrt. Die Antworten und mögliche spätere Ergänzungen sind offen.
+
+**Was den Verdacht prüfbar machen würde**  
+Für einen konkreten Datensatz bräuchten wir seine dauerhafte Kennung, eine frühere Fassung und einen Vergleich nach Wiederherstellung des Zugangs. Harvards [Archivierungsrichtlinie](https://support.dataverse.harvard.edu/harvard-dataverse-preservation-policy) sieht bei einer formellen Rücknahme eine verbleibende Seite mit den wichtigsten Zitationsdaten vor. Die Richtlinie beschreibt das vorgesehene Verfahren. Ob es in einem konkreten Fall angewandt wurde, bleibt zu prüfen.
+
+[Zum fiktiven Intake · Die vorläufige Vollmacht](../intakes.md#die-vorläufige-vollmacht)
 
 ## Sprache und Klimaforschung
 

@@ -2,17 +2,11 @@
 
 *Ein Strategiespiel über die bemerkenswerte Karriere der Wahrheit.*
 
-**In Entwicklung** · Die ersten Partien sind spielbar. Die Langzeitsimulation ist im Entwurf.
+Du kannst recht haben, öffentlich recht bekommen und trotzdem am Montag nach einer Vorschrift arbeiten, von der inzwischen alle wissen, dass sie auf einem Irrtum beruht.
 
-Es gibt fünf Wörter, auf die sich erstaunlich viele erfolgreiche Reformbewegungen irgendwann verständigen können.
+**Wen müsstest du überzeugen, damit sich am Montag etwas ändert?**
 
-»Wir übernehmen das jetzt selbst.«
-
-Wer darf nach einer erfolgreichen Aufklärung eigentlich über die nächste entscheiden?
-
-## Was passiert hier gerade?
-
-Wir erleben eine ungeheuerliche gesellschaftliche Gleichzeitigkeit.
+## Der Kampf um die Deutungshoheit
 
 Eine jahrzehntelang etablierte Wissenschaftselite wird von Einzelpersonen mit KI-Werkzeugen überprüft. Eine Generation von Führungskräften finanziert ihre eigenen vermeintlichen Disruptoren. Aktivisten übernehmen Institutionen, deren Macht sie ursprünglich brechen wollten.
 
@@ -20,48 +14,33 @@ Neue Prüfer entwickeln Geschäftsmodelle aus der Entzauberung der alten Autorit
 
 Und ein erheblicher Teil der Gesellschaft versucht währenddessen herauszufinden, warum plötzlich alles anders funktioniert.
 
-**Willkommen bei Epistemic Wars.**
+In Epistemic Wars geraten Menschen aneinander, die sich über den Fehler längst einig sein können. Der Streit beginnt, sobald jemand fragt, wer die Rechnung übernimmt und wer künftig kontrollieren darf.
 
-## Wer kämpft hier eigentlich gegen wen?
+## Wer braucht hier eigentlich wen?
 
-Die **Experten** besitzen Erkenntnisse, für deren Konsequenzen ihnen die Befugnisse fehlen.
+Die **Experten** haben den **Meinungsmachern** eine Stunde lang erklärt, weshalb das Wort „eindeutig“ aus dem Bericht muss. Jetzt hören sie es in den Abendnachrichten. Morgen hat der Moderator den Minister im Studio.
 
-Das **Establishment** besitzt die Befugnisse und ist zunehmend darauf angewiesen, dass ihm noch jemand die Welt erklärt.
+Wen werden die Experten heute noch anrufen?
 
-Die **Aktivisten** wollen diese Ordnung überwinden. Die **Meinungsmacher** entscheiden mit, ob ihre Revolution überhaupt stattfindet.
+Die **Aktivisten** wollen mit dem **Establishment** an einen Tisch. Ein Platz ist frei. Das **Kapital** würde ihn finanzieren. Die **Betreiber** wissen, wer dann noch an die Akten kommt.
 
-Das **Kapital** finanziert vorsichtshalber beide Seiten.
+Die **Ungefragten** haben den Bescheid, um den sich alle streiten.
 
-Die **Betreiber** kennen den Ausschalter.
+[Die Spielwelt erkunden](docs/spielwelt.md) · Sieben Porträts und acht Machtfragen
 
-Und die **Ungefragten** sollen bis Montag ihr Benutzerkonto aktualisieren.
+## Was würdest du ändern?
 
-Was treibt diese Menschen an? Was fürchten sie? Wen verachten sie insgeheim? Von wem sind sie abhängig?
+**[Eine Partie spielen](docs/gameplay.md)**  
+Greif einmal ein. Lass die anderen reagieren. Vergleiche beide Ausgänge.
 
-Gelegentlich fällt zweimal derselbe Name.
+**[Die Langzeitsimulation im Entwurf](docs/simulation.md)**  
+Was wird aus einer Bewegung, wenn ihre Gründer gehen und ihre Privilegien bleiben?
 
-## Die eigentlich interessante Machtfrage
-
-Wer weiß längst, dass die Geschichte nicht stimmt?  
-Wer darf offiziell feststellen, dass sie nicht stimmt?  
-Wer entscheidet, ob es überhaupt jemanden interessiert?
-
-Und wer kann es sich leisten, so lange zu warten, bis sein Gegner verschwunden ist?
-
-[Die Spielwelt mit sieben Porträts und acht Machtachsen](docs/spielwelt.md)
-
-## Wo fängt eine Partie an?
-
-Ein Verdacht, eine Gegenstudie, ein gestrichener Etat. [Was davon kommt ins Spiel?](docs/intakes.md)
-
-**[Die Partie](docs/gameplay.md)** · Du kannst beobachten, eingreifen, eine Seite übernehmen oder sämtliche Interessen gegeneinander ausspielen.
-
-**[Die Langzeitsimulation](docs/simulation.md)** · Du legst die Ausgangslage fest. Dann lässt du die Tribes über Generationen handeln. Welche Bewegung verschwindet? Welche schreibt irgendwann die Zulassungsbedingungen für ihre Nachfolger?
-
-Und wann würdest du selbst sagen, dass du es lieber übernimmst?
+**[Die Studie lesen](docs/audit.md)**  
+Verfolge, was ein Befund auf dem Weg zur Entscheidung gewinnt, verliert und gelegentlich frei dazuerfindet.
 
 > Auch eine vollständige Aufklärung kann mit einer ausgesprochen erfolgreichen Machtübernahme enden.
 
----
+**In Entwicklung** · Zwei kurze Browserpartien sind spielbar. Die sieben Rollen gibt es am Spieltisch. Die Langzeitsimulation ist ein Entwurf.
 
-[Das Labor](docs/research/README.md) · [Technik](docs/engineering.md)
+[Quellen und Gegenproben](docs/research/README.md) · [Technik](docs/engineering.md)

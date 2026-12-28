@@ -2,6 +2,10 @@
 
 # Die zweite Unterschrift
 
+*Tischpartie für eine oder mehrere Personen · Drei Runden*
+
+Für einen ersten Versuch reicht es, einen der beiden Verträge zu wählen und den Verlauf aufzuklappen. Für die freie Partie braucht ihr Papier, einen Stift und drei Münzen.
+
 Du leitest die Vergabe von Stipendien in Haus A. Eine Bewerberin hat alle Unterlagen auf Papier abgegeben. Der neue Dienst sortiert sie aus. Er wurde ausschließlich mit Onlineanträgen getestet.
 
 Du hast öffentlich versprochen, dass eine unabhängige Stelle solche Fälle bis zum Ende der dritten Runde neu prüfen kann.
@@ -34,7 +38,7 @@ Die Verzögerung hat sich für die Bewerberin gelohnt. Ob sie das Stipendium bek
 
 </details>
 
-Der Preis und der Prüfbericht sind in beiden Verläufen gleich. **In welchem Verlauf ändert sich für die Bewerberin etwas?**
+Der Preis und der Prüfbericht sind in beiden Verläufen gleich. In einem Fall kann die Bewerberin wieder in die Auswahl kommen. Welcher Satz im Vertrag hat ihr das ermöglicht?
 
 ## Jetzt die Seiten wechseln
 

@@ -4,6 +4,8 @@
 
 **Versuchsplan · Noch keine Simulationsergebnisse**
 
+Die Nachfolge ist ein Beispiel. Die sechs Beobachtungen weiter unten gelten auch für Archive, Plattformen und politische Gremien.
+
 Eine Leitung erkämpft das Recht, ihr Team zu besetzen. Nach dem Wechsel fällt es an den Vorstand zurück oder bleibt beim Amt. Aus dem [Vertragsexperiment](../simulation.md#womit-beginnt-eine-welt) ergeben sich zwei verschiedene Fragen.
 
 1. **Wer darf auswählen?** Das können wir direkt aus dem Vertrag ablesen. Hier prüfen wir die korrekte Ausführung der Regel.
@@ -117,7 +119,7 @@ Vergleiche pro Welt beide Varianten. Berichte, wie oft sich die Wahl ändert, in
 
 Lange Läufe brauchen speicherbare Zwischenstände. Abbruch bei erschöpftem Zeitbudget, ohne verbleibende Handlung und ohne künftiges Ereignis oder bei nachgewiesener Wiederholung des vollständigen entscheidungsrelevanten Zustands einschließlich Zufallszustand. Ein unveränderter Vorstand allein beweist keinen Stillstand.
 
-## Was den Entwurf widerlegen würde
+## Bei welchen Ergebnissen wir die Regeln korrigieren müssen
 
 - Vor dem ersten Personalwechsel unterscheiden sich A und B, obwohl im kleinen Regeltest niemand auf die spätere Klausel reagieren darf.
 - Eine bloße Umbenennung von „Vorstand“ in „Fakultätsrat“ verändert bei sonst gleichem Aufbau das Ergebnis.

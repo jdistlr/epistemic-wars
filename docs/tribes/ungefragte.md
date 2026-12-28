@@ -34,12 +34,19 @@ Die Behörde bietet dir eine Ausnahme an. Die Initiative braucht genau deinen Ab
 > **Dein Ziel**  
 > Erhalte die zugesagte Leistung rechtzeitig oder erreiche eine neue Entscheidung über deine Ablehnung.
 
-## Dein erster Zug
+<details>
+<summary><strong>Was du als Erstes tun kannst</strong></summary>
 
+**Dein erster Zug**  
 Verlange eine verständliche Begründung, probiere den Ausweichweg aus oder schließe dich mit jemandem zusammen, dessen Bescheid anders ausfiel.
 
 **Was du in der Hand hast**  
 Den eigenen Bescheid, Erfahrung mit den tatsächlichen Folgen und das Recht, über die eigene Teilnahme zu entscheiden. Deine stärksten Hebel sind Zeit, Wissen und Netzwerke.
+
+**Erfolg im Spiel**  
+Der Antrag ist erledigt oder eine andere zuständige Person hat ihn vor Fristablauf tatsächlich neu entschieden. Ein Bestätigungsschreiben genügt nicht.
+
+</details>
 
 <details>
 <summary><strong>Angebot und Gegenwehr</strong></summary>
@@ -59,15 +66,10 @@ Eine Person hat keinen Bedarf, eine andere wartet auf eine Schulung, eine dritte
 
 </details>
 
-**Erfolg im Spiel**  
-Der Antrag ist erledigt oder eine andere zuständige Person hat ihn vor Fristablauf tatsächlich neu entschieden. Ein Bestätigungsschreiben genügt nicht.
-
 ## Nach dem Sieg
 
 Du hast deine Ausnahme bekommen. Im nächsten Jahr melden sich weniger Menschen mit demselben Problem. Gibt es weniger Ablehnungen oder weniger Menschen, die noch wissen, wo sie sich beschweren können?
 
-[Was die Langzeitsimulation untersuchen soll](../simulation.md)
-
 ---
 
-[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md) · [Die Welt danach](../simulation.md)

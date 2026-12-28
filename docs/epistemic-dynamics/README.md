@@ -1,17 +1,10 @@
-[Epistemic Wars](../../README.md) / [Das Labor](../research/README.md) / Modell
+[Die Studie](../audit.md) / Erkenntnismodell
 
-# Epistemic Dynamics
+# Welcher Satz hat die Bestellung ausgelöst?
 
-*Die erste Fassung lag falsch. Die zweite lag rechtzeitig vor. Welche von beiden hat den Auftrag ausgelöst?*
+*Epistemic Dynamics · Modellentwurf*
 
-Ein Gutachten kann eine Behauptung einschränken, während dieselbe Behauptung an anderer Stelle eine Mehrheit gewinnt. Vier getrennte Fragen halten diesen Widerspruch lesbar.
-
-- **[Evidenz](evidenz.md)** · Was trägt der Befund?
-- **[Autorität](autoritaet.md)** · Wer darf aus dem Befund eine verbindliche Regel machen?
-- **[Resonanz](resonanz.md)** · Welche Fassung wurde von wem benutzt?
-- **[Wirkung](wirkung.md)** · Was ist nach dem Beschluss tatsächlich anders?
-
-## Eine Behauptung wandert
+In einem Haus kommt die Berichtigung am Mittwoch an. Im anderen am Freitag. Am Donnerstag wird bestellt.
 
 ![Die Kurzfassung erreicht beide Häuser. Die Berichtigung erreicht Haus A vor der Bestellung und Haus B erst danach.](../visuals/zustellung.svg)
 
@@ -37,7 +30,14 @@ Es kann die Bestellung prüfen. Der Lieferant hat bereits gearbeitet.
 
 </details>
 
-Ein **Befund** verweist auf Eingaben und eine Methode. Eine **Aussage** hat einen Wortlaut, eine Herkunft und gegebenenfalls mehrere Vorgänger. Eine **Prüfung** beurteilt eine bestimmte Aussage in einem abgegrenzten Bereich. Eine **Entscheidung** nennt die tatsächlich berücksichtigten Fassungen. Die **Ausführung** hinterlässt eine eigene Spur.
+## Vier Spuren im Protokoll
+
+- **[Evidenz](evidenz.md)** · Was tragen die Messungen und was bleibt offen?
+- **[Resonanz](resonanz.md)** · Welche Fassung erreicht wen?
+- **[Autorität](autoritaet.md)** · Wer darf die Bestellung ändern?
+- **[Wirkung](wirkung.md)** · Was wird geliefert, bezahlt oder zurückgenommen?
+
+Ein Widerruf ändert, was ab heute vertreten wird. Wenn wir damit auch die frühere Fassung überschreiben, lässt sich die gestrige Bestellung nicht mehr erklären.
 
 <details>
 <summary><strong>Begriffe für das Spielprotokoll</strong></summary>

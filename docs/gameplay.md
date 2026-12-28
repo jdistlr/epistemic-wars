@@ -1,24 +1,23 @@
-[Epistemic Wars](../README.md) / Das Spiel
+[Epistemic Wars](../README.md) / Die Partie
 
-# Die Partie
+# Was ändert ein einziger Zug?
 
-**In Entwicklung · Im Browser spielbar**
+**Spielbar im Browser · In Entwicklung**
 
-Zwei Runden lang hast du zugesehen. Inzwischen gilt die Lizenz der Institutionellen auch für die Wissenschaft. Du fragst dich, ob du das hättest verhindern können.
+Zwei Runden lang hast du zugesehen. Eine Lizenz aus der Verwaltung gilt inzwischen auch in der Wissenschaft. Nur die Institutionellen und ihre Verbündeten haben dort noch Zugang zu den Daten. Hättest du das verhindern können?
 
-Du kannst zurückgehen. Die anderen Seiten dürfen auf deinen Eingriff reagieren.
+Genau das kannst du ausprobieren.
 
-## Was kann ich selbst verändern?
+## Dein erster Eingriff
 
-**[Weltbrett im Browser öffnen](https://jdistlr.github.io/epistemic-wars/)**
+**[Das Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/)**
 
-Wähle **Beobachten** und zweimal **Eine Runde ansehen**. Verfolge die Lizenz, die von der Verwaltung in die Wissenschaft wandert.
+1. Wähle **Beobachten** und tippe zweimal auf **Eine Runde ansehen**. Achte darauf, wohin die Lizenz wandert.
+2. Tippe auf **Runde zurück** und dann auf **Eingreifen**. Wähle unter **Du steuerst** den Eintrag **Institutionelle**.
+3. Wähle **Wissenschaft** und **Thema auf die Bühne bringen**. Damit verschiebst du die Übernahme der Lizenz.
+4. Öffne vor dem Ausspielen **Mit und ohne deinen Eingriff** und tippe auf **Enden vergleichen**.
 
-Übernimm jetzt die Seite, die den Beschluss gefasst hat. **Was passiert, wenn du ihn eine Runde lang aufhältst?**
-
-1. Tippe auf **Runde zurück**, dann auf **Eingreifen**.
-2. Wähle **Institutionelle** und als Schauplatz **Wissenschaft**. Nimm **Thema auf die Bühne bringen**.
-3. Öffne vor dem Ausspielen **Mit und ohne deinen Eingriff**. Tippe auf **Enden vergleichen**.
+Die anderen drei Tribes dürfen auf deinen Zug reagieren. Nach deinem Eingriff handeln alle wieder selbstständig.
 
 <details>
 <summary><strong>Auflösung</strong> · Wer hat durch den Aufschub gewonnen?</summary>
@@ -32,9 +31,11 @@ Die Lizenz kommt später. Am Ende gilt sie in beiden Partien. So viele Felder ko
 | Reformer | 3 | 4 |
 | Disruptoren | 6 | 6 |
 
-Die Zahl der laufenden Betriebe bleibt für jede Seite gleich. Das sind Spielwerte für diesen einen Vergleich im Weltbrett 0.6.2. Nach dem Eingriff ziehen alle vier Tribes selbstständig weiter.
+Die Zahl der laufenden Betriebe bleibt für jede Seite gleich. Das sind Spielwerte für diesen einen Vergleich im Weltbrett 0.6.2.
 
 </details>
+
+Auf dem Weltbrett zählt am Ende getrennt, wer [Felder kontrolliert](model.md), Regeln erlassen und Betriebe gestartet hat. Du kannst politischen Einfluss gewinnen, ohne einen einzigen zusätzlichen Betrieb in Gang zu bringen.
 
 ## Wer steuert?
 
@@ -47,23 +48,11 @@ Du triffst die Entscheidungen einer Seite. Die anderen drei verfolgen ihre eigen
 **Alle Tribes steuern**  
 Wechsle die Rolle, während du die Runde planst. Seiten, denen du keinen Zug vorgibst, entscheiden selbst.
 
-## Was möchtest du spielen?
+## Lieber selbst unterschreiben?
 
-Die beiden Browserfassungen haben feste Ausgangslagen und vier Tribes. Am Tisch verhandelst du selbst, was im Vertrag steht. Die [freie Wahl der Ausgangslage](intakes.md) ist für die gemeinsame Engine vorgesehen.
+**[Der Entscheidungstisch](https://jdistlr.github.io/epistemic-wars/next/) · Vier Runden**
 
-### Weltbrett
-
-**[Macht verschieben](https://jdistlr.github.io/epistemic-wars/)** · Sechs Runden
-
-Wissenschaft, Plattformen, Konzern und Verwaltung teilen sich eine Welt. Handle ein Bündnis aus oder sichere dir ein Mandat. Unter **Erzählungen und Bündnisse** siehst du die Partner. Bestätige mit **Runde spielen**. Das **Rundenprotokoll** zeigt, was tatsächlich geschah.
-
-Am Ende zählt das Spiel getrennt, wer Felder kontrolliert, Regeln erlassen und Betriebe gestartet hat. [Die sechs Machtfelder](model.md)
-
-### Entscheidungstisch
-
-**[Zwei Verträge vergleichen](https://jdistlr.github.io/epistemic-wars/next/)** · Vier Runden
-
-Der schnellste Anbieter möchte seine eigene Erfolgsbilanz prüfen. Öffne unter **Wer kann was?** den Punkt **Verträge im Gegenlauf vergleichen** und wähle **Zwei Varianten durchspielen**. Läuft der Betrieb? Hat ein unabhängiger Bericht die Entscheidung erreicht?
+Der schnellste Anbieter möchte seine eigene Erfolgsbilanz prüfen. Öffne unter **Wer kann was?** den Punkt **Verträge im Gegenlauf vergleichen** und wähle **Zwei Varianten durchspielen**. Achte auf den Unterschied zwischen einem laufenden Betrieb und einem unabhängigen Bericht.
 
 <details>
 <summary>Selbst unterschreiben oder den Schauplatz wechseln</summary>
@@ -77,16 +66,6 @@ Starte als **Institutionelle**. Wähle **Schnell und exklusiv**. Geh mit **Runde
 Unter **Tribe, Spielweise und Schauplatz** wechselst du zwischen den Fällen. Der Schauplatzwechsel startet eine neue Partie. Im Einzelspiel löst jeder Zug die Runde sofort aus. Wenn du alle steuerst, kannst du für einzelne Seiten **Passen** wählen.
 
 </details>
-
-### Die zweite Unterschrift
-
-**[Am Tisch verhandeln](erste-partie.md)** · Drei Runden
-
-Eine Bewerberin hat ihren vollständigen Antrag auf Papier eingereicht. Das System sortiert ihn aus. Wer bearbeitet ihre Beschwerde?
-
-Sechs Kernrollen und die Ungefragten auf Probe. Spiele allein oder verteile die Rollen. Die erste Partie führt dich durch die Entscheidung. Für eigene Verhandlungen gibt es die [Spielregeln](spielregeln.md).
-
-## Die vier Tribes im Browser
 
 <details>
 <summary>Was will jede Seite erreichen?</summary>
@@ -102,14 +81,14 @@ In der Vorschau gibt es nur einen Anbieter. Deshalb gewinnen oder verlieren die 
 
 </details>
 
+**[Die zweite Unterschrift](erste-partie.md) · Drei Runden auf Papier**
+
+Sechs Kernrollen, ein siebter Platz auf Probe. Hier könnt ihr auch über die Klausel verhandeln, die euch im Browser fehlt. [Freie Verhandlungen](spielregeln.md)
+
 ## Der Tag nach dem Sieg
 
-Die Lizenz gilt. Die Proteste sind abgeflaut. Die Prüfer haben jetzt eine feste Stelle. Beim nächsten Streit entscheidet einer von ihnen, welche Beschwerden zulässig sind.
+Die Proteste sind abgeflaut. Die Prüfer haben jetzt eine feste Stelle. Beim nächsten Streit entscheidet einer von ihnen, welche Beschwerden zulässig sind.
 
 Hat der Protest sein Ziel erreicht? Oder hat er die Leute verloren, die ihn beim nächsten Mal organisieren könnten?
 
-Hier endet die spielbare Partie. Der Entwurf für die **[Langzeitsimulation](simulation.md)** setzt genau an dieser Frage an.
-
----
-
-[Die Spielwelt](spielwelt.md) · [Das Labor](research/README.md)
+[Die geplante Langzeitsimulation](simulation.md) · [Wer hinter den Rollen steckt](tribes/README.md)

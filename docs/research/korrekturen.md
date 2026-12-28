@@ -1,4 +1,5 @@
-[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `01 / 05`
+[Die Studie](../audit.md) / [Labor](README.md) / Fallprüfung
+
 
 # Die Korrektur von gestern
 
@@ -24,13 +25,16 @@ Crossref liefert beim Abruf sowohl die im Post genannten 763 Zitationen als auch
 
 > Der Alarm und die Berichtigung teilen sich eine Datenbank. Der Alarm hat das bessere Vorschaubild.
 
-### Eine zweite Frage steht in der Bildlegende
+<details>
+<summary><strong>Eine zweite Frage steht in der Bildlegende</strong></summary>
 
 Für die Auswertung in Teil b nennt der [Preprint auf Seite 18](https://arxiv.org/pdf/1509.02273#page=18) jeweils `n = 7`. In der [Zeitschriftenfassung auf Seite 5](https://pub.dzne.de/record/139026/files/DZNE-2020-05348.pdf?subformat=pdfa#page=5) stehen je Vergleichsgruppe `n = 5` für jüngere und `n = 6` für ältere Tiere. Diese Änderung liegt zwischen Preprint und Veröffentlichung. Sie ist vom späteren Bildtausch zu trennen.
 
 Hat sich die ausgewertete Stichprobe geändert oder wurde die Legende präzisiert? Der Fassungsvergleich allein beantwortet das nicht. Die Differenz ist eine begrenzte Rückfrage an die Dokumentation. Aus ihr lässt sich kein Ausschluss bestimmter Tiere ableiten.
 
-### Was ist damit geklärt?
+</details>
+
+## Was ist damit geklärt?
 
 Die Dopplung und ihre öffentliche Berichtigung sind dokumentiert. Ob die Zuordnung der Rohbilder zu den Tieren stimmte und ob die quantitative Auswertung betroffen war, müsste man an den Originalunterlagen prüfen. Für Täuschungsabsicht oder den Ausgang klinischer Studien liefert dieser Bildvergleich keinen Beleg.
 
@@ -43,7 +47,8 @@ In Preprint und Erstveröffentlichung stach bei der normierten Kreuzkorrelation 
 
 </details>
 
-## Wie groß ist die Welle?
+<details>
+<summary><strong>Wie groß ist die Welle?</strong></summary>
 
 **14.560** öffentlich angezweifelte Arbeiten in 30 Tagen meldet [Science Audit](https://scienceaudit.ai/) beim Abruf am 28. Dezember 2026. Auf Medizin, Biologie und Neurowissenschaften entfallen laut Register zusammen 67 Prozent. Wie viele Arbeiten je Fach überhaupt geprüft werden konnten, fehlt für einen Risikovergleich.
 
@@ -53,7 +58,10 @@ Die [Wochenansicht](https://scienceaudit.ai/week) vom 21. bis 27. Dezember nach 
 
 **Der Gegenfall** · Das [Institute for Protein Design](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/) berichtete am 14. Dezember von einer neuen Auswertung von 67 vorhandenen Aufnahmen. Woher die auffälligen Zahlen kamen, blieb in dieser Mitteilung offen. Hier hat eine öffentliche Prüfung nachvollziehbar Arbeit im Labor ausgelöst.
 
-## Vier Gegenproben
+</details>
+
+<details>
+<summary><strong>Vier Gegenproben</strong></summary>
 
 ![59 Arbeiten mit Bilddopplungen bei Bik und Kollegen. Ein Strich pro Arbeit.](../visuals/bildkorrekturen.svg)
 
@@ -68,6 +76,8 @@ Im Dezember kursiert auf [Reddit](https://www.reddit.com/r/accelerate/comments/1
 
 **Wen trifft die Forderung nach vollständiger Offenheit?**  
 [Brodeur und Valenta](https://www.i4replication.org/blog/when-replication-packages-reveal-too-much-personally-identifiable-information-in-the-social-sciences) fanden in 21,1 Prozent ihrer ausgewählten sozialwissenschaftlichen Replikationspakete personenbezogene Angaben. Ein [Redaktionsbericht](https://orgsci.substack.com/p/happy-holidays-from-the-bottom-of) beschreibt entsprechende Nacharbeiten. Eine Sperre kann Betroffene schützen und die Prüfung verzögern. Daraus lässt sich keine Ursache für den [Ausfall von Harvard Dataverse](https://support.dataverse.harvard.edu/status) ableiten.
+
+</details>
 
 ## Ein Zug für beide Welten
 

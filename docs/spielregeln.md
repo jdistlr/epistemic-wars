@@ -13,7 +13,7 @@ Bei der [ersten Partie](erste-partie.md) liegen zwei Verträge bereit. Hier kön
 
 Du gewinnst, wenn du dein angekündigtes Ziel bis zum Ende erreichst. Mehrere Seiten können gewinnen. Vor der ersten Runde muss jede Seite sagen können, an welchem sichtbaren Ereignis sich ihr Erfolg entscheidet.
 
-[Vorbereitung](#vorbereitung) · [Eine Runde](#eine-runde) · [Zehn Handlungen](#zehn-handlungen) · [Abrechnung](#abrechnung)
+**Der Ablauf** · Eingänge prüfen, verhandeln, pro Rolle einmal handeln, Folgen auswerten. Vor dem Start einigt ihr euch auf die letzte Runde. In der ersten Partie sind es drei.
 
 ## Vorbereitung
 
@@ -41,6 +41,9 @@ Jeder Tribe hat einen Zug oder passt. Gehe die ausliegende Reihenfolge durch. Pr
 Stelle sofortige Ergebnisse zu. Löse die am Rundenende fälligen Arbeiten aus, dann Fristen und vereinbarte Ausweichwege. Halte den Auslöser, die Empfänger und jeden neu möglichen oder gesperrten Zug fest. Ohne besondere Fristen rückt die erste Seite für die nächste Runde ans Ende. Die kommentierte Partie hat ausdrücklich feste Termine und eine feste Reihenfolge.
 
 ## Zehn Handlungen
+
+<details>
+<summary><strong>Welche Züge stehen zur Wahl?</strong></summary>
 
 `01` **Aufdecken**  
 Du hast eine zugängliche Unterlage. Gib einer benannten Stelle eine konkrete Fassung samt Herkunft.
@@ -71,6 +74,8 @@ Benenne die Regel, die angegriffene Entscheidung und den Empfänger. Ob die Wirk
 
 `10` **Verzögern**  
 Nutze ein ausdrücklich vorhandenes Vertagungsrecht. Verschiebe einen Termin. Andere Fristen laufen weiter.
+
+</details>
 
 Die Rollen geben Startmittel und Ziele vor. Wer später ein zusätzliches Recht erwirbt, kann den zugehörigen Zug selbst nutzen. Eine Koalition gibt ihren Mitgliedern nur die ausdrücklich vereinbarten Rechte. Ein Rollentausch bei der Steuerung lässt laufende Zusagen bei ihrem Urheber.
 

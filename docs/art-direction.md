@@ -4,6 +4,12 @@
 
 *Der Beschluss ist eine Zeile lang. Wer wissen will, wie er zustande kam, darf die ganze Akte öffnen.*
 
+## Ein Leser, drei Fragen
+
+Nach dem Einstieg sollte ein neuer Leser sagen können, wer von wem abhängig ist, welche Entscheidung er selbst ändern kann und an welcher Folge er den Unterschied erkennt.
+
+Zeige in jeder Fassung, ob jemand einen realen Vorgang liest, eine erfundene Situation durchspielt oder eine künftige Funktion betrachtet. Ein Ergebnis gehört zur Version, die es erzeugt hat. Für die nächste Abnahme gilt der [Test mit neuen Spielern](research/validierung.md#prüfung-vor-der-nächsten-veröffentlichung).
+
 ## Was beim Kürzen bleiben muss
 
 „Verdammt. Den Typen kenne ich. Der sitzt bei uns im Vorstand.“
@@ -12,7 +18,7 @@ Das ist die erste Reaktion, auf die wir beim Schreiben zielen. Eine Rollenkarte 
 
 **[Die sieben Porträts](tribes/README.md)** · Die Menschen kommen vor dem Zug. Prüfe bei jeder Überarbeitung, ob Antrieb, Angst, Verachtung und Abhängigkeit noch greifbar sind. Woran merkt man, dass jemand inzwischen selbst ausübt, was er früher bekämpfte? Welche Entscheidung möchte man ihm aus der Hand nehmen?
 
-**[Die acht Fragen](spielwelt.md#die-acht-machtachsen)** · Ein Begriff wie „Prüfung“ hilft beim Modellieren. „Wer darf offiziell feststellen, dass sie nicht stimmt?“ macht den Streit sichtbar. Lass die Frage stehen, auch wenn die Antwort Platz in einem anderen Kapitel braucht.
+**[Die acht Fragen](machtachsen.md)** · Ein Begriff wie „Prüfung“ hilft beim Modellieren. „Wer darf offiziell feststellen, dass sie nicht stimmt?“ macht den Streit sichtbar. Lass die Frage stehen, auch wenn die Antwort Platz in einem anderen Kapitel braucht.
 
 **[Die erste Machtübernahme](spielwelt.md#wer-prüft-ab-montag-die-prüfer)** · Der Befund bleibt derselbe. Wer entscheidet vorher, wer nachher? Kann der Leser diesen Wechsel erkennen und eine andere Entscheidung ausprobieren?
 
@@ -39,7 +45,7 @@ Eine ruhige serifenlose Schrift trägt die Handlung. Eine schmale Monospace-Schr
 
 Auf den Set-Cards zeigt eine redaktionelle Karikatur den Widerspruch der Rolle. Beim Establishment trägt dieselbe Hand eine Schere zur Eröffnung und einen Schlüssel zur Schließung. Die Ungefragten stehen vor einer Tür, deren Bedienungsanleitung innen hängt. Das Porträt macht Platz, sobald der erste Zug ansteht.
 
-## Bewegung mit Beweiswert
+## Wann sich etwas bewegen soll
 
 Beim Weitergeben einer Aussage bleibt der ursprüngliche Wortlaut kurz stehen. Nur die geänderte Passage bewegt sich zum Empfänger. Eine neue Zuständigkeit wechselt sichtbar den Besitzer. Bleibt ein älterer Auftrag bestehen, bleibt auch sein Empfänger auf der Bühne.
 

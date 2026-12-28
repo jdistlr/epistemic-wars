@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `04 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Die Aufmerksamkeitsindustrie
 
@@ -8,7 +8,7 @@ Die Geschäftsleitung lädt fünf Nachwuchskräfte zu einer Konferenz ein. Alle 
 
 Die Studien zu sozialer Rückmeldung und Polarisierung begründen, warum es sich lohnt, die Wirkung von Widerspruch zu prüfen. Aus Ergebnissen für bestimmte Twitter-Gruppen folgt kein allgemeines Gesetz für LinkedIn. Gemeinsame Finanzierung ist auch kein Beweis, dass ein Beitrag sachlich falsch ist.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Markiere getrennt, wer den Text schrieb, wer die Bühne bezahlte und wer die Aussage selbst überprüfte. Gib einer Gegenrede die Wahl, das Original mitzuverbreiten oder nur die Korrektur direkt an die Verantwortlichen zu senden.
 

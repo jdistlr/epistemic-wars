@@ -15,6 +15,10 @@ npm run serve
 
 Open [the connected world](http://localhost:8080/) or [the decision preview](http://localhost:8080/next/). Both run as browser modules without a build step.
 
+## Reading the study
+
+The [study](audit.md) separates claims, evidence, decision rights and outcomes. The [research notes](research/README.md) distinguish observed material, fictional exercises and executed checks. The [rules for the table](spielregeln.md) have no matching runtime yet.
+
 ## Runtime boundaries
 
 **World 0.6.2**  
@@ -34,7 +38,11 @@ Open [the connected world](http://localhost:8080/) or [the decision preview](htt
 
 The main branch test command discovers [the baseline tests](../tests/). The [archived preview tests](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/tests/convergence.test.js) run in the corresponding design snapshot. Both test counts are documented with their scope in [validation](research/validierung.md).
 
-## Proposed simulation boundary
+## Implemented and proposed behavior
+
+A comparison in either browser starts from a fixed game state. It cannot establish the probability of an outcome in a population. The preview has one provider. Check the [reproduced paths](research/validierung.md) before treating provider and sponsor outcomes as independent.
+
+### Proposed simulation boundary
 
 The [intake design](intakes.md) and [long-run experiments](research/langzeitversuche.md) are proposals. Neither runtime ingests external feeds or runs persistent populations.
 
@@ -48,7 +56,7 @@ Keep three distinct records.
 
 Compare one long history against independent restarts. Replay a saved state, switch only a role label, and run a matched pair with one changed right before measuring displacement or recovery. Keep the denominator and unresolved cases for every reported rate.
 
-## Next model
+### Invariants for the next model
 
 Keep actor identity, role, authority and control of a resource distinct. Give each claim revision stable parent references. Each transition must name the actor, affected decision, time, input revisions, effective rights and any triggering events. A correction produces a new revision. Decisions retain the version used at commitment.
 

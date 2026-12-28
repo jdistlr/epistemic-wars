@@ -1,10 +1,11 @@
-[Epistemic Wars](../../README.md) / [Das Labor](README.md) / `04 / 05`
+[Die Studie](../audit.md) / [Labor](README.md) / Validierung
 
-# Was wir geprüft haben
+
+# Können zwei Gegner überhaupt getrennt gewinnen?
 
 **Stand 28. Dezember 2026** · [Weltbrett und Vorschau](../gameplay.md) · [Tischpartie](../erste-partie.md)
 
-## Ein Fehler, den alle grünen Tests übersehen haben
+## Im Browser nachgerechnet
 
 In der Vorschau 0.7 gewinnt die institutionelle Seite, wenn der Betrieb startet. Die Disruptoren gewinnen, wenn der Betrieb unter ihrer Leitung startet. In beiden Fallpaketen sind sie der einzig vorgesehene Betreiber.
 
@@ -77,7 +78,7 @@ Drei weitere Versuche prüfen, ob die neue Rolle eine eigene Entscheidung hat.
 - Beim getrennten Weg alle Anträge und die Kulanzprüfung auslassen. Die Stelle öffnet trotzdem. Die Bewerbung bleibt draußen.
 - Beim getrennten Weg den Aktivisten die Quittung vorenthalten und selbst fristgerecht Einspruch einlegen. Die Bewerberin gewinnt, die Aktivisten können sich ihren Erfolg nicht zurechnen.
 
-Das sind regelgeleitete Erwartungswerte für eine Tischpartie. Die neue Besetzung hat noch keinen ausführbaren Browserkern.
+Das sind von Hand abgeleitete Erwartungen für die Tischpartie. Die neue Besetzung hat noch keinen ausführbaren Browserkern.
 
 ## Prüfung vor der nächsten Veröffentlichung
 

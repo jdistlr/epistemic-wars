@@ -2,9 +2,15 @@
 
 # Das Weltbrett und seine Grenzen
 
-**In Entwicklung · Weltbrett 0.6.2** · [Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Neue Spielordnung mit acht Achsen](machtachsen.md)
+**In Entwicklung · Weltbrett 0.6.2** · [Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Acht Machtachsen am Tisch](machtachsen.md)
 
-In Wissenschaft, Plattformen, Konzern und Verwaltung liegt jeweils ein Brett mit sechs Feldern. Ein Feld hat einen führenden Tribe und eine Griffstärke von null bis vier. Bei null hält der bisherige Tribe das Feld noch. Der nächste ausreichend starke Angriff kann es kippen.
+Vier Schauplätze mit je sechs Feldern ergeben 24 Felder. Am Ende kannst du alle 24 verteilen und weißt trotzdem noch nicht, wer einen Betrieb durchgebracht hat.
+
+## Was bedeutet die Zahl am Feld?
+
+In Wissenschaft, Plattformen, Konzern und Verwaltung wird die Kontrolle einzeln erfasst. Ein Feld hat einen führenden Tribe und eine Griffstärke von null bis vier. Bei null hält der bisherige Tribe das Feld noch. Der nächste ausreichend starke Angriff kann es kippen.
+
+## Was kann ich dort erreichen?
 
 `01` **Daten & Archive**  
 Die Zugangsregel entscheidet, wer die Originale für eine Prüfung verwenden darf.

@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `05 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Die Verwaltung der Wahrheit
 
@@ -8,7 +8,7 @@ Die Temperaturrekonstruktionen von Mann, Bradley und Hughes aus 1998 und 1999 be
 
 Eine historische Grafik im IPCC-Bericht dokumentiert institutionelle Übernahme. Welches Gesetz wegen genau dieser Abbildung zustande kam, erfordert eine eigene Entscheidungskette. Der konkrete Betrugsvorwurf ist durch die hier dokumentierten Unterlagen nicht belegt. AKUMA 1.1 liefert Fragen zur Sprache. Auch eine sachgerechte Eingrenzung kann in einem solchen Schema als Abschwächung erscheinen.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 In der fiktiven Partie erhält ein Ausschuss zwei Formulierungen. „Die Stichprobe spricht für einen Effekt“ und „Die Wirkung ist bewiesen“. Das Fachreferat kann die Unterschiede offenlegen. Die Koalition kann aus Vorsorge trotzdem handeln. Die Opposition kann die Methode kritisieren und gleichzeitig für dieselbe Maßnahme stimmen.
 
@@ -16,7 +16,6 @@ In der fiktiven Partie erhält ein Ausschuss zwei Formulierungen. „Die Stichpr
 
 Tausche Regierung und Opposition bei unverändertem Wortlaut. Prüfe, ob das Sprachurteil vom Sprecher abhängt. Bewerte gesondert, welche Entscheidung bei der verbleibenden Unsicherheit vertretbar war.
 
-> Die Unsicherheit wurde im Anhang vollständig berücksichtigt. Der Anhang war für die Entscheidung entbehrlich.
 
 <details>
 <summary><strong>Quellen und Belege</strong></summary>

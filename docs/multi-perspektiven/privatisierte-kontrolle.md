@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `07 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Die Privatisierung der Überprüfung
 
@@ -8,7 +8,7 @@ Das britische Förderprogramm CRANE ließ zuvor durch KI aussortierte Anträge e
 
 Das Verfahren hat die Auswahl verändert. Zwei unabhängige menschliche Gremien könnten ebenfalls voneinander abweichen. Ein Vergleich ohne diese Kontrolle erlaubt keine allgemeine Rangfolge von Mensch und Maschine. Die Übertragung an einen privaten Dienst ist eine zusätzliche Spielannahme.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Ein Dienst bietet kostenlose Vorauswahl an. Der Vertrag kann ihm die Bearbeitung sämtlicher Einsprüche übertragen oder eine zweite Instanz sichern. Einmal eingeführt, kann ein anderer Förderer den Standard mit oder ohne denselben Betreiber übernehmen.
 

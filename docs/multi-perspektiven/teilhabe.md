@@ -1,4 +1,4 @@
-[Spielwelt](../spielwelt.md) / [Perspektiven](README.md) / `08 / 08`
+[Die Studie](../audit.md) / [Perspektiven](README.md)
 
 # Wer hat hier zugestimmt?
 
@@ -8,7 +8,7 @@ Laut Destatis nutzten 2026 in Deutschland 42 Prozent der 16- bis 74-Jährigen in
 
 Ein politisches Programm kann freiwillige Nutzung versprechen, während der bisherige Zugang zeitgleich Personal verliert. Wer gut ohne KI zurechtkam, merkt den Wechsel vielleicht erst an einer Frist. Die Behauptung, ganze Gruppen würden innerhalb weniger Wochen abgehängt, behandeln wir als zu untersuchende Zukunftsannahme.
 
-## Am Spieltisch
+## Eine Entscheidung für den Spieltisch
 
 Lass eine Gruppe verzichten, eine zweite Hilfe suchen und eine dritte sofort einsteigen. Ändere danach die Verfügbarkeit des persönlichen Ansprechpartners. Prüfe an derselben Aufgabe, wer sie rechtzeitig, selbstständig und zu welchen Kosten abschließt. Auch eine erfahrene Nutzerin kann an einem fehlerhaften Bescheid scheitern.
 

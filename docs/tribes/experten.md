@@ -34,12 +34,19 @@ Wenn du heute korrigierst, könnte die Förderung für ihre Stelle auslaufen. We
 > **Dein Ziel**  
 > Sorge dafür, dass dein Befund eine Entscheidung verändert. Auch eine Entlastung zählt.
 
-## Dein erster Zug
+<details>
+<summary><strong>Was du als Erstes tun kannst</strong></summary>
 
+**Dein erster Zug**  
 Benenne die konkrete Aussage, die dein Test widerlegen könnte. Sichere die passende Fassung der Daten.
 
 **Was du in der Hand hast**  
 Originalunterlagen für einen definierten Zweck, eine Methode und eine knappe Prüfzeit. Deine stärksten Hebel sind Wissen, Prüfung und Zeit.
+
+**Erfolg im Spiel**  
+Im Beschluss ist eine Bedingung wegen deines Befunds hinzugekommen, entfallen oder enger gefasst worden.
+
+</details>
 
 <details>
 <summary><strong>Angebot und Gegenwehr</strong></summary>
@@ -59,15 +66,10 @@ Ein Gutachter kann bei korrekter Rechenweise eine unvollständige Stichprobe üb
 
 </details>
 
-**Erfolg im Spiel**  
-Im Beschluss ist eine Bedingung wegen deines Befunds hinzugekommen, entfallen oder enger gefasst worden.
-
 ## Nach dem Sieg
 
 Ein Labor hat deinen Test zum Standard gemacht. Eine junge Kollegin will ihn widerlegen. Wie viele andere Labore besitzen noch die Geräte dafür?
 
-[Was die Langzeitsimulation untersuchen soll](../simulation.md)
-
 ---
 
-[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)
+[Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md) · [Die Welt danach](../simulation.md)
