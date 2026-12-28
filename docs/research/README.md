@@ -1,6 +1,6 @@
 [Epistemic Wars](../../README.md) / Das Labor
 
-# Was hält einer Gegenprobe stand?
+# Wie belastbar ist das alles?
 
 Die unangenehmste Entdeckung im eigenen Spiel dauerte 408 Zugfolgen. Wir hatten zwei Parteien mit verschiedenen Interessen ausgestattet. In der Vorschau gewannen oder verloren sie ausnahmslos gemeinsam.
 

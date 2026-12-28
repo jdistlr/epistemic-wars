@@ -2,7 +2,30 @@
 
 # Die Experten
 
-*Sie hat den Fehler gefunden. Es ist deiner.*
+*Das unangenehme Verhältnis zwischen Sachkenntnis und Weisungsbefugnis.*
+
+**Wer sind diese Menschen eigentlich?**  
+Die Statistikerin, die bei einer erstaunlich glatten Kurve zuerst nach den fehlenden Werten fragt. Der Techniker, der noch weiß, seit welchem Umbau zwei angeblich unabhängige Messungen aus demselben Gerät kommen.
+
+**Was treibt sie an?**  
+Die Aussicht, mit einem einzigen guten Versuch eine Erklärung zu Fall zu bringen, die seit Jahren alle überzeugt. Sogar sie selbst.
+
+**Was fürchten sie?**  
+Dass sie jahrelang den richtigen Rechenweg für die falsche Frage verteidigt haben. Drei ihrer besten Leute schreiben gerade ihre Dissertation darüber.
+
+**Wen verachten sie insgeheim?**  
+Den Mann, der im Fernsehen „eindeutig“ sagt, nachdem sie ihm am Telefon eine Stunde lang erklärt haben, weshalb genau dieses Wort wegmuss.
+
+**Von wem sind sie abhängig?**  
+Von eben diesem Mann. Er hat morgen früh den Minister im Studio. Ihr eigener Brief an das Ministerium hat seit sechs Wochen ein Aktenzeichen.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Wenn sie von der Außenseiterin sämtliche Rohdaten verlangen, nachdem ihnen bei den eigenen Kollegen das Ehrenwort genügt hat.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Du kannst mit einer einzigen sauberen Gegenprobe den mächtigsten Verbündeten der anderen Seite entlasten. Veröffentlichst du sie vor der Abstimmung?
+
+## Am Spieltisch
 
 Der erste Bericht war die Grundlage deiner Beförderung. Jetzt hat eine Doktorandin gezeigt, dass zwei Standorte in der Auswertung fehlen. Sie braucht deine Unterschrift, um die Daten freizugeben.
 

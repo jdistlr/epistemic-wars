@@ -2,7 +2,30 @@
 
 # Die Betreiber
 
-*Dein Kunde kann jederzeit kündigen.*
+*Die Macht derjenigen, die wissen, wo der Ausschalter ist.*
+
+**Wer sind diese Menschen eigentlich?**  
+Die Archivarin, die noch das alte Dateiformat lesen kann. Der Entwickler, dessen Wochenendprojekt inzwischen die Anträge dreier Behörden verteilt. Um vier Uhr morgens haben beide mehr Entscheidungsgewalt als ihr Aufsichtsrat.
+
+**Was treibt sie an?**  
+Wenn nach einer Umstellung am Montagmorgen achttausend Menschen einfach weiterarbeiten. Dass niemand etwas bemerkt, ist die schönste und beruflich undankbarste Form des Erfolgs.
+
+**Was fürchten sie?**  
+Dass ein einziger Ausfall sichtbar macht, wie viele Ausnahmen sie seit Jahren von Hand erledigen. Der Vorstand hat die Automatisierung dafür schon zweimal ausgezeichnet.
+
+**Wen verachten sie insgeheim?**  
+Die Architekten, die von Austauschbarkeit schwärmen und bei einer Störung ausschließlich ihre private Handynummer wählen.
+
+**Von wem sind sie abhängig?**  
+Von den Ungefragten, die morgens den falschen Bescheid erkennen und anrufen. In der Betriebsstatistik gilt jeder zugestellte Bescheid als Erfolg.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Wenn sie alle anderen zu offenen Schnittstellen verpflichtet haben und für den letzten Schritt aus dem eigenen System einen kostenpflichtigen Freischalttermin verlangen.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Ein Ausschuss kann dich überstimmen. Am nächsten Morgen steht seine Vorsitzende bei dir und fragt, ob du ihr die neue Mehrheit bis Mittag im System einrichten kannst.
+
+## Am Spieltisch
 
 Der Kunde hat den Vertrag beendet. Um seine Akten abzuholen, braucht er noch einmal deine Hilfe. Die letzte Kollegin, die das alte Format lesen konnte, arbeitet inzwischen beim Kunden.
 

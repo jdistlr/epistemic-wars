@@ -6,27 +6,59 @@ Eine Bewegung fordert unabhängige Kontrollen. Fünf Jahre später vergibt sie d
 
 **Wann genau hat sie die Seite gewechselt?**
 
+Auf jeder Karte lernst du die Menschen hinter der Rolle kennen. Was treibt sie an? Was fürchten sie? Wen verachten sie insgeheim? Von wem sind sie abhängig? Manchmal fällt zweimal derselbe Name.
+
+Die Stimmen sind erfunden. Such dir die aus, der du sofort widersprechen möchtest.
+
 ## Sechs Plätze am Tisch
 
-[Die Aktivisten](aktivisten.md) · Ihr habt die Anhörung erzwungen. Wer von euch geht allein hinein?
+**[Das Establishment](establishment.md)**  
+„Ich habe damals selbst auf dem Flur gesessen. Irgendwann muss doch einer die Tür aufmachen.“
 
-[Das Establishment](establishment.md) · Du musst liefern. Wie viel Mitsprache kannst du dir leisten?
+**[Die Aktivisten](aktivisten.md)**  
+„Wir hatten alle dieselbe vertrauliche Einzelfallentscheidung.“
 
-[Die Experten](experten.md) · Der Fehler steht im Bericht, für den du befördert wurdest.
+**[Die Experten](experten.md)**  
+„Ich kann Ihnen genau sagen, wo der Fehler liegt. Für die Berichtigung fehlt mir die Berechtigung.“
 
-[Die Meinungsmacher](meinungsmacher.md) · Vier Minuten bis zum Versand. Rufst du noch einmal im Labor an?
+**[Die Meinungsmacher](meinungsmacher.md)**  
+„Den Vorbehalt hatte ich drin. Dann kam das Zitat vom Minister.“
 
-[Das Kapital](kapital.md) · Du hast zweimal dieselbe Person versprochen. Wer erfährt es zuerst?
+**[Das Kapital](kapital.md)**  
+„Was würde es kosten, wenn wir für ein halbes Jahr beide Seiten finanzieren?“
 
-[Die Betreiber](betreiber.md) · Hilfst du deinem größten Kunden, dich zu ersetzen?
+**[Die Betreiber](betreiber.md)**  
+„Selbstverständlich können Sie wechseln. Soll ich Ihnen zeigen, wie Sie hier wieder rauskommen?“
 
 ## Der siebte Platz
 
-[Die Ungefragten](ungefragte.md) · Die Behörde macht für dich eine Ausnahme. Was wird aus den anderen?
+**[Die Ungefragten](ungefragte.md)**  
+„Ich würde Ihnen meinen Fall gern überlassen. Bis wann bekomme ich ihn wieder?“
 
 Diese Rolle ist auf Probe dabei. Du vertrittst eine konkrete betroffene Person oder Gruppe. Andere dürfen dieselbe Regel gut finden. Die [Tischpartie](../erste-partie.md) gibt dir einen eigenen Zug und ein eigenes Ziel.
 
 ## Hinter der Besetzung
+
+<details>
+<summary><strong>Wer braucht hier eigentlich wen?</strong></summary>
+
+Ein Förderprogramm soll für alle offen sein. Eine Bewerberin kann belegen, dass ihre Unterlagen nie geprüft wurden. So sieht die Lage vor der Abstimmung aus.
+
+```mermaid
+flowchart TD
+    U["Die Ungefragten"] -->|Quittung| A["Aktivisten"]
+    U -->|Einwilligung| E["Experten"]
+    A -->|Kontakt| M["Meinungsmacher"]
+    E -->|Befund| M
+    M -->|öffentlicher Druck| G["Establishment"]
+    K["Kapital"] -->|Budget| B["Betreiber"]
+    G -->|Auftrag| B
+    B -->|neuer Bescheid| U
+```
+
+Der Vorstand hat den Fehler eingeräumt. Die Bewerberin hat noch immer keinen neuen Bescheid. Die Finanzchefin hat bereits gezahlt. Wen musst du jetzt anrufen, damit der Betreiber handeln darf?
+
+</details>
 
 <details>
 <summary><strong>Wer spielt diese Rollen in Wissenschaft und Politik?</strong></summary>

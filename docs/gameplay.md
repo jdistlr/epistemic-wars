@@ -1,6 +1,6 @@
 [Epistemic Wars](../README.md) / Das Spiel
 
-# Dein erster Zug
+# Was kann ich selbst verändern?
 
 **[Weltbrett im Browser öffnen](https://jdistlr.github.io/epistemic-wars/)**
 

@@ -2,11 +2,88 @@
 
 # Die acht Machtachsen
 
-Der Vorstand hat unterschrieben. Das Geld ist gebunden. Die einzige Person mit einem funktionsfähigen Zugang ist seit vier Wochen in einer anderen Abteilung.
+Die Technikerin weiß es. Die Gutachterin darf es bestätigen. Die Ministerin könnte etwas ändern. Bis die drei sich einig sind, hat jemand den Vertrag verlängert.
 
-**Ein Tribe erklärt, was jemand erreichen will. Eine Machtachse zeigt, worüber er in diesem Augenblick verfügen kann.** Am selben Ort können drei Seiten dieselben Daten lesen und nur eine darf sie freigeben. Am Tisch kannst du jede dieser Befugnisse einzeln verhandeln.
+Eine Machtachse zeigt, worüber jemand gerade verfügen kann. Die folgenden Szenen sind erfunden. Du kannst jede Befugnis einzeln verhandeln.
 
-### Was wechselt bei einer Unterschrift?
+[Wissen](#wissen) · [Prüfung](#prüfung) · [Aufmerksamkeit](#aufmerksamkeit) · [Kapital](#kapital) · [Mandat](#mandat) · [Infrastruktur](#infrastruktur) · [Netzwerke](#netzwerke) · [Zeit](#zeit)
+
+## Wissen
+
+**Wer weiß längst, dass die Geschichte nicht stimmt?**
+
+Die Technikerin erkennt die Nummer des Messgeräts. Im Bericht liefern zwei Standorte dasselbe Ergebnis. Laut Protokoll liefen die Messungen gleichzeitig. Sie hat das Gerät selbst von einem Standort zum anderen gefahren.
+
+Das ist ein Verdacht. Die Zeitstempel im Gerätebuch können ihn erhärten oder erledigen. Wer darf nachsehen?
+
+**Dein Gegenzug** · Sichere die damalige Fassung des Gerätebuchs und das Recht, sie mit den Messreihen abzugleichen. Zwei Kopien derselben Datei zählen als eine Quelle.
+
+## Prüfung
+
+**Wer darf offiziell feststellen, dass sie nicht stimmt?**
+
+Ein KI-Werkzeug markiert zweimal dasselbe Bild. Die Zeitschrift hat die Abbildung vor Jahren berichtigt. Die Prüfplattform zeigt den alten Artikel, aber keinen Hinweis auf die Berichtigung.
+
+**„Würden Sie den Betrugsvorwurf zurücknehmen?“**  
+„Gern. Sobald uns die Autoren die Korrektur nachgewiesen haben.“
+
+**Dein Gegenzug** · Lege der Redaktion beide Fassungen vor. Verlange getrennte Antworten auf zwei Fragen. Ist die Abbildung falsch? Ändert sich dadurch das Ergebnis? Für einen Vorwurf der Täuschung bräuchtest du weitere Belege.
+
+Der Dialog ist erfunden. [Was im dokumentierten Fall tatsächlich geschah](research/korrekturen.md)
+
+## Aufmerksamkeit
+
+**Wer entscheidet, ob es überhaupt jemanden interessiert?**
+
+Die Redaktion erreicht mit der Richtigstellung eine halbe Million Menschen. Von den fünf Abgeordneten, die morgen über den Antrag abstimmen, erreicht sie keinen.
+
+**Dein Gegenzug** · Lass die Berichtigung mit dem Antrag zustellen. Halte fest, welche Fassung die Abgeordneten in ihrer Begründung zitieren. Eine zweite Schlagzeile kann dem ursprünglichen Vorwurf auch ein neues Publikum verschaffen.
+
+## Kapital
+
+**Wer kann sich die Wahrheit leisten?**
+
+Ein Labor müsste ein halbes Jahr Arbeit wiederholen. Die Stiftung übernimmt die Kosten, sobald feststeht, dass sich die Wiederholung lohnt.
+
+Die Doktorandin könnte heute anfangen. Ihr Vertrag endet in acht Wochen.
+
+**Dein Gegenzug** · Sichere die Stelle vor der ersten Messung. Vereinbare, dass die letzte Rate auch dann fließt, wenn der aufregende Befund verschwindet. Das Geld fehlt dir jetzt für ein anderes Projekt.
+
+## Mandat
+
+**Wer darf Konsequenzen ziehen?**
+
+Das Ministerium hat den Fehler schriftlich eingeräumt. Die Sachbearbeiterin muss den nächsten Antrag trotzdem ablehnen. Die Verordnung gilt bis zu ihrer Änderung.
+
+**Dein Gegenzug** · Finde heraus, wer die Anwendung aussetzen darf und wie lange. Lass im Beschluss festhalten, ob die Aussetzung auch für bereits abgelehnte Anträge gilt. Sonst hilft die Reform allen außer denen, die sie erstritten haben.
+
+## Infrastruktur
+
+**Wem gehört das System, durch das alle müssen?**
+
+Der Konzern besitzt die Daten, die Software und sämtliche Nutzungsrechte. Die einzige Person, die eine alte Akte wieder einspielen kann, arbeitet seit April beim Anbieter.
+
+**Dein Gegenzug** · Lass vor der Vertragsverlängerung eine zweite Stelle eine Akte übernehmen und bearbeiten. Protokolliere, wessen Schlüssel, Personal und Zeit sie dafür braucht. Ein erfolgreicher Download ist erst der halbe Versuch.
+
+## Netzwerke
+
+**Wer ruft wen an, bevor die Sitzung beginnt?**
+
+Um 8.40 Uhr erfährt die Sprecherin der Initiative, dass ihr Antrag in der Sitzung scheitern wird. Um 8.47 Uhr ruft sie den früheren Doktorvater des Vorsitzenden an. Um neun bittet der Vorsitzende sie, den Antrag als gemeinsamen Vorschlag einzubringen.
+
+Wer hat hier wen vereinnahmt?
+
+**Dein Gegenzug** · Kläre vor der Zusage, wer den Wortlaut ändern darf und wer das Personal stellt. Ein gemeinsames Foto verpflichtet niemanden, am Montag noch mitzumachen.
+
+## Zeit
+
+**Wer kann warten, bis sein Gegner verschwunden ist?**
+
+Der Ausschuss gibt der Beschwerdeführerin recht. Der Beschluss ist einstimmig. Ihre befristete Stelle ist vor sechs Wochen ausgelaufen.
+
+**Dein Gegenzug** · Verlange vor der Vertagung eine Zwischenentscheidung oder eine verbindliche Verlängerung. Ein freier Prüftermin hilft dir nur, wenn du dann noch Zugang zum Labor hast.
+
+## Was wechselt bei einer Unterschrift?
 
 Du beauftragst einen Anbieter mit dem Betrieb eines Dienstes. Darf er auch Einsprüche gegen seine eigenen Entscheidungen prüfen?
 
@@ -18,91 +95,28 @@ Du beauftragst einen Anbieter mit dem Betrieb eines Dienstes. Darf er auch Einsp
 
 In der [Tischpartie](erste-partie.md) kostet dich die zweite Stelle eine Runde. Erst wenn die Akten übergeben sind, kann sie entscheiden.
 
-### Die acht Achsen im Detail
-
-[Wissen](#wissen) · [Prüfung](#prüfung) · [Aufmerksamkeit](#aufmerksamkeit) · [Kapital](#kapital) · [Mandat](#mandat) · [Infrastruktur](#infrastruktur) · [Netzwerke](#netzwerke) · [Zeit](#zeit)
-
-## Wissen
-
-**Wer kommt an das Original?** Datenhalter, Fassung, Nutzungszweck, erreichbare Kopien.
-
-Die Bibliothek öffnet den Datensatz für eine Replikation. Ein zweites Labor kann jetzt selbst rechnen.
-
-**Gegenzug** · Eine Lizenz verhindert den Export. Eine früher hinterlegte Kopie kann die Frist retten. Zwei Kopien haben weiterhin dieselbe Herkunft.
-
-> Der Zugang ist offen. Die Öffnungszeiten gelten für einen anderen Kontinent.
-
-## Prüfung
-
-**Wessen Urteil wird zugelassen?** Verfahren, zugelassene Prüfer, Abhängigkeiten, freie Termine und geprüfte Aussage.
-
-Ein Labor beauftragt eine zweite Messung. Der letzte Termin ist belegt. Ein anderer Einwand wartet.
-
-**Gegenzug** · Lege offen, ob beide Prüfer dieselbe Ausgangsdatei und denselben Auftraggeber haben. Verlange bei Befangenheit eine andere Instanz.
-
-> Der Gutachter ist unabhängig. Sein Nachfolger wird vom Begutachteten bestellt.
-
-## Aufmerksamkeit
-
-**Welche Fassung ist angekommen?** Absender, konkreter Wortlaut, Kanal, Empfänger und spätere Übernahme.
-
-Eine Pressestelle kürzt den Befund. Ein Wahlkampfbüro übernimmt die Kurzfassung. Eine Richtigstellung erreicht zuerst nur die Redaktion.
-
-**Gegenzug** · Schicke die Korrektur direkt an die Stelle, die morgen entscheidet. Eine Widerlegung, die das Original zitiert, kann es einem neuen Publikum vorstellen.
-
-> Der Widerruf war vollständig. Er erschien im Intranet.
-
-## Kapital
-
-**Was kann jetzt noch bezahlt werden?** Eigentümer, freie Mittel, Bindungen, Ausgaben und Verfallsdatum.
-
-Eine Stiftung finanziert die Prüfung. Dasselbe Geld fehlt beim Aufbau einer Alternative.
-
-**Gegenzug** · Verhandle eine gestaffelte Freigabe mit Abbruchrecht. Bereits geleistete Arbeit bleibt bezahlt.
-
-> Für den Gegenbeweis ist Geld da. Es ist an das Eintreten des Erfolgs gebunden.
-
-## Mandat
-
-**Wer darf verbindlich entscheiden?** Inhaber, Geltungsbereich, Delegation, Berufungsstelle und Ablauf.
-
-Ein Ausschuss überträgt die Vorauswahl. Der Dienst legt künftig mit fest, was den Ausschuss erreicht.
-
-**Gegenzug** · Befriste die Delegation oder sichere eine zweite Instanz. Ein Titel allein öffnet keine Akte.
-
-> Die vorläufige Zuständigkeit feiert ihr zwanzigjähriges Bestehen.
-
-## Infrastruktur
-
-**Wer kann tatsächlich liefern?** Aktiver Dienst, Betreiber, Kapazität, Schnittstellen, Ausweichweg und Übergabezeit.
-
-Ein Anbieter startet den Dienst. Die Verwaltung kann ihre Zusage erfüllen und wird abhängig von einem Zugangsschlüssel.
-
-**Gegenzug** · Teste den Wechsel mit einer echten Akte. Ein unterschriebener Exportanspruch kann technisch wertlos sein.
-
-> Der Anbieterwechsel war vertraglich jederzeit möglich. Der Anbieter hatte den Vertrag.
-
-## Netzwerke
-
-**Wer bringt wen an denselben Tisch?** Personen, Sponsor, konkrete Zusagen, geteilte Ressourcen und Bedingungen für den Austritt.
-
-Zwei Fachbereiche bündeln ihr Personal. Ein informelles Team erhält damit erstmals eine eigene Vorführung vor dem Vorstand.
-
-**Gegenzug** · Zeige, welche scheinbar unabhängigen Initiativen dasselbe Budget verwenden. Geteilte Finanzierung allein widerlegt ihre Aussage nicht.
-
-> Die spontane Bewegung hatte eine gemeinsame Reisekostenstelle.
-
-## Zeit
-
-**Wer entscheidet, was zuerst drankommt?** Frist, Warteschlange, Vertagungsrecht und nächster unumkehrbarer Schritt.
-
-Der Vorsitz verschiebt die Anhörung. Die Förderfrist läuft weiter. Die Gegenseite gewinnt den Sachstreit eine Runde zu spät.
-
-**Gegenzug** · Sichere eine Zwischenentscheidung oder eine automatisch eintretende Ersatzregel, bevor du der Vertagung zustimmst.
-
-> Der Antrag wurde vollständig genehmigt. Die dafür vorgesehene Förderperiode endete gestern.
-
 ## Vom Feld zur Befugnis
+
+<details>
+<summary>Was hältst du auf jeder Achse im Spielprotokoll fest?</summary>
+
+**Wissen** · Datenhalter, Fassung, Nutzungszweck, erreichbare Kopien.
+
+**Prüfung** · Verfahren, zugelassene Prüfer, Abhängigkeiten, freie Termine und geprüfte Aussage.
+
+**Aufmerksamkeit** · Absender, konkreter Wortlaut, Kanal, Empfänger und spätere Übernahme.
+
+**Kapital** · Eigentümer, freie Mittel, Bindungen, Ausgaben und Verfallsdatum.
+
+**Mandat** · Inhaber, Geltungsbereich, Delegation, Berufungsstelle und Ablauf.
+
+**Infrastruktur** · Aktiver Dienst, Betreiber, Kapazität, Schnittstellen, Ausweichweg und Übergabezeit.
+
+**Netzwerke** · Personen, Sponsor, konkrete Zusagen, geteilte Ressourcen und Bedingungen für den Austritt.
+
+**Zeit** · Frist, Warteschlange, Vertagungsrecht und nächster unumkehrbarer Schritt.
+
+</details>
 
 Daten und Archive gehen in Wissen auf, die öffentliche Bühne in Aufmerksamkeit. Titel und Mandate werden nach tatsächlich wirksamer Befugnis erfasst. Personal hat eine finanzierte Stelle, eine Fähigkeit und eine zeitliche Verfügbarkeit. Diese Angaben gehören zusammen. Beziehungen und Zeit erhalten eigene Einträge, damit man Abhängigkeiten und Verschleppung untersuchen kann.
 

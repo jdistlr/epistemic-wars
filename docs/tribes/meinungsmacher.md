@@ -2,7 +2,30 @@
 
 # Die Meinungsmacher
 
-*Eine Zeile ist noch frei. Für den Zweifel oder für den Minister.*
+*Die erstaunliche Karriere einer überzeugend vorgetragenen Vermutung.*
+
+**Wer sind diese Menschen eigentlich?**  
+Die Wissenschaftsredakteurin, der Fraktionssprecher, die Kollegin, die jeden Sonntag aus dreißig Seiten Konzernstrategie die fünf Sätze macht, die montags alle für die Strategie halten.
+
+**Was treibt sie an?**  
+Dass ein fremder Mensch in einer hitzigen Debatte innehält und den Satz sagt, den sie gestern in der Küche erfunden haben.
+
+**Was fürchten sie?**  
+Dass ihre große Enthüllung stimmt und trotzdem niemand anruft. Oder dass sie falsch ist und das Telefon seit sechs Uhr klingelt.
+
+**Wen verachten sie insgeheim?**  
+Die Fachleute, die auf einer seitenlangen Einschränkung bestehen und nach Erscheinen vor allem wissen wollen, warum ihr Name erst im dritten Absatz steht.
+
+**Von wem sind sie abhängig?**  
+Von einer Quelle, die auch beim zweiten Anruf noch abhebt. Beim ersten ging es um den Skandal. Beim zweiten geht es um die eigene Überschrift.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Wenn sie die Korrektur zurückhalten, bis die Person, die sie öffentlich zur Rede gestellt haben, ihnen dafür ein Exklusivinterview gibt.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Du entscheidest, welche Fassung zwei Gegner morgen zitieren. Unter Umständen zitieren sie einander, und beide haben den Satz von dir.
+
+## Am Spieltisch
 
 Die Forscherin sagt „bei den befragten Betrieben“. Die Redaktion hat „in der Wirtschaft“ gesetzt. Du hast vier Minuten bis zum Versand und zwei Redaktionen, die deinen Text übernehmen.
 

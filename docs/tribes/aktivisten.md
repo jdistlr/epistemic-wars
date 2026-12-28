@@ -2,7 +2,30 @@
 
 # Die Aktivisten
 
-*Ihr wolltet einen Platz am Tisch. Jetzt ist einer frei.*
+*Die gesellschaftliche Zumutung, eine Sache tatsächlich ändern zu wollen.*
+
+**Wer sind diese Menschen eigentlich?**  
+Eine Doktorandin vergleicht Absagen. Ein paar Entwickler führen nach Feierabend vor, was laut Strategiepapier frühestens in drei Jahren möglich ist. Irgendwer legt den Verteiler an. Zum ersten Mal können alle einander antworten.
+
+**Was treibt sie an?**  
+Der Augenblick, in dem jemand am anderen Ende des Tisches die Akte wieder aufschlagen muss, die er vor einem Jahr vor ihren Augen geschlossen hat.
+
+**Was fürchten sie?**  
+Dass die Leitung ihr bestes Argument übernimmt, ihrer fähigsten Mitstreiterin ein Büro gibt und niemand aus der Gruppe mehr erfährt, was darin besprochen wird.
+
+**Wen verachten sie insgeheim?**  
+Die hauptberuflich Mutigen. Sie schreiben auf LinkedIn über den Wert des Widerspruchs und lassen vor der Veröffentlichung ihre Namen aus dem offenen Brief entfernen.
+
+**Von wem sind sie abhängig?**  
+Von den Ungefragten, die ihnen ihre Geschichte anvertrauen. Die Frau mit der entscheidenden Quittung will morgen ihre Zusage. Eine Grundsatzentscheidung im Herbst wäre ihr herzlich egal.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Wenn sie dieser Frau die schnelle Einigung ausreden, weil ein gelöster Fall der Kampagne schadet.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Du kannst aus lauter privaten Niederlagen eine Mehrheit machen. Dann bietet man dir persönlich den ersten Sieg an.
+
+## Am Spieltisch
 
 Ihr wart fünf Leute aus vier Abteilungen, die denselben Fehler für ein lokales Versehen hielten. Dann habt ihr euch kennengelernt. Seitdem nennt die Leitung euch eine Interessengruppe.
 

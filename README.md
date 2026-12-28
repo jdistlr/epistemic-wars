@@ -2,40 +2,48 @@
 
 *Ein Strategiespiel über die bemerkenswerte Karriere der Wahrheit.*
 
-Jahrzehntelang brauchte man einen Lehrstuhl, ein Forschungsbudget und ein gewisses Talent für akademische Familienpolitik, um sich in der Fachwelt Gehör zu verschaffen.
+## Was passiert hier gerade?
 
-Heute reichen mitunter ein Laptop, ein KI-Abonnement und ein ausgesprochen ungesundes Verhältnis zur eigenen Freizeit, um eine ganze Fakultät mit Rückfragen zu beschäftigen.
+Jahrzehntelang brauchte man einen Lehrstuhl, ein Forschungsbudget und ein gewisses Talent für akademische Familienpolitik, um wissenschaftliche Autorität zu erlangen.
 
-Im Konzern nebenan gründet der Vorstand eine Abteilung für die Zukunft. Ihre erste Amtshandlung besteht darin, die Vergangenheit personell abzusichern.
+Heute reicht unter Umständen ein Laptop, ein KI-Abonnement und ein ausgesprochen ungesundes Verhältnis zur eigenen Freizeit, um diese Autorität nachhaltig zu beschädigen.
 
-Die Aktivisten von gestern verteilen inzwischen Fördergelder. Die Aufklärer verkaufen Zertifikate.
+Zur selben Zeit gründen Konzerne Abteilungen für die Zukunft, deren erste Amtshandlung darin besteht, die Vergangenheit personell abzusichern.
+
+Die Aktivisten von gestern verteilen inzwischen Fördergelder.
+
+Die Aufklärer verkaufen Zertifikate.
 
 Und irgendjemand hat bereits einen Ausschuss gegründet, der feststellen soll, wer künftig die Aufklärer aufklären darf.
 
+**Willkommen bei Epistemic Wars.**
+
+Hier treffen Menschen aufeinander, die völlig unterschiedliche Vorstellungen davon haben, wie Wahrheit entsteht, wem sie gehört und wer für ihre Folgen aufkommen soll.
+
+Du kannst zuschauen, dich einer Seite anschließen oder sämtliche Parteien gegeneinander ausspielen.
+
+> Auch eine vollständige Aufklärung kann mit einer ausgesprochen erfolgreichen Machtübernahme enden.
+
 ## Wer sitzt am Tisch?
 
-Die **Experten** haben den Fehler gefunden. Die **Aktivisten** wollen die Akten öffnen. Die **Meinungsmacher** haben schon eine Überschrift.
+Die **Experten** finden die Stelle, an der die schöne Kurve aufhört, etwas zu beweisen. Manchmal stammt die Kurve aus dem eigenen Haus.
 
-Das **Establishment** setzt eine Anhörung an. Das **Kapital** bezahlt die Untersuchung. Die **Betreiber** verwalten den einzigen Zugang zu den Originalen.
+Die **Aktivisten** wollen die Akten öffnen. Das **Establishment** bietet ihnen die Leitung des Archivs an. Das **Kapital** würde die Stelle bezahlen.
 
-Und die **Ungefragten**? Die haben den Bescheid, um den sich alle streiten.
+Die **Meinungsmacher** haben die Personalie schon gemeldet. Die **Betreiber** warten noch auf die Freigabe. Die **Ungefragten** warten seit November auf ihren Bescheid.
 
 ## Wer hat die Macht?
 
-Du bringst die Beweise mit. Dein Gegner bestimmt, wer sie prüfen darf. Ausgerechnet ihr beide braucht jetzt dieselbe Person, um die Entscheidung noch vor Montag zu ändern.
+Wer weiß längst, dass die Geschichte nicht stimmt?  
+Wer darf offiziell feststellen, dass sie nicht stimmt?
 
-> Sie bietet dir die entscheidende Stimme an. Dafür will sie künftig alle Einsprüche gegen ihre eigenen Entscheidungen bearbeiten dürfen.
+Und wer ruft wen an, bevor die Sitzung beginnt?
 
-Wie viel ist dir der Sieg am Montag wert?
+**[Die Spielwelt](docs/spielwelt.md)** · Wer kämpft hier eigentlich gegen wen?
 
-**[Die Spielwelt](docs/spielwelt.md)**  
-Lerne die Tribes kennen und finde heraus, wer auf wen angewiesen ist.
+**[Das Spiel](docs/gameplay.md)** · Was kann ich selbst verändern?
 
-**[Das Spiel](docs/gameplay.md)**  
-Schau zu, übernimm eine Seite oder spiele alle gegeneinander aus.
-
-**[Das Labor](docs/research/README.md)**  
-Verfolge die Spuren vom ersten Essay bis zu den automatisierten Prüfungen. Hier kannst du auch unsere Annahmen anfechten.
+**[Das Labor](docs/research/README.md)** · Wie belastbar ist das alles?
 
 ---
 

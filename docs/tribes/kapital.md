@@ -2,7 +2,30 @@
 
 # Das Kapital
 
-*Du hast beide Vorhaben zur höchsten Priorität erklärt.*
+*Die philosophische Frage, wer das eigentlich alles bezahlen soll.*
+
+**Wer sind diese Menschen eigentlich?**  
+Die Stiftungsrätin, die eine unspektakuläre Wiederholung finanzieren könnte. Der Finanzvorstand, der beim Wort „Transformation“ im Stillen durchgeht, welche drei Leute dafür schon zum vierten Mal verplant wurden.
+
+**Was treibt sie an?**  
+Früher als alle anderen zu erkennen, welche Idee eine zweite Chance verdient. Gelegentlich genügt eine einzige bezahlte Stelle, damit ein Gegenentwurf den Winter überlebt.
+
+**Was fürchten sie?**  
+Den Satz „Das hätten wir mit den vorhandenen Mitteln selbst gekonnt.“ Besonders von der Person, deren Abteilung sie gerade verkauft haben.
+
+**Wen verachten sie insgeheim?**  
+Die Visionäre, die beim Abendessen den Untergang der alten Ordnung verkünden und beim Kaffee um eine unbefristete Kostenstelle bitten.
+
+**Von wem sind sie abhängig?**  
+Von Leuten, deren Können in keiner Bilanz einzeln auftaucht. Die Software gehört dem Haus. Die einzige Person, die sie wieder zum Laufen bringt, hat am Freitag ihren letzten Tag.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Wenn sie zum Schutz ihrer Investition genau die Vergleichsstudie streichen, die sie vor der Investition unbedingt sehen wollten.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Du kannst die Gegenbewegung zum eigenen Großprojekt finanzieren. Zum ersten Mal muss dir jemand erklären, warum ausgerechnet der günstigere Erfolg eine Katastrophe wäre.
+
+## Am Spieltisch
 
 Ein Labor braucht eine weitere Messreihe. Die Technologieabteilung braucht die einzige Person, die sie auswerten könnte. Beide haben mit deiner Zusage bereits Stellen ausgeschrieben.
 

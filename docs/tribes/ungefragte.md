@@ -4,6 +4,29 @@
 
 *Du hattest gar nicht vor, eine Bewegung zu gründen.*
 
+**Wer sind diese Menschen eigentlich?**  
+Eine Mutter, die den Antrag für ihren Sohn ausgefüllt hat. Ein Schichtleiter, der den neuen Assistenten privat längst nutzt und ihm dienstlich keine Daten geben darf. In der Präsentation gehören beide zur Gruppe mit geringer digitaler Beteiligung.
+
+**Was treibt sie an?**  
+Dass die Sache am Donnerstag erledigt ist. Am Freitag beginnt die Ausbildung, die Schicht, die Frist für die nächste Zahlung. Das reicht als politisches Programm.
+
+**Was fürchten sie?**  
+Dass der einzige Mensch, der den Fall noch entscheiden könnte, inzwischen ausschließlich erklärt, wie man das Formular richtig ausfüllt.
+
+**Wen verachten sie insgeheim?**  
+Die freundlichen Menschen, die sich für ihre „wertvolle Perspektive“ bedanken, bevor sie die Reisekostenabrechnung für den Workshop einreichen. Die eigene Anreise war privat.
+
+**Von wem sind sie abhängig?**  
+Von jemandem, der eine Ausnahme tatsächlich eintragen darf. Und manchmal von der Bewegung, der sie ihre Geschichte lieber nie erzählt hätten.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Wenn sie nach der eigenen Ausnahme die Hintertür schließen helfen. Schließlich können sie jetzt aus persönlicher Erfahrung bestätigen, dass das Verfahren funktioniert.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Du besitzt das Original, auf das sich alle berufen. Du kannst es der Bewegung geben, den eigenen Fall lösen oder verlangen, dass vor der Pressekonferenz erst einmal jemand mit dir spricht.
+
+## Am Spieltisch
+
 Du hast den ganzen Sommer ohne KI verbracht. Es ging recht gut. Seit Montag musst du nachweisen, weshalb ein System deinen Antrag hätte annehmen sollen. Für die Begründung brauchst du ein Konto. Für das Konto eine erfolgreiche Antragstellung.
 
 Die Behörde bietet dir eine Ausnahme an. Die Initiative braucht genau deinen Ablehnungsbescheid, um die Regel anzufechten. Deine Frist endet heute. Ihre nächste Sitzung ist Donnerstag.

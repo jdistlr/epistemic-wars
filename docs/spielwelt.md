@@ -6,43 +6,80 @@
 
 *Die Sitzung war beschlussfähig. Der Rechner lief noch zwölf Minuten auf Akku.*
 
+## Wer kämpft hier eigentlich gegen wen?
+
+Eine jahrzehntelang etablierte Wissenschaftselite wird von Einzelpersonen mit KI-Werkzeugen überprüft. Eine Generation von Führungskräften finanziert ihre eigenen vermeintlichen Disruptoren. Aktivisten übernehmen Institutionen, deren Macht sie ursprünglich brechen wollten. Neue Prüfer entwickeln Geschäftsmodelle aus der Entzauberung der alten Autoritäten.
+
+Und ein erheblicher Teil der Gesellschaft versucht währenddessen herauszufinden, warum plötzlich alles anders funktioniert.
+
+**Das ist unsere Spielwelt.**
+
 Ein **Tribe** ist eine Rolle im Machtkampf. Dieselbe Professorin kann morgens eine Messreihe prüfen, mittags eine Stelle vergeben und abends im Fernsehen die Welt erklären. Drei Rollen, eine Person.
 
-## Von links nach rechts
+## Wer sind diese Menschen eigentlich?
 
-**Die Aktivisten** haben fünf Beschwerden aus vier Abteilungen gesammelt. Jetzt will die Leitung mit ihnen verhandeln. Eine Person darf mitkommen.
+Sechs sitzen am Tisch. Wir gehen von links nach rechts.
 
-**Das Establishment** hat die Einladung verschickt. Wer die Bewegung überleben will, bietet ihr ein eigenes Referat an.
+**[Die Aktivisten](tribes/aktivisten.md)** haben fünf Beschwerden aus vier Abteilungen gesammelt. Jetzt will die Leitung mit ihnen verhandeln. Eine Person darf mitkommen.
 
-**Die Experten** wissen, an welcher Stelle die schöne Kurve aufhört, etwas zu beweisen. Diesmal stammt die Kurve aus dem eigenen Haus.
+**[Das Establishment](tribes/establishment.md)** hat die Einladung verschickt. Wer die Bewegung überleben will, bietet ihr ein eigenes Referat an.
 
-**Die Meinungsmacher** übertragen die Sitzung live. Der Satz, der morgen alle beschäftigt, fällt in der Pause.
+**[Die Experten](tribes/experten.md)** haben dem Fernsehmann eine Stunde lang erklärt, warum er das Wort „eindeutig“ streichen muss. Sie brauchen ihn. Er hat morgen früh den Minister im Studio.
 
-**Das Kapital** bezahlt die Untersuchung und hält eine Beteiligung am einzigen Konkurrenten. Von einem ergebnisoffenen Verfahren hätte hier tatsächlich jemand etwas.
+**[Die Meinungsmacher](tribes/meinungsmacher.md)** übertragen die Sitzung live. Der Satz, der morgen alle beschäftigt, fällt in der Pause.
 
-**Die Betreiber** garantieren, dass man sie jederzeit ersetzen kann. Für die Übergabe braucht man ihren Schlüssel.
+**[Das Kapital](tribes/kapital.md)** bezahlt die Untersuchung und hält eine Beteiligung am einzigen Konkurrenten. Von einem ergebnisoffenen Verfahren hätte hier tatsächlich jemand etwas.
 
-**Die Ungefragten** sitzen eine Etage tiefer. Sie können der Bewegung die Quittung überlassen oder damit ihren eigenen Fall retten. Gerade hat jemand bemerkt, dass sie fehlen.
+**[Die Betreiber](tribes/betreiber.md)** garantieren, dass man sie jederzeit ersetzen kann. Für die Übergabe braucht man ihren Schlüssel.
 
-[Welche Rolle würdest du spielen?](tribes/README.md)
+**[Die Ungefragten](tribes/ungefragte.md)** sitzen eine Etage tiefer. Sie können der Bewegung die Quittung überlassen oder damit ihren eigenen Fall retten. Gerade hat jemand bemerkt, dass sie fehlen.
+
+[Was treibt sie an? Was fürchten sie? Wen verachten sie insgeheim?](tribes/README.md)
 
 ## Die acht Machtachsen
 
-Deine Rolle gibt dir ein Ziel. Die Machtachsen verraten, **wen du für deinen nächsten Zug brauchst**.
+| Achse | Die eigentlich interessante Machtfrage |
+| --- | --- |
+| [Wissen](machtachsen.md#wissen) | Wer weiß längst, dass die Geschichte nicht stimmt? |
+| [Prüfung](machtachsen.md#prüfung) | Wer darf offiziell feststellen, dass sie nicht stimmt? |
+| [Aufmerk&shy;samkeit](machtachsen.md#aufmerksamkeit) | Wer entscheidet, ob es überhaupt jemanden interessiert? |
+| [Kapital](machtachsen.md#kapital) | Wer kann sich die Wahrheit leisten? |
+| [Mandat](machtachsen.md#mandat) | Wer darf Konsequenzen ziehen? |
+| [Infrastruktur](machtachsen.md#infrastruktur) | Wem gehört das System, durch das alle müssen? |
+| [Netzwerke](machtachsen.md#netzwerke) | Wer ruft wen an, bevor die Sitzung beginnt? |
+| [Zeit](machtachsen.md#zeit) | Wer kann warten, bis sein Gegner verschwunden ist? |
 
-**Wissen und Prüfung**  
-Du hast die Originale. Wer darf sie begutachten, und wessen Urteil muss der Ausschuss überhaupt anhören?
+Die ersten beiden Fragen unterstellen, dass die Geschichte falsch ist. Genau das kann dein erster Irrtum sein. Vielleicht hat der Prüfer die Korrektur übersehen. Vielleicht weiß er das seit gestern.
 
-**Aufmerksamkeit und Netzwerke**  
-Du kommst in die Abendnachrichten. Kommst du auch in die Sitzung am Morgen danach?
+[Wie du auf jeder Achse einen Gegenzug findest](machtachsen.md)
 
-**Mandat und Kapital**  
-Du darfst unterschreiben. Wer hat das Geld gerade für drei Jahre gebunden?
+## Wer prüft ab Montag die Prüfer?
 
-**Infrastruktur und Zeit**  
-Du kannst die neue Regel am Montag in Betrieb nehmen. Jemand hat die Anhörung auf Dienstag gelegt.
+Eine Prüfgruppe hat einen Fehler nachgewiesen. Das Fachgremium korrigiert seinen Bericht und öffnet das Archiv. Du sitzt im Gremium und kannst heute noch die erste unabhängige Nachprüfung finanzieren.
 
-[Für jede Machtachse einen Gegenzug finden](machtachsen.md)
+Für die nächsten Prüfungen bietet die Gruppe an, die Zulassung zu übernehmen. Sie will künftig selbst entscheiden, wer als unabhängiger Prüfer Zugang erhält.
+
+**Gibst du ihr das Recht?**
+
+<details>
+<summary>Ja. Sie hat als Erste hingesehen.</summary>
+
+Am Montag öffnet die Gruppe das Archiv für drei weitere Teams. Am Dienstag beantragt eine Doktorandin Zugang. Sie möchte wissen, wie oft das Prüfwerkzeug der Gruppe einen Fehler meldet, wo keiner ist.
+
+Über ihren Antrag entscheidet jetzt die Gruppe.
+
+</details>
+
+<details>
+<summary>Nein. Über den Zugang soll eine zweite Stelle entscheiden.</summary>
+
+Die Gruppe darf die erste Prüfung durchführen. Für alle weiteren Anträge braucht die zweite Stelle eine Geschäftsordnung. Die nächste Sitzung ist im Oktober. Bis dahin bleibt der alte Vorsitzende kommissarisch zuständig.
+
+Seinen eigenen Antrag hat er schon genehmigt.
+
+</details>
+
+Beide Verläufe sind fiktiv. Die erste Korrektur stimmt in beiden. Was wechselt, ist das Recht, über den Zugang zur nächsten Prüfung zu entscheiden.
 
 ## Wem gehört die Reform?
 

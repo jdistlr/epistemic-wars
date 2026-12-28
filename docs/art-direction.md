@@ -4,6 +4,20 @@
 
 *Der Beschluss ist eine Zeile lang. Wer wissen will, wie er zustande kam, darf die ganze Akte öffnen.*
 
+## Was beim Kürzen bleiben muss
+
+„Verdammt. Den Typen kenne ich. Der sitzt bei uns im Vorstand.“
+
+Das ist die erste Reaktion, auf die wir beim Schreiben zielen. Eine Rollenkarte muss auch dann noch erkennbar sein, wenn man den Namen abdeckt. Wer sich über die Figur amüsiert, sollte einen Absatz später verstehen, warum er an ihrer Stelle womöglich genauso gehandelt hätte.
+
+**[Die sieben Porträts](tribes/README.md)** · Die Menschen kommen vor dem Zug. Prüfe bei jeder Überarbeitung, ob Antrieb, Angst, Verachtung und Abhängigkeit noch greifbar sind. Woran merkt man, dass jemand inzwischen selbst ausübt, was er früher bekämpfte? Welche Entscheidung möchte man ihm aus der Hand nehmen?
+
+**[Die acht Fragen](spielwelt.md#die-acht-machtachsen)** · Ein Begriff wie „Prüfung“ hilft beim Modellieren. „Wer darf offiziell feststellen, dass sie nicht stimmt?“ macht den Streit sichtbar. Lass die Frage stehen, auch wenn die Antwort Platz in einem anderen Kapitel braucht.
+
+**[Die erste Machtübernahme](spielwelt.md#wer-prüft-ab-montag-die-prüfer)** · Der Befund bleibt derselbe. Wer entscheidet vorher, wer nachher? Kann der Leser diesen Wechsel erkennen und eine andere Entscheidung ausprobieren?
+
+Wir haben die Satire industrialisiert, sobald nach jeder Feststellung die Pointe schon zu hören ist. Ein Wortwechsel darf allein stehen. Ein unbequemer Befund auch.
+
 ## Ein Blick, eine Entscheidung
 
 Für die nächste mobile Fassung soll der erste Bildschirm drei Fragen beantworten. Was steht an? Wie lange habe ich Zeit? Was kann ich tun?

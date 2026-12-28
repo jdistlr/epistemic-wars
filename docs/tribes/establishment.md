@@ -2,7 +2,30 @@
 
 # Das Establishment
 
-*Du musst Montag liefern.*
+*Die außerordentliche Beständigkeit vorläufiger Zuständigkeiten.*
+
+**Wer sind diese Menschen eigentlich?**  
+Die Dekanin, der Staatssekretär, die Vorständin, die vor zwanzig Jahren gegen den Willen des Vorstands die erste Digitalabteilung gegründet hat. Inzwischen erkennt sie am Räuspern des Vorsitzenden, welcher Antrag heute durchgeht.
+
+**Was treibt sie an?**  
+Die Genugtuung, nach einer verfahrenen Sitzung fünf Leute zu einer Zusage zu bewegen, die am nächsten Morgen noch gilt.
+
+**Was fürchten sie?**  
+Dass die jungen Leute, denen sie einen geschützten Raum zum Experimentieren eingeräumt haben, dort inzwischen die ganze Organisation führen könnten.
+
+**Wen verachten sie insgeheim?**  
+Die Unerschrockenen, die am Freitag öffentlich den Rücktritt der Leitung verlangen und am Montag vertraulich anfragen, ob die Leitung ihre Stelle verlängert.
+
+**Von wem sind sie abhängig?**  
+Ausgerechnet von denen, die ihnen noch die Wahrheit sagen. Die letzte Mitarbeiterin, die das regelmäßig tat, sitzt inzwischen im Konkurrenzunternehmen.
+
+**Wann werden sie selbst zu dem, was sie bekämpfen?**  
+Sobald sie Nachwuchs wieder so auswählen, wie man sie selbst beinahe aussortiert hätte. Im Protokoll steht „fehlende Erfahrung im Umgang mit Gremien“.
+
+**Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
+Du kannst einer Bewegung endlich die Mehrheit verschaffen. Du bestimmst auch, welches ihrer Mitglieder dafür den Raum verlassen muss.
+
+## Am Spieltisch
 
 Du hast als Einziger eine Zusage gemacht, die dir morgen jemand vorlesen kann. Ohne die Betreiber bleibt die Tür zu. Ohne die Experten weißt du kaum, wen du da hereinlässt.
 
