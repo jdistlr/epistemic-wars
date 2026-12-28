@@ -38,6 +38,8 @@ Im Forschungsausschuss entscheidet ein Gremium über eine Replikation. Im Konzer
 
 Erst nach diesen Läufen wären einstellbare Parameter im Expertenmodus begründet. Für ihre Kalibrierung brauchen wir beobachtbare Daten, einen Vergleichszeitraum und eine zurückgehaltene zweite Fallserie.
 
+Was nach vielen Amtszeiten noch von einer Entscheidung übrig bleibt, ist Gegenstand der [Langzeitversuche](langzeitversuche.md).
+
 ## Weitere Gegenläufe
 
 <details>

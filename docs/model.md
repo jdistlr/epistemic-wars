@@ -2,7 +2,7 @@
 
 # Das Weltbrett und seine Grenzen
 
-**Spielstand 0.6.2** · [Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Neue Spielordnung mit acht Achsen](machtachsen.md)
+**In Entwicklung · Weltbrett 0.6.2** · [Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Neue Spielordnung mit acht Achsen](machtachsen.md)
 
 In Wissenschaft, Plattformen, Konzern und Verwaltung liegt jeweils ein Brett mit sechs Feldern. Ein Feld hat einen führenden Tribe und eine Griffstärke von null bis vier. Bei null hält der bisherige Tribe das Feld noch. Der nächste ausreichend starke Angriff kann es kippen.
 
@@ -23,6 +23,10 @@ Die zuständige Seite kann mit ausreichender Unterstützung Zugangsbedingungen e
 
 `06` **Infrastruktur**  
 Ein laufender Betrieb verändert die Kontrolle. Eine Lizenz kann konkurrierende Betreiber ausschließen.
+
+## Wo die Partie endet
+
+Nach sechs Runden steht fest, wer welche Felder hält. Wie lange jemand ohne Geld, Personal oder Zugang noch führen kann, bleibt offen. Der [Entwurf der Langzeitsimulation](simulation.md) greift diese Frage auf.
 
 ## Warum der zweite Zug scheitern kann
 

@@ -2,9 +2,13 @@
 
 # Die acht Machtachsen
 
-Die Technikerin weiß es. Die Gutachterin darf es bestätigen. Die Ministerin könnte etwas ändern. Bis die drei sich einig sind, hat jemand den Vertrag verlängert.
+»Sie haben doch jetzt freie Hand.«
 
-Eine Machtachse zeigt, worüber jemand gerade verfügen kann. Die folgenden Szenen sind erfunden. Du kannst jede Befugnis einzeln verhandeln.
+Das hast du schriftlich. Um die erste Stelle zu besetzen, brauchst du noch die Zustimmung des Mannes, der sie dir zugesichert hat.
+
+Er geht ans Telefon. Er ist sogar ausgesprochen hilfsbereit. Du fragst dich, wie viele Gefallen du ihm am Ende der Woche schuldig sein wirst.
+
+Dein Tribe gibt dir ein Ziel. Eine Machtachse verrät dir, **wen du anrufen musst**. In jeder dieser acht erfundenen Szenen kannst du versuchen, die Abhängigkeit zu verändern.
 
 [Wissen](#wissen) · [Prüfung](#prüfung) · [Aufmerksamkeit](#aufmerksamkeit) · [Kapital](#kapital) · [Mandat](#mandat) · [Infrastruktur](#infrastruktur) · [Netzwerke](#netzwerke) · [Zeit](#zeit)
 
@@ -94,6 +98,14 @@ Du beauftragst einen Anbieter mit dem Betrieb eines Dienstes. Darf er auch Einsp
 | prüft? | Anbieter | Zweite Stelle |
 
 In der [Tischpartie](erste-partie.md) kostet dich die zweite Stelle eine Runde. Erst wenn die Akten übergeben sind, kann sie entscheiden.
+
+## Wer muss dich morgen noch fragen?
+
+Du handelst aus, die erste Stelle selbst zu besetzen. Ein Sieg für diese Runde.
+
+Im Kleingedruckten stehen drei mögliche Fassungen. Die Ausnahme kann für diese eine Stelle gelten, für deine gesamte Amtszeit oder für jeden, der das Amt nach dir übernimmt.
+
+[In einer Partie](gameplay.md) führen alle drei Fassungen heute zum selben Namen auf dem Türschild. Die [geplante Langzeitsimulation](simulation.md) verfolgt, wer beim nächsten Wechsel tatsächlich wieder um Erlaubnis bitten muss.
 
 ## Vom Feld zur Befugnis
 

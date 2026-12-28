@@ -62,6 +62,12 @@ Eine Parteisprecherin kann aus einem Pilotprojekt eine nationale Aufgabe machen.
 **Erfolg im Spiel**  
 Zwei unabhängige Beschlüsse führen dieselbe von dir verbreitete Fassung an. Bloße Aufrufe zählen separat.
 
+## Nach dem Sieg
+
+Du schickst die Korrektur zum dritten Mal. Plötzlich antworten wieder Tausende. Hat sich das alte Publikum umstimmen lassen, oder ist es ein völlig anderes?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

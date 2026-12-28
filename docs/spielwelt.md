@@ -8,11 +8,11 @@
 
 ## Wer kämpft hier eigentlich gegen wen?
 
-Eine jahrzehntelang etablierte Wissenschaftselite wird von Einzelpersonen mit KI-Werkzeugen überprüft. Eine Generation von Führungskräften finanziert ihre eigenen vermeintlichen Disruptoren. Aktivisten übernehmen Institutionen, deren Macht sie ursprünglich brechen wollten. Neue Prüfer entwickeln Geschäftsmodelle aus der Entzauberung der alten Autoritäten.
+Die merkwürdigsten Bündnisse entstehen zwischen Menschen, die einander für das Problem halten.
 
-Und ein erheblicher Teil der Gesellschaft versucht währenddessen herauszufinden, warum plötzlich alles anders funktioniert.
+Eine Forscherin braucht den Journalisten, der ihr letztes Ergebnis maßlos übertrieben hat. Eine Bewegung braucht die Unterschrift ausgerechnet der Behörde, deren Abschaffung sie fordert. Und die alte Führung finanziert ein Netzwerk, das ihr öffentlich die Zukunftsfähigkeit abspricht.
 
-**Das ist unsere Spielwelt.**
+Alle drei können an ihrem Gegenüber verzweifeln. Keiner von ihnen würde dessen Telefonnummer löschen.
 
 Ein **Tribe** ist eine Rolle im Machtkampf. Dieselbe Professorin kann morgens eine Messreihe prüfen, mittags eine Stelle vergeben und abends im Fernsehen die Welt erklären. Drei Rollen, eine Person.
 
@@ -37,6 +37,8 @@ Sechs sitzen am Tisch. Wir gehen von links nach rechts.
 [Was treibt sie an? Was fürchten sie? Wen verachten sie insgeheim?](tribes/README.md)
 
 ## Die acht Machtachsen
+
+Drei Menschen können denselben Fehler kennen. Einer hat das Original, einer bekommt morgen eine Sendung zur besten Sendezeit und einer darf das Verfahren anhalten. Wem würdest du zuerst die Unterlagen schicken?
 
 | Achse | Die eigentlich interessante Machtfrage |
 | --- | --- |
@@ -116,4 +118,6 @@ Lehnst du ab, gehen zwei deiner besten Leute zurück in die Linie. Wen würdest 
 
 ---
 
-**[Zur ersten Partie](gameplay.md)** · Die vier ursprünglichen Tribes spielen im Browser. Die sechs Kernrollen und den siebten Platz auf Probe kannst du am Tisch übernehmen.
+Diese Szenen sind mögliche Einstiege. [Welche anderen Anlässe ins Spiel kommen können](intakes.md)
+
+[Die Partie](gameplay.md) · [Die Langzeitsimulation](simulation.md)

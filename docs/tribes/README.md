@@ -2,11 +2,15 @@
 
 # Wen würdest du spielen?
 
-Eine Bewegung fordert unabhängige Kontrollen. Fünf Jahre später vergibt sie die Zulassungen für alle, die unabhängig kontrollieren möchten.
+Du sitzt draußen auf dem Flur. Drinnen beraten sie über deinen Einspruch. Die Frau, die dir vor drei Jahren beim Formulieren geholfen hat, führt heute den Vorsitz.
+
+Du hörst sie durch die Tür sagen, es gehe hier auch um den Schutz der Institution.
 
 **Wann genau hat sie die Seite gewechselt?**
 
-Auf jeder Karte lernst du die Menschen hinter der Rolle kennen. Was treibt sie an? Was fürchten sie? Wen verachten sie insgeheim? Von wem sind sie abhängig? Manchmal fällt zweimal derselbe Name.
+Vielleicht gar nicht. Sie kennt die Schwachstelle, hat endlich das Mandat, sie zu beheben, und müsste dafür als Erstes den eigenen Laden öffentlich blamieren.
+
+Was treibt diese Menschen an? Was fürchten sie? Wen verachten sie insgeheim? Von wem sind sie abhängig? Auf jeder Karte kannst du nachlesen, wann sie selbst zu dem werden, was sie einmal bekämpft haben.
 
 Die Stimmen sind erfunden. Such dir die aus, der du sofort widersprechen möchtest.
 
@@ -36,6 +40,12 @@ Die Stimmen sind erfunden. Such dir die aus, der du sofort widersprechen möchte
 „Ich würde Ihnen meinen Fall gern überlassen. Bis wann bekomme ich ihn wieder?“
 
 Diese Rolle ist auf Probe dabei. Du vertrittst eine konkrete betroffene Person oder Gruppe. Andere dürfen dieselbe Regel gut finden. Die [Tischpartie](../erste-partie.md) gibt dir einen eigenen Zug und ein eigenes Ziel.
+
+## Wer sitzt in zehn Jahren vor der Tür?
+
+In der **[Partie](../gameplay.md)** übernimmst du eine Seite und entscheidest, wie weit du für dein Ziel gehst. Im Browser spielen die ursprünglichen vier Tribes. Die sechs Kernrollen und der siebte Platz sind am Tisch erprobbar.
+
+Für die **[Langzeitsimulation](../simulation.md)** entwerfen wir verschiedene Ausgangslagen. Dieselbe Aktivistin kann mit einer Liste von Beschwerden anfangen oder mit der Befugnis, Beschwerden zuzulassen. Ihr Anliegen bleibt gleich. Was sie sich von den anderen gefallen lassen muss, ändert sich erheblich.
 
 ## Hinter der Besetzung
 

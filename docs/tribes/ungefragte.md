@@ -62,6 +62,12 @@ Eine Person hat keinen Bedarf, eine andere wartet auf eine Schulung, eine dritte
 **Erfolg im Spiel**  
 Der Antrag ist erledigt oder eine andere zuständige Person hat ihn vor Fristablauf tatsächlich neu entschieden. Ein Bestätigungsschreiben genügt nicht.
 
+## Nach dem Sieg
+
+Du hast deine Ausnahme bekommen. Im nächsten Jahr melden sich weniger Menschen mit demselben Problem. Gibt es weniger Ablehnungen oder weniger Menschen, die noch wissen, wo sie sich beschweren können?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

@@ -2,7 +2,14 @@
 
 # Freie Verhandlungen
 
-Für eigene Partien am Tisch. Wenn du zum ersten Mal spielst, kannst du gleich [einen Vertrag wählen](erste-partie.md).
+»Einverstanden. Sie bekommen ein Vetorecht.«
+
+Alle sehen dich an. Es hat zwei Stunden gedauert, bis ihr so weit wart. Du könntest jetzt unterschreiben.
+
+Oder du fragst, ob das Recht auch noch gilt, wenn du morgen abgewählt wirst.
+
+**Tischpartie · Regelentwurf**  
+Bei der [ersten Partie](erste-partie.md) liegen zwei Verträge bereit. Hier könnt ihr eigene Bedingungen aushandeln.
 
 Du gewinnst, wenn du dein angekündigtes Ziel bis zum Ende erreichst. Mehrere Seiten können gewinnen. Vor der ersten Runde muss jede Seite sagen können, an welchem sichtbaren Ereignis sich ihr Erfolg entscheidet.
 
@@ -73,7 +80,9 @@ Lies erst die tatsächliche Leistung und die offenen Beschwerden vor. Prüfe dan
 
 Kopiere für einen Gegenlauf den Stand unmittelbar vor der strittigen Handlung. Ändere einen Zug. Behalte alle anderen Entscheidungsregeln bei. Reaktionen dürfen sich ändern, wenn die neue Lage sie auslöst.
 
-*Das Protokoll hält einstimmig fest, dass die Sitzung ergebnisoffen war. Die abweichende Meinung ist fristgerecht für die nächste Sitzung eingegangen.*
+Lies die Klausel über das Vetorecht noch einmal. Streiche deinen Namen und setze den deines schärfsten Gegners ein. Würdest du immer noch unterschreiben?
+
+Die [Langzeitsimulation](simulation.md) soll solche Nachfolgen über viele Amtszeiten verfolgen.
 
 ---
 

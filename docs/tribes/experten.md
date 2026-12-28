@@ -62,6 +62,12 @@ Ein Gutachter kann bei korrekter Rechenweise eine unvollständige Stichprobe üb
 **Erfolg im Spiel**  
 Im Beschluss ist eine Bedingung wegen deines Befunds hinzugekommen, entfallen oder enger gefasst worden.
 
+## Nach dem Sieg
+
+Ein Labor hat deinen Test zum Standard gemacht. Eine junge Kollegin will ihn widerlegen. Wie viele andere Labore besitzen noch die Geräte dafür?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

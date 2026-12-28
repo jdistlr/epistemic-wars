@@ -62,6 +62,12 @@ Eine Stiftung kann eine unbequeme Replikation ermöglichen. Im Konzern kann die 
 **Erfolg im Spiel**  
 Der vereinbarte Belastungstest gelingt im bewilligten Rahmen. Bereits ausgegebenes Geld und wiederverwendbare Fähigkeiten werden separat ausgewiesen.
 
+## Nach dem Sieg
+
+Zwei konkurrierende Ideen haben deine Förderung überlebt. Beide beschäftigen inzwischen dieselben drei Spezialisten. Wie viele Alternativen hast du noch, wenn einer von ihnen geht?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

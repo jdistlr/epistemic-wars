@@ -10,6 +10,12 @@ Die folgenden Einträge ordnen Originalarbeiten, Gegenprüfungen, Meldungen und 
 
 [Macht](#macht-und-organisation) · [Forschung](#forschung-unter-beobachtung) · [Klima](#sprache-und-klimaforschung) · [Unternehmen](#unternehmen-und-teilhabe) · [Simulation](#simulation)
 
+## Zur Prüfung vorgemerkt
+
+[Substack · @controlstudies · Notiz 422961490](https://substack.com/@controlstudies/note/c-422961490) · Eingang am 28. Dezember 2026. Der Wortlaut ließ sich beim Abruf nicht verifizieren. Bis der Text und seine Verweise vorliegen, bleiben Inhalt und Zuordnung offen. Die Notiz begründet keine Spielannahme.
+
+[Wie wir mit solchen Hinweisen umgehen](../intakes.md)
+
 ## Macht und Organisation
 
 <details>

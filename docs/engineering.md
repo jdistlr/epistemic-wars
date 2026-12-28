@@ -2,7 +2,7 @@
 
 # Engineering
 
-The repository serves two static games. The six core roles and the additional participant perspective are a [design specification](spielregeln.md) with a [paper playtest](erste-partie.md).
+**In development.** The repository serves two playable browser prototypes. The six core roles and the additional participant perspective are a [design specification](spielregeln.md) with a [paper playtest](erste-partie.md).
 
 [Browser interface](design.md) · [Art direction](art-direction.md) · [Evidence model](epistemic-dynamics/README.md)
 
@@ -33,6 +33,20 @@ Open [the connected world](http://localhost:8080/) or [the decision preview](htt
 [economics.js](../src/economics.js) powers the separate [revenue example](../welt.html).
 
 The main branch test command discovers [the baseline tests](../tests/). The [archived preview tests](https://github.com/jdistlr/epistemic-wars/blob/4c222efe3d4e24390406e80a1282a5aa0d4937fc/tests/convergence.test.js) run in the corresponding design snapshot. Both test counts are documented with their scope in [validation](research/validierung.md).
+
+## Proposed simulation boundary
+
+The [intake design](intakes.md) and [long-run experiments](research/langzeitversuche.md) are proposals. Neither runtime ingests external feeds or runs persistent populations.
+
+Use the same transition rules for player decisions and autonomous policies. A controller chooses a legal action from the information visible to that actor. To take over, fork a saved state and change the controller for the selected actor. Keep the original run available for comparison.
+
+Keep three distinct records.
+
+- A source record captures origin, publication and observation times, version, related corrections, review status and dependencies between sources. A report of an allegation is evidence of its circulation.
+- A scenario revision declares fictional roles, capabilities, information boundaries, deadlines, external events and alternative assumptions. Each input must indicate whether it is sourced, inferred or invented. Only reviewed mappings may schedule events. A signal can affect attention without changing evidence.
+- A run records the scenario revision, engine and policy versions, initial assignments, random seed if applicable, event order, decisions and snapshots. A batch groups paired runs by initial conditions. New observations create new revisions without rewriting existing runs.
+
+Compare one long history against independent restarts. Replay a saved state, switch only a role label, and run a matched pair with one changed right before measuring displacement or recovery. Keep the denominator and unresolved cases for every reported rate.
 
 ## Next model
 

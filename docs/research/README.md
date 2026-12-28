@@ -8,6 +8,12 @@ Der Grund war banal. Wir hatten nur einen einzigen Anbieter zugelassen.
 
 **[Die 408 Verläufe nachrechnen](validierung.md)**
 
+## Was passiert nach der letzten Runde?
+
+Eine Gruppe hat erreicht, dass der eigene Kandidat berufen wird. Hat sie damit auch das Recht erkämpft, dessen Nachfolger auszuwählen?
+
+[Der Versuchsplan für lange Verläufe](langzeitversuche.md) trennt solche Fragen von den Ergebnissen der kurzen Partien. [Die Intakes](../intakes.md) zeigen, wie aus einem Hinweis mehrere vergleichbare Ausgangslagen werden.
+
 ## Wer überprüft die Prüfer?
 
 [Ein Essay über die Macht der Professoren](../multi-perspektiven/akademisches-massaker.md) gab den Anstoß. Dann begannen kleine Teams, ganze Bestände wissenschaftlicher Publikationen nach Auffälligkeiten zu durchsuchen. Wie viele davon neu, erheblich oder bereits korrigiert waren, stand selten in derselben Schlagzeile.

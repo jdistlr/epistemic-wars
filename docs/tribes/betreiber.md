@@ -62,6 +62,12 @@ Ein Archivbetreiber kann seinen Datenbestand vor Überlastung schützen und dami
 **Erfolg im Spiel**  
 Zwei getrennte Mandate haben zu zwei aktiven Einsätzen geführt. Ein unterschriebener Vertrag allein genügt nicht.
 
+## Nach dem Sieg
+
+Dein Dienst fällt einen Vormittag aus. Letztes Jahr konnten sich alle selbst helfen. Wer hat seitdem verlernt, was du für ihn tust?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

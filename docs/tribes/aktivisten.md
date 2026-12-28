@@ -62,6 +62,12 @@ Im Labor kämpft ihr um die Freigabe negativer Ergebnisse. Im Unternehmen um die
 **Erfolg im Spiel**  
 Mindestens eine bislang ausgeschlossene Person konnte das neu erstrittene Recht erfolgreich ausüben.
 
+## Nach dem Sieg
+
+Euer Verein entscheidet jetzt über die Förderanträge. Der erste abgelehnte Antrag kommt von einer Gruppe, die genauso angefangen hat wie ihr. Bleibt ihr einziger Weg zum Geld der Eintritt in euren Verein?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

@@ -1,6 +1,14 @@
 [Epistemic Wars](../README.md) / Das Spiel
 
-# Was kann ich selbst verändern?
+# Die Partie
+
+**In Entwicklung · Im Browser spielbar**
+
+Zwei Runden lang hast du zugesehen. Inzwischen gilt die Lizenz der Institutionellen auch für die Wissenschaft. Du fragst dich, ob du das hättest verhindern können.
+
+Du kannst zurückgehen. Die anderen Seiten dürfen auf deinen Eingriff reagieren.
+
+## Was kann ich selbst verändern?
 
 **[Weltbrett im Browser öffnen](https://jdistlr.github.io/epistemic-wars/)**
 
@@ -40,6 +48,8 @@ Du triffst die Entscheidungen einer Seite. Die anderen drei verfolgen ihre eigen
 Wechsle die Rolle, während du die Runde planst. Seiten, denen du keinen Zug vorgibst, entscheiden selbst.
 
 ## Was möchtest du spielen?
+
+Die beiden Browserfassungen haben feste Ausgangslagen und vier Tribes. Am Tisch verhandelst du selbst, was im Vertrag steht. Die [freie Wahl der Ausgangslage](intakes.md) ist für die gemeinsame Engine vorgesehen.
 
 ### Weltbrett
 
@@ -91,6 +101,14 @@ Beide Browserfassungen nutzen die ursprünglichen vier Tribes. Diese Ziele gelte
 In der Vorschau gibt es nur einen Anbieter. Deshalb gewinnen oder verlieren die letzten beiden Seiten gemeinsam. [Wie wir das entdeckt haben](research/validierung.md)
 
 </details>
+
+## Der Tag nach dem Sieg
+
+Die Lizenz gilt. Die Proteste sind abgeflaut. Die Prüfer haben jetzt eine feste Stelle. Beim nächsten Streit entscheidet einer von ihnen, welche Beschwerden zulässig sind.
+
+Hat der Protest sein Ziel erreicht? Oder hat er die Leute verloren, die ihn beim nächsten Mal organisieren könnten?
+
+Hier endet die spielbare Partie. Der Entwurf für die **[Langzeitsimulation](simulation.md)** setzt genau an dieser Frage an.
 
 ---
 

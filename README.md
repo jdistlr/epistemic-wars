@@ -2,49 +2,66 @@
 
 *Ein Strategiespiel über die bemerkenswerte Karriere der Wahrheit.*
 
+**In Entwicklung** · Die ersten Partien sind spielbar. Die Langzeitsimulation ist im Entwurf.
+
+Es gibt fünf Wörter, auf die sich erstaunlich viele erfolgreiche Reformbewegungen irgendwann verständigen können.
+
+»Wir übernehmen das jetzt selbst.«
+
+Wer darf nach einer erfolgreichen Aufklärung eigentlich über die nächste entscheiden?
+
 ## Was passiert hier gerade?
 
-Jahrzehntelang brauchte man einen Lehrstuhl, ein Forschungsbudget und ein gewisses Talent für akademische Familienpolitik, um wissenschaftliche Autorität zu erlangen.
+Wir erleben eine ungeheuerliche gesellschaftliche Gleichzeitigkeit.
 
-Heute reicht unter Umständen ein Laptop, ein KI-Abonnement und ein ausgesprochen ungesundes Verhältnis zur eigenen Freizeit, um diese Autorität nachhaltig zu beschädigen.
+Eine jahrzehntelang etablierte Wissenschaftselite wird von Einzelpersonen mit KI-Werkzeugen überprüft. Eine Generation von Führungskräften finanziert ihre eigenen vermeintlichen Disruptoren. Aktivisten übernehmen Institutionen, deren Macht sie ursprünglich brechen wollten.
 
-Zur selben Zeit gründen Konzerne Abteilungen für die Zukunft, deren erste Amtshandlung darin besteht, die Vergangenheit personell abzusichern.
+Neue Prüfer entwickeln Geschäftsmodelle aus der Entzauberung der alten Autoritäten.
 
-Die Aktivisten von gestern verteilen inzwischen Fördergelder.
-
-Die Aufklärer verkaufen Zertifikate.
-
-Und irgendjemand hat bereits einen Ausschuss gegründet, der feststellen soll, wer künftig die Aufklärer aufklären darf.
+Und ein erheblicher Teil der Gesellschaft versucht währenddessen herauszufinden, warum plötzlich alles anders funktioniert.
 
 **Willkommen bei Epistemic Wars.**
 
-Hier treffen Menschen aufeinander, die völlig unterschiedliche Vorstellungen davon haben, wie Wahrheit entsteht, wem sie gehört und wer für ihre Folgen aufkommen soll.
+## Wer kämpft hier eigentlich gegen wen?
 
-Du kannst zuschauen, dich einer Seite anschließen oder sämtliche Parteien gegeneinander ausspielen.
+Die **Experten** besitzen Erkenntnisse, für deren Konsequenzen ihnen die Befugnisse fehlen.
+
+Das **Establishment** besitzt die Befugnisse und ist zunehmend darauf angewiesen, dass ihm noch jemand die Welt erklärt.
+
+Die **Aktivisten** wollen diese Ordnung überwinden. Die **Meinungsmacher** entscheiden mit, ob ihre Revolution überhaupt stattfindet.
+
+Das **Kapital** finanziert vorsichtshalber beide Seiten.
+
+Die **Betreiber** kennen den Ausschalter.
+
+Und die **Ungefragten** sollen bis Montag ihr Benutzerkonto aktualisieren.
+
+Was treibt diese Menschen an? Was fürchten sie? Wen verachten sie insgeheim? Von wem sind sie abhängig?
+
+Gelegentlich fällt zweimal derselbe Name.
+
+## Die eigentlich interessante Machtfrage
+
+Wer weiß längst, dass die Geschichte nicht stimmt?  
+Wer darf offiziell feststellen, dass sie nicht stimmt?  
+Wer entscheidet, ob es überhaupt jemanden interessiert?
+
+Und wer kann es sich leisten, so lange zu warten, bis sein Gegner verschwunden ist?
+
+[Die Spielwelt mit sieben Porträts und acht Machtachsen](docs/spielwelt.md)
+
+## Wo fängt eine Partie an?
+
+Ein Verdacht, eine Gegenstudie, ein gestrichener Etat. [Was davon kommt ins Spiel?](docs/intakes.md)
+
+**[Die Partie](docs/gameplay.md)** · Du kannst beobachten, eingreifen, eine Seite übernehmen oder sämtliche Interessen gegeneinander ausspielen.
+
+**[Die Langzeitsimulation](docs/simulation.md)** · Du legst die Ausgangslage fest. Dann lässt du die Tribes über Generationen handeln. Welche Bewegung verschwindet? Welche schreibt irgendwann die Zulassungsbedingungen für ihre Nachfolger?
+
+Und wann würdest du selbst sagen, dass du es lieber übernimmst?
 
 > Auch eine vollständige Aufklärung kann mit einer ausgesprochen erfolgreichen Machtübernahme enden.
 
-## Wer sitzt am Tisch?
-
-Die **Experten** finden die Stelle, an der die schöne Kurve aufhört, etwas zu beweisen. Manchmal stammt die Kurve aus dem eigenen Haus.
-
-Die **Aktivisten** wollen die Akten öffnen. Das **Establishment** bietet ihnen die Leitung des Archivs an. Das **Kapital** würde die Stelle bezahlen.
-
-Die **Meinungsmacher** haben die Personalie schon gemeldet. Die **Betreiber** warten noch auf die Freigabe. Die **Ungefragten** warten seit November auf ihren Bescheid.
-
-## Wer hat die Macht?
-
-Wer weiß längst, dass die Geschichte nicht stimmt?  
-Wer darf offiziell feststellen, dass sie nicht stimmt?
-
-Und wer ruft wen an, bevor die Sitzung beginnt?
-
-**[Die Spielwelt](docs/spielwelt.md)** · Wer kämpft hier eigentlich gegen wen?
-
-**[Das Spiel](docs/gameplay.md)** · Was kann ich selbst verändern?
-
-**[Das Labor](docs/research/README.md)** · Wie belastbar ist das alles?
-
 ---
 
-[Technik und Entwicklung](docs/engineering.md)
+[Das Labor](docs/research/README.md) · [Technik](docs/engineering.md)

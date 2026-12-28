@@ -62,6 +62,12 @@ Eine Redaktion verlangt eine unabhängige Prüfung und schützt damit ein Labor 
 **Erfolg im Spiel**  
 Vergleiche die öffentlich zugesagte Bedingung mit dem tatsächlich gestarteten Dienst am Stichtag.
 
+## Nach dem Sieg
+
+Das Gremium hat deine Ausnahmeregelung verlängert. Diesmal hat niemand gefragt, wessen Ausnahme das einmal war. Wer könnte sie morgen noch zurücknehmen?
+
+[Was die Langzeitsimulation untersuchen soll](../simulation.md)
+
 ---
 
 [Alle Rollen](README.md) · [Am Tisch spielen](../erste-partie.md)

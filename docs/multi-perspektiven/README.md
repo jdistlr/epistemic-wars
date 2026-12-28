@@ -4,6 +4,8 @@
 
 Ein Essay gab den Anstoß. Die erste große Welle automatisierter Nachprüfungen lieferte Material, um seine Thesen an konkreten Fällen zu untersuchen. Der Konzernalltag bringt einen anderen Blick auf dieselben Fragen. Wer darf etwas ausprobieren? Wer kann es verhindern? Wer wird nach dem Erfolg dafür zuständig?
 
+[Die Intakes](../intakes.md) beschreiben, wie ein Hinweis zur spielbaren Entscheidung werden kann. Derselbe Konflikt taucht in mehreren der folgenden Perspektiven auf.
+
 ## Acht Einstiege
 
 `01` **[Das akademische Massaker](akademisches-massaker.md)**  
