@@ -7,7 +7,8 @@
 
 Ein Fachreferat schreibt „in den befragten Betrieben“. Die Pressestelle kürzt auf „in der Wirtschaft“. Die Gegenseite zitiert die Kurzfassung empört und verschafft ihr Zugang zu einem Publikum, das die ursprüngliche Mitteilung nie gelesen hätte.
 
-## Was das Modell festhalten soll
+<details>
+<summary>Für die Entwicklung · Was wir im Spiel speichern wollen</summary>
 
 Speichere Urheber, Wortlaut, abgeleitete Fassung, Adressaten, Zustellung, Zeitpunkt und benannte Übernahmen. Die Empfänger einer Nachricht können sie ablehnen. Bei einer Gegenrede erfasst das Protokoll, ob der angegriffene Wortlaut überhaupt mitgeliefert wurde.
 
@@ -15,7 +16,9 @@ Ein gesponserter Beitrag kann wahr sein. Zehn Meldungen aus derselben Pressemapp
 
 [Eine Bilddopplung auf ihrer zweiten Reise](../research/korrekturen.md)
 
-## Gegenprobe
+</details>
+
+## Probier die Gegenfrage aus
 
 Schicke die Korrektur an die Redaktion, dann in einem Gegenlauf direkt an das Gremium. Wechsle nur den Empfänger. Welche Fassung zitiert der Beschluss?
 

@@ -2,45 +2,36 @@
 
 *Ein Strategiespiel über die bemerkenswerte Karriere der Wahrheit.*
 
-Du kannst recht haben, öffentlich recht bekommen und trotzdem am Montag nach einer Vorschrift arbeiten, von der inzwischen alle wissen, dass sie auf einem Irrtum beruht.
+Ein Anbieter behauptet, seine Software habe in sechs Werken die Zahl der Fehlalarme gesenkt. Du lässt dir die Ergebnisse schicken.
 
-**Wen müsstest du überzeugen, damit sich am Montag etwas ändert?**
+Es kommen drei Berichte.
 
-## Der Kampf um die Deutungshoheit
+»Und in den anderen drei Werken?«
 
-Eine jahrzehntelang etablierte Wissenschaftselite wird von Einzelpersonen mit KI-Werkzeugen überprüft. Eine Generation von Führungskräften finanziert ihre eigenen vermeintlichen Disruptoren. Aktivisten übernehmen Institutionen, deren Macht sie ursprünglich brechen wollten.
+»Da würden wir gern nach Vertragsabschluss messen.«
 
-Neue Prüfer entwickeln Geschäftsmodelle aus der Entzauberung der alten Autoritäten.
+## Du vergibst den Auftrag
 
-Und ein erheblicher Teil der Gesellschaft versucht währenddessen herauszufinden, warum plötzlich alles anders funktioniert.
+Du entscheidest für den Konzern. Im Spiel heißt deine Gruppe **Institutionelle**. Du hast zwei Runden, um den Auftrag zu vergeben. Bis zum Ende der vierten Runde muss die Software laufen.
 
-In Epistemic Wars geraten Menschen aneinander, die sich über den Fehler längst einig sein können. Der Streit beginnt, sobald jemand fragt, wer die Rechnung übernimmt und wer künftig kontrollieren darf.
+Drei andere Gruppen spielen mit. Der Anbieter will den Auftrag, die Kritiker wollen eine öffentliche Antwort und die Prüfer wollen, dass ihr Bericht bei deiner Entscheidung zählt.
 
-## Wer braucht hier eigentlich wen?
+**Wer darf den Erfolg überprüfen?** Das entscheidest du mit deiner ersten Unterschrift.
 
-Die **Experten** haben den **Meinungsmachern** eine Stunde lang erklärt, weshalb das Wort „eindeutig“ aus dem Bericht muss. Jetzt hören sie es in den Abendnachrichten. Morgen hat der Moderator den Minister im Studio.
+- **Schnell und exklusiv** kostet zwei von drei Budgeteinheiten. Der Anbieter kann sofort starten. Nur er darf den offiziellen Prüfbericht schreiben.
+- **Mit unabhängigem Prüfweg** kostet das ganze Budget. Der Start verschiebt sich um eine Runde. Dafür darf ein zweites Team die Zahlen prüfen.
 
-Wen werden die Experten heute noch anrufen?
+**[Im Browser entscheiden](https://jdistlr.github.io/epistemic-wars/next/)** · [Die vier Runden mit Anleitung spielen](docs/gameplay.md)
 
-Die **Aktivisten** wollen mit dem **Establishment** an einen Tisch. Ein Platz ist frei. Das **Kapital** würde ihn finanzieren. Die **Betreiber** wissen, wer dann noch an die Akten kommt.
+Lies am Ende, wer sein Ziel erreicht hat. Für wie viele Werke liegen jetzt Messungen vor?
 
-Die **Ungefragten** haben den Bescheid, um den sich alle streiten.
+## Wer entscheidet, was gilt?
 
-[Die Spielwelt erkunden](docs/spielwelt.md) · Sieben Porträts und acht Machtfragen
+Im Forschungslabor geht es um eine Studie, im Konzern um ein Budget, in der Politik um eine Vorschrift. Jemand findet einen Fehler. Wer darf die Entscheidung jetzt noch ändern?
 
-## Was würdest du ändern?
+[Die Spielwelt](docs/spielwelt.md) stellt dir die Menschen vor, die du dafür brauchst. Einer davon hat gerade deine Beschwerde entgegengenommen. Du erkennst seine Unterschrift auf dem Bescheid, über den du dich beschwerst.
 
-**[Eine Partie spielen](docs/gameplay.md)**  
-Greif einmal ein. Lass die anderen reagieren. Vergleiche beide Ausgänge.
+[Die Studie](docs/audit.md) untersucht, wann eine Korrektur Folgen hat. In der [geplanten Langzeitsimulation](docs/simulation.md) kannst du der Frage nachgehen, wer Jahre später von deiner Unterschrift lebt.
 
-**[Die Langzeitsimulation im Entwurf](docs/simulation.md)**  
-Was wird aus einer Bewegung, wenn ihre Gründer gehen und ihre Privilegien bleiben?
-
-**[Die Studie lesen](docs/audit.md)**  
-Verfolge, was ein Befund auf dem Weg zur Entscheidung gewinnt, verliert und gelegentlich frei dazuerfindet.
-
-> Auch eine vollständige Aufklärung kann mit einer ausgesprochen erfolgreichen Machtübernahme enden.
-
-**In Entwicklung** · Zwei kurze Browserpartien sind spielbar. Die sieben Rollen gibt es am Spieltisch. Die Langzeitsimulation ist ein Entwurf.
-
-[Quellen und Gegenproben](docs/research/README.md) · [Technik](docs/engineering.md)
+*In Entwicklung · Die erste Partie ist spielbar. Die Beispiele im Spiel sind erfunden.*  
+[Technik und Tests](docs/engineering.md)

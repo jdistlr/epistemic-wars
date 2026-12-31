@@ -4,6 +4,9 @@
 
 *Die gesellschaftliche Zumutung, eine Sache tatsächlich ändern zu wollen.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Ihr habt einen Einspruch fertig. Jetzt braucht ihr die Quittung der Bewerberin. Ihr gewinnt, wenn dank eures Antrags jemand unabhängig über ihren Fall entscheidet.
+
 **Wer sind diese Menschen eigentlich?**  
 Eine Doktorandin vergleicht Absagen. Ein paar Entwickler führen nach Feierabend vor, was laut Strategiepapier frühestens in drei Jahren möglich ist. Irgendwer legt den Verteiler an. Zum ersten Mal können alle einander antworten.
 
@@ -25,7 +28,7 @@ Wenn sie dieser Frau die schnelle Einigung ausreden, weil ein gelöster Fall der
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Du kannst aus lauter privaten Niederlagen eine Mehrheit machen. Dann bietet man dir persönlich den ersten Sieg an.
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Ihr wart fünf Leute aus vier Abteilungen, die denselben Fehler für ein lokales Versehen hielten. Dann habt ihr euch kennengelernt. Seitdem nennt die Leitung euch eine Interessengruppe.
 

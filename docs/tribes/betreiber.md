@@ -4,6 +4,9 @@
 
 *Die Macht derjenigen, die wissen, wo der Ausschalter ist.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Deine Software soll bei beiden Stiftungen laufen. Du kannst der ersten einen schnellen Start anbieten. Die zweite will vorher wissen, ob du Papierbewerbungen getestet hast.
+
 **Wer sind diese Menschen eigentlich?**  
 Die Archivarin, die noch das alte Dateiformat lesen kann. Der Entwickler, dessen Wochenendprojekt inzwischen die Anträge dreier Behörden verteilt. Um vier Uhr morgens haben beide mehr Entscheidungsgewalt als ihr Aufsichtsrat.
 
@@ -25,7 +28,7 @@ Wenn sie alle anderen zu offenen Schnittstellen verpflichtet haben und für den 
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Ein Ausschuss kann dich überstimmen. Am nächsten Morgen steht seine Vorsitzende bei dir und fragt, ob du ihr die neue Mehrheit bis Mittag im System einrichten kannst.
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Der Kunde hat den Vertrag beendet. Um seine Akten abzuholen, braucht er noch einmal deine Hilfe. Die letzte Kollegin, die das alte Format lesen konnte, arbeitet inzwischen beim Kunden.
 

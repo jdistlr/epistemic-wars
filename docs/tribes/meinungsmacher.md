@@ -4,6 +4,9 @@
 
 *Die erstaunliche Karriere einer überzeugend vorgetragenen Vermutung.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Du schreibst eine Zeile für zwei Stiftungen. Du gewinnst, wenn beide mit deiner Formulierung begründen, warum sie sich so entschieden haben.
+
 **Wer sind diese Menschen eigentlich?**  
 Die Wissenschaftsredakteurin, der Fraktionssprecher, die Kollegin, die jeden Sonntag aus dreißig Seiten Konzernstrategie die fünf Sätze macht, die montags alle für die Strategie halten.
 
@@ -25,7 +28,7 @@ Wenn sie die Korrektur zurückhalten, bis die Person, die sie öffentlich zur Re
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Du entscheidest, welche Fassung zwei Gegner morgen zitieren. Unter Umständen zitieren sie einander, und beide haben den Satz von dir.
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Die Forscherin sagt „bei den befragten Betrieben“. Die Redaktion hat „in der Wirtschaft“ gesetzt. Du hast vier Minuten bis zum Versand und zwei Redaktionen, die deinen Text übernehmen.
 

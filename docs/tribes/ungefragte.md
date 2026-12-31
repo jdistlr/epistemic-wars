@@ -4,6 +4,9 @@
 
 *Du hattest gar nicht vor, eine Bewegung zu gründen.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Du hast deinen Antrag auf Papier abgegeben. Du gewinnst, wenn du rechtzeitig in die Auswahl kommst. Wem vertraust du die einzige Quittung an?
+
 **Wer sind diese Menschen eigentlich?**  
 Eine Mutter, die den Antrag für ihren Sohn ausgefüllt hat. Ein Schichtleiter, der den neuen Assistenten privat längst nutzt und ihm dienstlich keine Daten geben darf. In der Präsentation gehören beide zur Gruppe mit geringer digitaler Beteiligung.
 
@@ -25,7 +28,7 @@ Wenn sie nach der eigenen Ausnahme die Hintertür schließen helfen. Schließlic
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Du besitzt das Original, auf das sich alle berufen. Du kannst es der Bewegung geben, den eigenen Fall lösen oder verlangen, dass vor der Pressekonferenz erst einmal jemand mit dir spricht.
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Du hast den ganzen Sommer ohne KI verbracht. Es ging recht gut. Seit Montag musst du nachweisen, weshalb ein System deinen Antrag hätte annehmen sollen. Für die Begründung brauchst du ein Konto. Für das Konto eine erfolgreiche Antragstellung.
 

@@ -2,6 +2,8 @@
 
 # Wen würdest du spielen?
 
+Ein **Tribe** ist die Seite, für die du spielst. Hier findest du die sieben Rollen für die [Tischpartie](../erste-partie.md). [Du suchst die vier Namen aus dem Browser?](#warum-im-browser-vier-namen-stehen)
+
 Du sitzt draußen auf dem Flur. Drinnen beraten sie über deinen Einspruch. Die Frau, die dir vor drei Jahren beim Formulieren geholfen hat, führt heute den Vorsitz.
 
 Du hörst sie durch die Tür sagen, es gehe hier auch um den Schutz der Institution.
@@ -43,20 +45,21 @@ Diese Rolle ist auf Probe dabei. Du vertrittst eine konkrete betroffene Person o
 
 ## Warum im Browser vier Namen stehen
 
-Das Weltbrett und die Vorschau bündeln mehrere Interessen in einer Figur. Am Tisch trennen wir sie, sobald zwei Verbündete vernünftige Gründe haben, gegeneinander zu stimmen.
+In der [ersten Browserpartie](../gameplay.md) willst du einen Vertrag schließen. Hier kannst du nachsehen, wie die vier Seiten heißen und was sie von dir wollen.
 
-**Entzauberte und Reformer**  
-Die einen machen den Widerspruch öffentlich, die anderen wollen ihn prüfen. Aber wer druckt die Entlastung, wenn die Enthüllung falsch war? Am Tisch können Aktivisten, Experten und Meinungsmacher darüber streiten.
+| Name im Browser | Was die Seite will |
+| --- | --- |
+| Institutionelle | Den Betrieb rechtzeitig starten |
+| Disruptoren | Den Auftrag selbst ausführen |
+| Reformer | Die eigenen Prüfergebnisse im Beschluss wiederfinden |
+| Entzauberte | Eine öffentliche Antwort auf ihren Einwand bekommen |
 
-**Institutionelle und Disruptoren**  
-Die einen geben den Betrieb frei, die anderen wollen ihn übernehmen. Wer die Freigabe erteilt, muss das Geld dafür erst bekommen. Deshalb entscheiden Establishment, Kapital und Betreiber getrennt.
-
-**Die Ungefragten** können der Kampagne ihr bestes Beweisstück entziehen. Ob damit ein eigener Spielzug entsteht, prüfen wir in [drei Gegenproben](../research/validierung.md#drei-kontrollläufe-am-tisch).
+Am Tisch können sich frühere Verbündete trennen. Die Finanzchefin kann den Geldhahn zudrehen, obwohl die Leitung unterschreiben möchte. Die Prüfer können die Behauptung der Aktivisten widerlegen. Und die Bewerberin kann ihre Quittung behalten. [Was das am Ergebnis ändert](../research/validierung.md#drei-kontrollläufe-am-tisch)
 
 <details>
 <summary><strong>Wer braucht hier eigentlich wen?</strong></summary>
 
-Ein Förderprogramm soll für alle offen sein. Eine Bewerberin kann belegen, dass ihre Unterlagen nie geprüft wurden. So sieht die Lage vor der Abstimmung aus.
+In dieser [freien Partie](../spielregeln.md) soll ein Förderprogramm für alle offen sein. Eine Bewerberin kann belegen, dass ihre Unterlagen nie geprüft wurden. So sieht die Lage vor der Abstimmung aus.
 
 ```mermaid
 flowchart TD

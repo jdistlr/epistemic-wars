@@ -2,11 +2,15 @@
 
 # Acht Fragen an die Macht
 
-Alle können denselben Bericht lesen. Eine Person darf ihn korrigieren, eine zweite entscheidet über das Geld und eine dritte hat den Termin schon verschoben.
+Du hast gestern die Originalberichte veröffentlicht. Heute will eine unabhängige Prüferin sie auswerten. Der Anbieter zeigt ihr den Vertrag. Nur seine eigene Abteilung darf das offizielle Gutachten schreiben.
+
+Du hast **Wissen** zugänglich gemacht. Das Recht zur **Prüfung** ist beim Anbieter geblieben.
+
+Im Spiel nennen wir solche Einflussmöglichkeiten *Machtachsen*. Auf dieser Seite findest du für jede eine Frage, ein Beispiel und einen Zug, mit dem du etwas ändern kannst.
 
 **Die schnelle Gegenprobe** · Nimm einer Seite genau ein Recht weg. Kann sie morgen noch dasselbe tun? Wenn ja, hast du den entscheidenden Hebel vielleicht noch gar nicht gefunden.
 
-Die Fragen gelten in allen Welten. Öffne eine, um eine erfundene Situation und einen möglichen Gegenzug zu sehen.
+Im [Browser](gameplay.md) begegnen dir sechs Felder. Am Tisch achten wir zusätzlich auf persönliche Kontakte und Fristen. Die Beispiele sind erfunden.
 
 ## Wissen
 
@@ -125,7 +129,7 @@ Du handelst aus, die erste Stelle selbst zu besetzen. Ein Sieg für diese Runde.
 
 Im Kleingedruckten stehen drei mögliche Fassungen. Die Ausnahme kann für diese eine Stelle gelten, für deine gesamte Amtszeit oder für jeden, der das Amt nach dir übernimmt.
 
-[In einer Partie](gameplay.md) führen alle drei Fassungen heute zum selben Namen auf dem Türschild. Die [geplante Langzeitsimulation](simulation.md) verfolgt, wer beim nächsten Wechsel tatsächlich wieder um Erlaubnis bitten muss.
+In diesem Gedankenexperiment führen alle drei Fassungen heute zum selben Namen auf dem Türschild. Die [geplante Langzeitsimulation](simulation.md) verfolgt, wer beim nächsten Wechsel tatsächlich wieder um Erlaubnis bitten muss.
 
 <details>
 <summary>Was hältst du auf jeder Achse im Spielprotokoll fest?</summary>

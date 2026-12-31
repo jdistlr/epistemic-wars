@@ -4,6 +4,9 @@
 
 *Die außerordentliche Beständigkeit vorläufiger Zuständigkeiten.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Du leitest die erste Stiftung. Bis Runde 3 muss eine unabhängige Stelle die Beschwerden bearbeiten können. Welchen Vertrag unterschreibst du?
+
 **Wer sind diese Menschen eigentlich?**  
 Die Dekanin, der Staatssekretär, die Vorständin, die vor zwanzig Jahren gegen den Willen des Vorstands die erste Digitalabteilung gegründet hat. Inzwischen erkennt sie am Räuspern des Vorsitzenden, welcher Antrag heute durchgeht.
 
@@ -25,7 +28,7 @@ Sobald sie Nachwuchs wieder so auswählen, wie man sie selbst beinahe aussortier
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Du kannst einer Bewegung endlich die Mehrheit verschaffen. Du bestimmst auch, welches ihrer Mitglieder dafür den Raum verlassen muss.
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Du hast als Einziger eine Zusage gemacht, die dir morgen jemand vorlesen kann. Ohne die Betreiber bleibt die Tür zu. Ohne die Experten weißt du kaum, wen du da hereinlässt.
 

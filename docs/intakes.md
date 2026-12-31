@@ -2,7 +2,11 @@
 
 # Wie kommt die Welt ins Spiel?
 
+*Du kannst die [erste Partie](gameplay.md) ohne Vorbereitung spielen. Hier zeigen wir, wie wir neue Spielsituationen erfinden.*
+
 Ein Archiv öffnet hundert Akten. Acht davon werfen Fragen auf. Das Haus nebenan meldet keinen einzigen Verdachtsfall. Es hat zehn seiner hundert Akten geöffnet.
+
+Der Vorstand gratuliert dem zweiten Haus zur vorbildlichen Transparenz.
 
 **Welchem Haus würdest du die nächste Untersuchung anvertrauen?**
 
@@ -10,7 +14,7 @@ Die Antwort hängt auch davon ab, ob du vor der Vergabe noch einmal nachsehen da
 
 ## Was wir übernehmen
 
-Ein *Intake* ist ein Vorschlag, eine Beobachtung in eine spielbare Frage zu übersetzen. Die heutigen Browserpartien haben feste Ausgangslagen. Später soll ein solcher Impuls auch eine laufende Welt treffen können.
+Würdest du das Geld anders verteilen, wenn beide Häuser gleich viele Akten öffnen müssten? So wird aus einer Beobachtung eine Frage fürs Spiel. Einen solchen Vorschlag nennen wir *Intake*. Die heutigen Browserpartien haben feste Ausgangslagen. Später soll ein solcher Impuls auch eine laufende Welt treffen können.
 
 1. **Den Wortlaut sichern.** Wer hat wann was gesagt? Was war damals bekannt? Welche Berichtigung kam später?
 2. **Den Konflikt finden.** Wer braucht etwas von wem? Wer kann ablehnen? Welche Möglichkeit verfällt zuerst?

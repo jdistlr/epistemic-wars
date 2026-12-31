@@ -2,41 +2,44 @@
 
 # Freie Verhandlungen
 
-»Einverstanden. Sie bekommen ein Vetorecht.«
+*Für eine eigene Partie auf Papier.* Wenn ihr sofort anfangen wollt, spielt zuerst [Die zweite Unterschrift](erste-partie.md). Dort stehen Rollen, Termine und Entscheidungen schon fest. Hier erfindet ihr eigene Verträge.
 
-Alle sehen dich an. Es hat zwei Stunden gedauert, bis ihr so weit wart. Du könntest jetzt unterschreiben.
+## Ein Zug zum Ausprobieren
 
-Oder du fragst, ob das Recht auch noch gilt, wenn du morgen abgewählt wirst.
+Du leitest eine Forschungsgruppe. Eine Stiftung bietet dir die Finanzierung für zwei Stellen an. Dafür will sie künftig mitentscheiden, wer die Ergebnisse deiner Gruppe überprüfen darf.
 
-**Tischpartie · Regelentwurf**  
-Bei der [ersten Partie](erste-partie.md) liegen zwei Verträge bereit. Hier könnt ihr eigene Bedingungen aushandeln.
+**Du kannst ablehnen, zustimmen oder einen Gegenvorschlag machen.** Schreib zum Beispiel auf, dass die Stiftung bis Freitag die Stellen bezahlt und du ihr dafür einen Platz in der Auswahlkommission gibst. Das letzte Wort behältst du.
 
-Du gewinnst, wenn du dein angekündigtes Ziel bis zum Ende erreichst. Mehrere Seiten können gewinnen. Vor der ersten Runde muss jede Seite sagen können, an welchem sichtbaren Ereignis sich ihr Erfolg entscheidet.
+»Einverstanden«, sagt die Stiftung. »Schreiben wir statt Ihres Namens einfach *die jeweilige Leitung*. Das spart uns später Papier.«
 
-**Der Ablauf** · Eingänge prüfen, verhandeln, pro Rolle einmal handeln, Folgen auswerten. Vor dem Start einigt ihr euch auf die letzte Runde. In der ersten Partie sind es drei.
+Nächste Woche wählt die Stiftung die neue Leitung.
+
+## Was zählt als Sieg?
+
+Jede Seite nennt vorab ihr Ziel und eine Frist. Die Forschungsgruppe gewinnt zum Beispiel, wenn beide Stellen bis Freitag besetzt sind. Die Stiftung gewinnt, wenn sie bei der nächsten Prüferwahl mitstimmen darf. Beide können gewinnen. Schreibt am Ende auch auf, wer über die Prüfung entscheidet, falls die Leitung wechselt.
 
 ## Vorbereitung
 
-1. Wähle eine Lage mit mindestens zwei Entscheidungsstellen. Benenne die Betroffenen und die Leistung, die ihnen zugesagt wurde.
-2. Verteile die [Tribes](tribes/README.md). Du kannst einen führen, reihum alle spielen oder einen vorgegebenen Verlauf beobachten und ab einer beliebigen Runde übernehmen.
-3. Notiere die Ausgangsaussage, ihre Quelle, bekannte Empfänger, Rechte, freie Mittel und Fristen. Markiere für jede Seite, welche Unterlagen sie sehen darf.
-4. Lege die Reihenfolge und die Folgen des Nichtstuns offen. Für die [erste Partie](erste-partie.md) ist alles vorbereitet. Die Zahlen dort sind Spielannahmen.
+1. Bestimmt, wer zwei verschiedene Entscheidungen treffen darf. Im Beispiel gibt die Stiftung das Geld frei und die Forschungsleitung vergibt die Sitze in der Kommission.
+2. Verteilt die [Rollen](tribes/README.md). Allein könnt ihr beide Seiten abwechselnd spielen.
+3. Schreibt auf, wer was weiß, versprechen und bezahlen kann. Legt fest, wer welche Unterlagen lesen darf.
+4. Legt die letzte Runde, die Reihenfolge und die Folgen des Nichtstuns fest. Für die [erste Partie](erste-partie.md) ist alles vorbereitet. Die Zahlen dort sind Spielannahmen.
 
 ## Eine Runde
 
-### Eingang
+### 1. Was ist angekommen?
 
 Stelle fällige Berichte und Nachrichten zu. Ein Projekt mit Starttermin braucht in diesem Moment noch einen zugelassenen Betreiber und die zugesagte Kapazität.
 
-### Verhandlung
+### 2. Was bietest du an?
 
-Jede Seite darf ein Angebot machen. Schreibe Leistung, Gegenleistung, Frist und betroffene Rechte auf. Beide Seiten müssen zustimmen. Gespräche sind frei. Die bindende Zusage kostet den anbietenden Tribe seinen Zug. Der Empfänger gibt seinen Zug ebenfalls aus, sobald er selbst Geld, Arbeit oder Rechte bindet. Ein vorbereiteter Vertrag kann als einzelner Entscheidungszug angenommen werden, wenn die Gegenseite ihre Leistung bereits verbindlich angeboten hat.
+Jede Seite darf ein Angebot machen. Schreibe Leistung, Gegenleistung, Frist und betroffene Rechte auf. Beide Seiten müssen zustimmen. Gespräche sind frei. Wer ein verbindliches Angebot macht, verbraucht seinen Zug. Der Empfänger gibt seinen Zug ebenfalls aus, sobald er selbst Geld, Arbeit oder Rechte bindet. Ein vorbereiteter Vertrag kann als einzelner Entscheidungszug angenommen werden, wenn die Gegenseite ihre Leistung bereits verbindlich angeboten hat.
 
-### Handlung
+### 3. Was tust du?
 
-Jeder Tribe hat einen Zug oder passt. Gehe die ausliegende Reihenfolge durch. Prüfe Rechte und Mittel unmittelbar vor der Ausführung. Ist eine Voraussetzung inzwischen entfallen, darf die Seite einen verfügbaren Ersatz wählen oder passen. Kein Budget darf zweimal ausgegeben werden.
+Jede Seite hat einen Zug. Wer ihn beim Verhandeln schon verbraucht hat, setzt hier aus. Gehe die ausliegende Reihenfolge durch. Prüfe Rechte und Mittel unmittelbar vor der Ausführung. Ist eine Voraussetzung inzwischen entfallen, darf die Seite einen verfügbaren Ersatz wählen oder passen. Kein Budget darf zweimal ausgegeben werden.
 
-### Folgen
+### 4. Was hat sich geändert?
 
 Stelle sofortige Ergebnisse zu. Löse die am Rundenende fälligen Arbeiten aus, dann Fristen und vereinbarte Ausweichwege. Halte den Auslöser, die Empfänger und jeden neu möglichen oder gesperrten Zug fest. Ohne besondere Fristen rückt die erste Seite für die nächste Runde ans Ende. Die kommentierte Partie hat ausdrücklich feste Termine und eine feste Reihenfolge.
 

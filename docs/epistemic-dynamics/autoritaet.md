@@ -1,4 +1,4 @@
-[Die Studie](../audit.md) / [Erkenntnismodell](README.md) / Autoritaet
+[Die Studie](../audit.md) / [Erkenntnismodell](README.md) / Autorität
 
 
 # Autorität
@@ -7,13 +7,16 @@
 
 Der Beirat empfiehlt eine Nachprüfung. Die Ministerin stellt Mittel in Aussicht. Das Parlament bewilligt sie unter einer Bedingung. Erst die zuständige Stelle darf den Auftrag vergeben. Alle vier haben im Fernsehen bereits „wir“ gesagt.
 
-## Was das Modell festhalten soll
+<details>
+<summary>Für die Entwicklung · Was wir im Spiel speichern wollen</summary>
 
 Erfasse Aussteller, Empfänger, zugelassene Handlung, Gegenstand, Geltungsbereich, Beginn, Ende und Berufungsstelle. Die Übernahme eines Gutachtens ist eine eigene Entscheidung. Bei Ablauf verliert die Stelle ihre delegierten Rechte für zukünftige Vorgänge.
 
 Wer ein anerkanntes Verfahren betreibt, entscheidet nur dann über die Zulassung anderer Prüfer, wenn ein wirksames Mandat genau dies erlaubt.
 
-## Gegenprobe
+</details>
+
+## Probier die Gegenfrage aus
 
 Lass dasselbe Gutachten in einem Haus zu und im anderen wegen eines Interessenkonflikts zurückstellen. Der wissenschaftliche Inhalt muss in beiden Fassungen gleich bleiben.
 

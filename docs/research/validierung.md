@@ -82,7 +82,20 @@ Das sind von Hand abgeleitete Erwartungen für die Tischpartie. Die neue Besetzu
 
 ## Prüfung vor der nächsten Veröffentlichung
 
-Drei von vier projektfremden Personen sollen nach einer ungeführten Partie ihr Ziel, die Ursache eines gesperrten Zuges und einen möglichen Gegenlauf erklären können. Halte auch die erste Stelle fest, an der jemand Hilfe brauchte. Die Erhebung steht aus.
+Vier Menschen, die das Projekt noch nicht kennen, beginnen einzeln auf der [Titelseite](../../README.md). Sie dürfen die [Anleitung](../gameplay.md) benutzen. Wir schauen zu und notieren, wo sie zum ersten Mal Hilfe brauchen. Nach dem ersten Durchgang mit dem schnellen Vertrag fragen wir sie einzeln.
+
+1. Wofür warst du verantwortlich und bis wann?
+2. Du hast die Originale freigegeben. Warum darf das unabhängige Team trotzdem keinen offiziellen Prüfbericht schreiben?
+3. Was würdest du beim zweiten Versuch anders machen, damit der Bericht in die Entscheidung eingeht?
+
+Der Test steht noch aus. Unser Ziel ist, dass mindestens drei der vier Personen alle drei Fragen ohne Hilfe in eigenen Worten beantworten können.
+
+<details>
+<summary>Woran wir eine vollständige Antwort erkennen</summary>
+
+Die Software muss bis Ende der vierten Runde laufen. Der exklusive Vertrag gibt nur dem Anbieter das Prüfungsrecht. Wer die Daten lesen darf, hat damit noch keinen Prüfauftrag. Im zweiten Versuch muss die Leitung die unabhängige Prüfung zulassen und den Bericht berücksichtigen. In der angeleiteten Partie beauftragen die Reformer die Prüfung selbst.
+
+</details>
 
 Für die Engine sind zusätzlich die [Gegenläufe](hypothesen.md) und die [mobile Abnahme](../art-direction.md) vorgesehen. Erst mit Beobachtungen außerhalb der Entwicklung lässt sich untersuchen, wie gut einzelne Mechanismen reale Entscheidungen erklären.
 

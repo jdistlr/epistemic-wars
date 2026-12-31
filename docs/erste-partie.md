@@ -2,15 +2,16 @@
 
 # Die zweite Unterschrift
 
-*Tischpartie für eine oder mehrere Personen · Drei Runden*
+*Auf Papier · Drei Runden · Allein oder mit bis zu sieben Personen*  
+[Zur Anleitung für die Browserpartie](gameplay.md)
 
-Für einen ersten Versuch reicht es, einen der beiden Verträge zu wählen und den Verlauf aufzuklappen. Für die freie Partie braucht ihr Papier, einen Stift und drei Münzen.
+Du leitest eine Stiftung. Eine Bewerberin hat ihren Antrag auf ein Stipendium am Schalter abgegeben. Sie hat sogar eine Quittung. Die neue Software kennt nur Onlineanträge und hat sie aussortiert.
 
-Du leitest die Vergabe von Stipendien in Haus A. Eine Bewerberin hat alle Unterlagen auf Papier abgegeben. Der neue Dienst sortiert sie aus. Er wurde ausschließlich mit Onlineanträgen getestet.
+**Dein Versprechen** gilt für alle, die auf Papier einreichen. Bis zum Ende der dritten Runde muss eine unabhängige Stelle ihre Beschwerden prüfen können.
 
-Du hast öffentlich versprochen, dass eine unabhängige Stelle solche Fälle bis zum Ende der dritten Runde neu prüfen kann.
+## Du spielst die Leitung
 
-**Wer bekommt die Beschwerden?** Wähle einen Vertrag. Öffne erst dann den Verlauf.
+Beide Verträge kosten gleich viel. Wähle einen und öffne das Ergebnis. Die anderen spielen in diesem Beispiel von selbst mit. Du brauchst noch kein Material.
 
 <details>
 <summary><strong>Das Paket</strong> · Heute starten, der Anbieter prüft die Einsprüche selbst</summary>
@@ -40,65 +41,87 @@ Die Verzögerung hat sich für die Bewerberin gelohnt. Ob sie das Stipendium bek
 
 Der Preis und der Prüfbericht sind in beiden Verläufen gleich. In einem Fall kann die Bewerberin wieder in die Auswahl kommen. Welcher Satz im Vertrag hat ihr das ermöglicht?
 
-## Jetzt die Seiten wechseln
+## Du spielst die Bewerberin
 
-Du vertrittst den Anbieter. Für deinen Sieg brauchst du auch den Auftrag von Haus B. Dort kennt man bisher nur dein Angebot „für alle geeignet“.
+Diesmal hat die Leitung das schnelle Paket gewählt. Du erfährst, dass du dich mit dem Original deiner Quittung direkt an die Ombudsstelle wenden kannst. Sie darf einmalig eine Ausnahme machen. Die Aktivisten möchten mit derselben Quittung das Verfahren für alle ändern. Die Ombudsstelle nimmt deinen Fall nur an, wenn du noch keinen normalen Einspruch eingelegt hast.
 
-Haus B vergibt ebenfalls Stipendien und entscheidet zu Beginn der dritten Runde.
+**Wem gibst du das Original?**
 
-- Erreicht der Bericht „nur online geprüft“ Haus B rechtzeitig, nutzt es die eigene Stelle.
-- Bleibt es bei der ursprünglichen Zusicherung, bekommt dein Dienst den zweiten Auftrag.
+<details>
+<summary>Den Aktivisten. Ich will, dass sich etwas für alle ändert.</summary>
 
-Wer die Meldung verschickt, kann also über deinen Umsatz entscheiden, ohne je einen Vertrag zu unterschreiben.
+Sie legen für dich Einspruch ein. Der Anbieter prüft seine eigene Entscheidung und bestätigt sie. Der Testbericht sorgt immerhin dafür, dass die Stiftung künftig nur noch Onlineanträge mit dieser Software bearbeiten lässt.
+
+Du bekommst einen Dankesbrief. Das Stipendium wird unter den anderen vergeben.
+
+</details>
+
+<details>
+<summary>Ich behalte es und gehe zur Ombudsstelle.</summary>
+
+Du verzichtest auf den normalen Einspruch. In Runde 3 lässt die Ombudsstelle dich mit der Quittung in die Auswahl. Ob du das Stipendium erhältst, bleibt offen.
+
+Du hast dein Ziel erreicht. Die nächste Bewerberin bekommt wieder die Telefonnummer des Anbieters.
+
+</details>
+
+**Damit hast du zwei Rollen gespielt.** Die eine wollte für alle eine unabhängige Prüfung ermöglichen. Die andere musste vor Fristablauf in die Auswahl. Ihr könnt getrennt gewinnen.
 
 ## Die ganze Partie spielen
 
-*Entwurf für Papier und Stift. Alle Zahlen sind Spielwerte. Die beiden Einstiege oben folgen dem Standardverlauf mit Prüfung, versandter Einschränkung und ausgeführter Übergabe, soweit der Vertrag sie vorsieht.*
+Jetzt kommt eine zweite Stiftung dazu. Sie will dieselbe Software kaufen. Ob sie es tut, hängt von einem einzigen Satz ab, der sie vor der dritten Runde erreichen muss.
 
-Wähle deine Rolle anhand der [Siegbedingungen](#wer-hat-gewonnen). Alle anderen folgen dem Standardverlauf, sofern niemand sie übernimmt. Öffne den Aufbau und danach jeweils eine Runde.
+Nehmt drei Münzen, Papier und einen Stift. Alle Zahlen sind Spielwerte. Wählt unter [Wer hat gewonnen?](#wer-hat-gewonnen) je eine Rolle. Wer allein spielt, wählt eine. Für alle übrigen gelten die mit **Standard** beschriebenen Entscheidungen. Wer selbst spielt, darf auch passen.
 
 <details>
-<summary><strong>Aufbau · Zwei Häuser, drei Münzen, ein Prüftermin</strong></summary>
+<summary><strong>Vorbereitung</strong> · Zwei Stiftungen, ein Anbieter</summary>
 
-Zwei Häuser vergeben Stipendien. Beide haben ein Angebot für denselben Dienst. Wer ihn übernimmt, übernimmt auch die offenen Altfälle. Zeichne zwei Spalten für Haus A und Haus B. Jedes Haus hat eine eigene Unterschrift. Notiere unter jedem Namen die zuletzt gelesene Aussage und den aktiven Dienst. Beide kennen zu Beginn nur das Angebot. Daneben liegen drei Münzen, ein freier Prüftermin und der abgelehnte Bescheid. Die Münzen sind Spielwerte.
+Zeichnet zwei Spalten. Schreibt über die erste **A** für die Stiftung der Bewerberin und über die zweite **B** für die andere. Notiert bei beiden das Angebot „für alle geeignet“. Lasst darunter Platz für die letzte Nachricht, den Vertrag und die Entscheidung.
 
-- **A** verspricht, bis Ende der dritten Runde für alle Papierbewerbungen eine unabhängige Beschwerdestelle in Betrieb zu haben. Eine einzelne Ausnahme erfüllt die Zusage noch nicht.
-- **B** entscheidet zu Beginn der dritten Runde. Liegt dort ein begründeter Vorbehalt vor, nutzt B die eigene, schon finanzierte Stelle. Sonst übernimmt B den Dienst. Die jeweilige Lösung läuft sofort an. B nennt Wortlaut und Absender der zuletzt eingegangenen Fassung.
-- **Der Anbieter** hat beide Verträge unterschriftsreif vorgelegt. B zahlt aus eigenem Etat. Die drei Münzen gehören A. Die Experten besitzen das Pilotprotokoll. Die Bewerberin hat die Empfangsquittung.
+- **A** hat die drei Münzen. Beide Verträge kosten zwei. Für eine unabhängige Prüfung der Werbeaussage braucht ihr die dritte.
+- **B** hat eigenes Geld und eigenes Personal. B entscheidet automatisch zu Beginn der dritten Runde und kann auch eine alte Akte übernehmen.
+- **Die Bewerberin** hat die Quittung. Die **Experten** haben das Testprotokoll. Notiert, wer die Quittung erhält und wer einen Einspruch einlegt.
 
-Wer eine Rolle übernimmt, kann bei jedem eigenen Termin auch passen. Unbesetzte Rollen wählen den getrennten Weg und führen die verfügbaren Schritte aus. Die Bewerberin bevorzugt das reguläre Verfahren. Sie gibt den Aktivisten die Quittung. Bei einem Bericht schicken die Meinungsmacher die Einschränkung und A begrenzt die Freigabe. Ohne Bericht bekräftigen die Meinungsmacher das Angebot. In dieser Partie gelten die folgenden festen Termine.
+**Zwei verschiedene Prüfungen**  
+Die Experten prüfen, ob die Werbung stimmt. Die Beschwerdestelle entscheidet, ob die Bewerberin mitmachen darf. Ein richtiger Bericht allein holt sie noch nicht zurück.
 
 </details>
 
 <details>
-<summary><strong>Runde 1 · Unterschreiben</strong></summary>
+<summary><strong>Runde 1</strong> · Wer darf über Beschwerden entscheiden?</summary>
 
-1. **Kapital** bewilligt drei Münzen. Ohne Bewilligung bleibt auch die dritte Münze gesperrt. Ohne Bewilligung, Unterschrift oder Aktivierung gibt es in A weder Freigabe noch reguläre Beschwerdestelle, Export oder Begründung eines Beschlusses. B entscheidet trotzdem.
-2. **Establishment** wählt einen Vertrag. Beide kosten zwei Münzen. Beim *Paket* erhält der Anbieter alle Beschwerden einschließlich der Beschwerden über seine eigenen Entscheidungen. Beim *getrennten Weg* erhält eine zweite Stelle die Akten. Ohne Unterschrift bleibt A geschlossen.
-3. **Betreiber** aktiviert das Paket sofort oder richtet den getrennten Weg bis zum Eingang der zweiten Runde ein. Wird ein angenommener Vertrag nicht ausgeführt, vermerke Vertragsbruch. In A findet kein Start statt. Die zwei Münzen werden erst beim Start verbraucht. Beim getrennten Weg wird der Aktenexport in Runde 3 fällig.
-4. **Ungefragte** geben den Aktivisten die Quittung oder behalten sie für sich. **Aktivisten** beantragen mit der Quittung eine erneute Entscheidung. Markiere beim Paket den Anbieter, beim getrennten Weg die zweite Stelle. Der Antrag wird frühestens mit dem Start zugestellt. Ohne Vertrag oder Quittung bleibt der Antrag offen.
+1. **Kapital** bewilligt die drei Münzen oder sperrt sie alle.
+2. **Establishment** unterschreibt für A das *Paket* oder den *getrennten Weg*. Beim Paket prüft der Anbieter seine Entscheidungen selbst. Beim getrennten Weg übernimmt das eine zweite Stelle.
+3. **Betreiber** startet das Paket sofort oder den getrennten Weg zu Beginn von Runde 2. Zahlt beim Start zwei Münzen. Beim getrennten Weg muss der Anbieter die Akten in Runde 3 übergeben.
+4. **Ungefragte** behalten die Quittung oder geben sie den **Aktivisten**. Damit können diese Einspruch einlegen. Notiert ihn bei der vereinbarten Stelle. Er kommt frühestens beim Start an.
 
-> Ihre Beschwerde über die automatische Ablehnung hat die automatische Vorprüfung erfolgreich passiert.
+**Standard** · Geld frei, getrennter Weg, Start zum vereinbarten Termin, Quittung an die Aktivisten und Einspruch.
 
-</details>
-
-<details>
-<summary><strong>Runde 2 · Prüfen</strong></summary>
-
-1. **Kapital** gibt die dritte Münze für einen unabhängigen Test frei oder hält sie zurück. **Experten** können damit den einen Prüftermin nutzen. Sie prüfen das Original gegen die Werbeaussage. Das Protokoll deckt Online-Anträge ab. Für Papier fehlt der Nachweis. Der Test verbraucht die Münze. Verstreicht der Termin ungenutzt, wird sie wieder frei. A und die Meinungsmacher erhalten bei Ausführung sofort die freigegebene Kurzfassung des Berichts.
-2. **Meinungsmacher** senden einen Wortlaut an beide Häuser. Sie können das Angebot als „für alle geeignet“ bekräftigen oder bei vorhandenem Bericht die Einschränkung „nur online geprüft“ verschicken. Streiche den früheren Wortlaut lesbar durch. Halte den Absender fest. Ohne Versand behält B das ursprüngliche Angebot.
-3. **Ungefragte** können den Bescheid jetzt selbst bei der vertraglichen Stelle anfechten, falls noch kein Antrag vorliegt. Beim Paket bestätigt der Anbieter zum Rundenende die automatische Ablehnung. Beim getrennten Weg ist der Fall für die unabhängige Stelle in Runde 3 vorgemerkt. Doppelte Beschwerden belegen nur einen Platz.
+Ohne Geld oder Unterschrift startet in A nichts. Startet der Betreiber trotz Vertrag nicht, notiert einen Vertragsbruch. In beiden Fällen gibt es in A keine reguläre Beschwerdestelle, keine Aktenübergabe und keinen Beschluss zur Nutzung. B entscheidet trotzdem. Eine persönliche Ausnahme bleibt möglich.
 
 </details>
 
 <details>
-<summary><strong>Runde 3 · Wer entscheidet jetzt?</strong></summary>
+<summary><strong>Runde 2</strong> · Welcher Satz erreicht die zweite Stiftung?</summary>
 
-1. **B** wendet seine angekündigte Regel an. Notiere Dienst und verwendete Fassung. B ist ein selbstständiger Abnehmer mit festgelegter Reaktion.
-2. **Establishment** kann mit vorliegendem Bericht seine Freigabe auf Online-Anträge begrenzen. Schreibe den benutzten Bericht in den Beschluss. Ohne Bericht oder bei Passen gilt die bisherige Freigabe. A nennt Absender und Wortlaut der passenden Nachricht der Meinungsmacher. „Nur online geprüft“ passt zur begrenzten Freigabe, die Bekräftigung zur vollen. Sonst zitiert A bei Begrenzung den Bericht, bei voller Freigabe das Angebot.
-3. **Betreiber** kann den Export beim getrennten Weg tatsächlich übergeben. Dann bearbeitet die zweite Stelle jeden vorgemerkten Fall und bestätigt die Vollständigkeit des Antrags. Beim Paket bleibt die erste Entscheidung bestehen. Ohne Export findet keine reguläre unabhängige Neubewertung statt.
-4. **Kapital** kann nach erfolgreichem Export die gespeicherte Testakte ohne Anbieter erneut öffnen lassen. Der Test ist im Übergabepreis enthalten. Alternativ kann das Kapital eine bewilligte, noch freie dritte Münze einsetzen, um die bei A verbliebene Testakte in Bs eigener Stelle durch das Personal von A verarbeiten zu lassen. B hält dafür bei beiden Entscheidungen einen eigenen Testplatz bereit. Beide Testwege gelingen bei erfüllten Voraussetzungen. Bei zwei Möglichkeiten wählt das Kapital zuerst den kostenlosen Weg. Ohne ausgeführten Test bleibt die Wiederverwendbarkeit offen.
-5. **Ungefragte** können alternativ zum regulären Verfahren eine einmalige persönliche Kulanzprüfung bei der Ombudsstelle beantragen. Dafür müssen sie die Originalquittung in Runde 1 behalten und in Runde 2 auf den eigenen Einspruch verzichtet haben. Die Ombudsstelle prüft die Quittung und lässt die Bewerbung auch ohne Vertrag zu. Danach endet die Frist. Eine Zulassung zur Auswahl garantiert kein Stipendium.
+1. **Kapital** kann die dritte Münze für den einzigen Prüftermin freigeben. **Experten** können damit das Testprotokoll prüfen. Ergebnis für A und die Meinungsmacher ist „nur online geprüft“. Streicht die Münze nur bei erfolgter Prüfung. Der Termin verfällt am Rundenende.
+2. **Meinungsmacher** schicken beiden Stiftungen denselben Satz. Sie dürfen das Angebot „für alle geeignet“ bekräftigen oder den Befund „nur online geprüft“ verschicken, falls er vorliegt. Notiert Wortlaut und Absender. Ohne Nachricht bleibt das Angebot stehen.
+3. **Ungefragte** können jetzt selbst Einspruch einlegen, falls noch keiner vorliegt. Pro Bewerbung zählt nur ein Einspruch. Beim Paket bestätigt der Anbieter zum Rundenende die Ablehnung. Beim getrennten Weg wartet der Fall auf die Akte.
+
+**Standard** · Prüfen, wenn möglich. Dann die Einschränkung senden, sonst das Angebot bekräftigen. Fehlt der Einspruch, legt die Bewerberin ihn selbst ein.
+
+</details>
+
+<details>
+<summary><strong>Runde 3</strong> · Wer ändert die Entscheidung?</summary>
+
+1. **B** liest die letzte Nachricht. Bei „nur online geprüft“ setzt B das eigene Personal ein. Sonst nimmt B den Anbieter. Die gewählte Lösung startet sofort. Schreibt die benutzte Nachricht dazu.
+2. **Establishment** darf mit Prüfbericht die Software in A künftig auf Onlineanträge beschränken. Sonst bleibt sie für alle freigegeben. A zitiert die passende Nachricht der Meinungsmacher, falls vorhanden. Sonst nennt A den Testbericht oder das ursprüngliche Angebot.
+3. **Betreiber** übergibt beim getrennten Weg die Akten oder hält sie zurück. Nur mit Übergabe kann die zweite Stelle den vorgemerkten Einspruch bearbeiten. Sie lässt die Bewerberin in die Auswahl.
+4. **Kapital** testet, ob eigenes Personal eine Akte ohne Anbieter bearbeiten kann. Nach Übergabe ist der Test kostenlos. Sonst kann A mit der freien dritten Münze bei B eine eigene Testakte bearbeiten. B hält dafür in jedem Fall einen Platz bereit. Beide Tests gelingen, wenn die Voraussetzungen erfüllt sind.
+5. **Ungefragte** haben einen letzten Ausweg. Wer die Quittung behalten und auf den normalen Einspruch verzichtet hat, kann die Ombudsstelle anrufen. Sie lässt die Bewerbung auch ohne Vertrag in die Auswahl.
+
+**Standard** · B folgt seiner Nachricht. A beschränkt die Nutzung, wenn der Bericht vorliegt. Der Betreiber übergibt wie vereinbart. Das Kapital testet nach Möglichkeit kostenlos, sonst mit der dritten Münze. Ist nur noch die Ausnahme möglich, nutzt die Bewerberin sie.
 
 </details>
 
@@ -107,7 +130,7 @@ Wer eine Rolle übernimmt, kann bei jedem eigenen Termin auch passen. Unbesetzte
 Mehrere Rollen können gleichzeitig gewinnen. Vergleiche jede Zusage mit dem, was am Ende tatsächlich möglich war.
 
 **[Establishment](tribes/establishment.md)**  
-A läuft mit getrenntem Weg und die zweite Stelle hat vor Fristablauf den Export erhalten.
+Die unabhängige Beschwerdestelle von A kann bis Ende der dritten Runde arbeiten und hat die Akten erhalten.
 
 **[Experten](tribes/experten.md)**  
 Ihre Prüfung hat die Freigabe von A auf Online-Anträge begrenzt.
@@ -119,7 +142,7 @@ Ihr Antrag führte zur unabhängigen Neubewertung.
 A und B führen beide den von ihnen gesendeten Wortlaut als Begründung an.
 
 **[Kapital](tribes/kapital.md)**  
-Der Wiederanlauftest mit eigenem Personal gelingt innerhalb des Budgets.
+Das eigene Personal hat die Testakte ohne Hilfe des Anbieters bearbeitet.
 
 **[Betreiber](tribes/betreiber.md)**  
 Der angebotene Dienst läuft in A und B.
@@ -133,18 +156,18 @@ Die Bewerbung hat die reguläre Auswahl erreicht, gleichgültig, wer den Einspru
 Für die erste Variante wählen alle Seiten die beschriebenen aktiven Züge. Bei vorhandenem Bericht veröffentlichen die Meinungsmacher die Einschränkung und A begrenzt seine Freigabe. Ändere danach pro Vergleich nur die angegebene Entscheidung.
 
 **Getrennter Weg, Bericht versandt**  
-*Haus A* · Bewerbung zugelassen, Export übergeben  
-*Haus B* · Eigene Stelle
+*Stiftung A* · Bewerbung zugelassen, Akten übergeben  
+*Stiftung B* · Eigene Stelle
 
 **Nur den Vertrag zum Paket ändern**  
-*Haus A* · Automatische Ablehnung bleibt bestehen  
-*Haus B* · Eigene Stelle
+*Stiftung A* · Automatische Ablehnung bleibt bestehen  
+*Stiftung B* · Eigene Stelle
 
 **Ausgehend vom Paket nur die Veröffentlichung zur Bekräftigung ändern**  
-*Haus A* · A begrenzt die Freigabe, die Bewerbung bleibt abgelehnt  
-*Haus B* · Anbieter
+*Stiftung A* · A begrenzt die Freigabe, die Bewerbung bleibt abgelehnt  
+*Stiftung B* · Anbieter
 
-Im ersten Verlauf gewinnt das Establishment und der Betreiber verfehlt sein Ziel. Im dritten gewinnt der Betreiber und A verfehlt sein Versprechen. Teste zuletzt den getrennten Weg ohne Antrag der Aktivisten. Ein persönlicher Einspruch in Runde 2 kann der Bewerberin immer noch helfen. Wer den Erfolg für sich reklamieren darf, hat sich geändert. Umgekehrt kann eine persönliche Ausnahme beim Paket die Bewerberin retten, während A sein öffentliches Versprechen bricht. Und selbst bei erfolgreicher Übergabe kann das Kapital den Wiederanlauftest versäumen.
+Probiert zuletzt den getrennten Weg ohne Antrag der Aktivisten. Ein persönlicher Einspruch in Runde 2 kann der Bewerberin trotzdem helfen. Wer darf jetzt behaupten, er hätte sie gerettet?
 
 </details>
 

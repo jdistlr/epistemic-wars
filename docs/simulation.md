@@ -4,23 +4,6 @@
 
 *Entwurf · Die heutigen Browserpartien enden nach vier oder sechs Runden.*
 
-Zum ersten Mal seit Jahren hat niemand Einspruch eingelegt.
-
-Sind alle zufrieden? Ist die Frist abgelaufen? Oder ist der letzte Mensch gegangen, der den Widerspruch hätte begründen können?
-
-In der Langzeitsimulation sollst du die Welt bis zu diesem Tag laufen lassen können. Dann gehst du zurück. Wann hätte jemand noch etwas ändern können?
-
-## Womit beginnt eine Welt?
-
-**Besetze die Rollen.** Wähle, wer wen kennt, wer Daten einsehen darf und wer eine Entscheidung anfechten kann. Gib zwei Gegnern ein gemeinsames Interesse. Lass eine Seite mit Geld beginnen, die andere mit der Fähigkeit, ohne die es niemand ausgeben kann.
-
-**Lass die Tribes handeln.** Jede Figur verfolgt ihr Ziel mit dem Wissen, das sie besitzt. Verträge laufen aus, Verbündete können die Seite wechseln, neue Menschen übernehmen alte Ämter. Ein [Impuls von außen](intakes.md) kann hinzukommen. Du brauchst keinen vorgegebenen Fall.
-
-**Greif einmal ein.** Lege die Welt vor einer strittigen Entscheidung zweimal ab. Verändere in einer Fassung genau eine Sache. Lass danach beide weiterlaufen. Auch die Gegenseite darf dazulernen, wenn die gewählte Strategie das vorsieht.
-
-<details>
-<summary><strong>Ein Versuch zur Nachfolge</strong> · Was steht in deiner Ernennungsurkunde?</summary>
-
 Du hast die freie Besetzung deines Teams durchgesetzt. Zehn Jahre später erfährst du, dass dein Nachfolger sämtliche Kritiker aus dem Auswahlverfahren ausgeschlossen hat.
 
 Du rufst eine alte Kollegin an. »Seit wann darf der das?«
@@ -37,9 +20,15 @@ Die Leitung darf ihr Team selbst auswählen. Wer dir nachfolgt, übernimmt diese
 
 Am ersten Arbeitstag könntest du beide Verträge unterschreiben und exakt dieselben sechs Leute einstellen. Erst wenn du gehst, beginnt das Experiment.
 
-[Besetzung und Gegenprobe im Labor](research/langzeitversuche.md)
+**Dein Versuch** · Lass die neuen Leute über die erste freie Stelle entscheiden. Wählt die Leitung dieselbe Person wie der Vorstand? Wenn beide dieselbe Kandidatin wollen, siehst du am Ergebnis gar nicht, wer die Macht hat. Spannend wird es bei der ersten Uneinigkeit.
 
-</details>
+## Womit beginnt eine Welt?
+
+1. Bestimme, wer Geld, Informationen und das letzte Wort hat. Eine Gruppe kann die Prüfung bezahlen und trotzdem die Akte nicht öffnen.
+2. Lass die Beteiligten selbst entscheiden. Sie kennen nur die Nachrichten, die sie erhalten haben. Sie können sich verbünden, aussteigen oder Ämter übernehmen. Ein [Vorfall von außen](intakes.md) kann hinzukommen.
+3. Geh vor die strittige Entscheidung zurück. Ändere eine Sache, etwa den Satz im Vertrag. Lass beide Fassungen weiterlaufen und sieh nach, wessen Bewerbung am Ende auf dem Tisch liegt.
+
+[Den Versuch zur Nachfolge im Detail lesen](research/langzeitversuche.md)
 
 ## Was möchtest du herausfinden?
 
@@ -51,13 +40,13 @@ In welchen Welten ändert ein Einspruchsrecht überhaupt etwas? Starte mit ander
 
 ## Woran erkennst du, dass die Macht kippt?
 
-**Sättigung und Entsättigung**  
+**Wer hört noch zu?**  
 Beim ersten Aufruf melden sich zwölf Übergangene. Beim fünften antwortet nur noch die Pressestelle. Nach der nächsten Berufung liest eine neue Kollegin den alten Aufruf und verlangt die Akten. Hat sich das frühere Publikum erholt oder hat es gewechselt?
 
-**Spaltung und Verdrängung**  
+**Wer verlässt die Bewegung?**  
 Zwei Aktivisten nehmen Stellen im neuen Team an. Sie können jetzt tatsächlich etwas ändern. Die übrigen verlieren ihre beiden besten Verhandler. Wer trägt beim nächsten Streit ihre Forderung in die Sitzung?
 
-**Machtturbulenzen**  
+**Wie weit reicht ein Personalwechsel?**  
 Der Vorstand wechselt die Leitung. Die Stiftung friert die nächste Rate ein. Das Team nimmt sein Angebot an eine unabhängige Prüferin zurück. Eine Personalentscheidung hat in drei Gremien die Mehrheiten oder die verfügbaren Möglichkeiten verändert.
 
 **Was der Konflikt zerstört**  
@@ -65,7 +54,7 @@ Am Ende bekommen die Kritiker recht. Inzwischen ist die einzige Kollegin gegange
 
 Und manchmal reicht eine rechtzeitige Übergabe. Die Kollegin geht, die Fähigkeit bleibt, der Streit hat sich gelohnt.
 
-**Selbstkorrektur**  
+**Wann kann sich die alte Leitung selbst korrigieren?**  
 Die alte Leitung öffnet das Archiv. Die neuen Prüfer ziehen einen Vorwurf zurück. Der betroffene Mensch bekommt einen neuen Bescheid. Können alle drei Dinge ohne einen einzigen Machtwechsel geschehen?
 
 ---

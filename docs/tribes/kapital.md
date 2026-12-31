@@ -4,6 +4,9 @@
 
 *Die philosophische Frage, wer das eigentlich alles bezahlen soll.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Du verwaltest drei Münzen. Du gewinnst, wenn dein Team eine Testakte ohne den Anbieter bearbeiten kann. Wer überlässt dir eine Kopie?
+
 **Wer sind diese Menschen eigentlich?**  
 Die Stiftungsrätin, die eine unspektakuläre Wiederholung finanzieren könnte. Der Finanzvorstand, der beim Wort „Transformation“ im Stillen durchgeht, welche drei Leute dafür schon zum vierten Mal verplant wurden.
 
@@ -25,7 +28,7 @@ Wenn sie zum Schutz ihrer Investition genau die Vergleichsstudie streichen, die 
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Du kannst die Gegenbewegung zum eigenen Großprojekt finanzieren. Zum ersten Mal muss dir jemand erklären, warum ausgerechnet der günstigere Erfolg eine Katastrophe wäre.
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Ein Labor braucht eine weitere Messreihe. Die Technologieabteilung braucht die einzige Person, die sie auswerten könnte. Beide haben mit deiner Zusage bereits Stellen ausgeschrieben.
 

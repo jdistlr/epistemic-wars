@@ -4,6 +4,9 @@
 
 *Das unangenehme Verhältnis zwischen Sachkenntnis und Weisungsbefugnis.*
 
+**In der [Stipendienpartie](../erste-partie.md)**  
+Du kennst die Testdaten. Kein einziger Antrag kam auf Papier. Du gewinnst, wenn die erste Stiftung deshalb ihre Freigabe auf Onlineanträge beschränkt.
+
 **Wer sind diese Menschen eigentlich?**  
 Die Statistikerin, die bei einer erstaunlich glatten Kurve zuerst nach den fehlenden Werten fragt. Der Techniker, der noch weiß, seit welchem Umbau zwei angeblich unabhängige Messungen aus demselben Gerät kommen.
 
@@ -25,7 +28,7 @@ Wenn sie von der Außenseiterin sämtliche Rohdaten verlangen, nachdem ihnen bei
 **Warum sollte ich ausgerechnet diesen Tribe spielen wollen?**  
 Du kannst mit einer einzigen sauberen Gegenprobe den mächtigsten Verbündeten der anderen Seite entlasten. Veröffentlichst du sie vor der Abstimmung?
 
-## Am Spieltisch
+## Wenn ihr eine eigene Partie erfindet
 
 Der erste Bericht war die Grundlage deiner Beförderung. Jetzt hat eine Doktorandin gezeigt, dass zwei Standorte in der Auswertung fehlen. Sie braucht deine Unterschrift, um die Daten freizugeben.
 

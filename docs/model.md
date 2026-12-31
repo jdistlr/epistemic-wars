@@ -4,7 +4,11 @@
 
 **In Entwicklung · Weltbrett 0.6.2** · [Weltbrett öffnen](https://jdistlr.github.io/epistemic-wars/) · [Acht Machtachsen am Tisch](machtachsen.md)
 
-Vier Schauplätze mit je sechs Feldern ergeben 24 Felder. Am Ende kannst du alle 24 verteilen und weißt trotzdem noch nicht, wer einen Betrieb durchgebracht hat.
+In dieser Browserpartie kannst du eine Regel von einem Ort zum nächsten tragen. Die Verwaltung hat den Zugang zu ihren Daten eingeschränkt. Was passiert, wenn die Wissenschaft dieselbe Regel übernimmt?
+
+**Zum Ausprobieren** · Wähle **Beobachten**, dann zweimal **Eine Runde ansehen**. Lies nach, wer jetzt in der Wissenschaft eine Lizenz braucht. [So kannst du den zweiten Zug ändern](gameplay.md#was-möchtest-du-als-nächstes-tun)
+
+Nach sechs Runden siehst du getrennt, wer die meisten der 24 Felder kontrolliert, Regeln erlassen hat und Betriebe zum Laufen bringt. Diese drei Ergebnisse können auseinanderfallen.
 
 ## Was bedeutet die Zahl am Feld?
 
